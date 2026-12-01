@@ -3,9 +3,9 @@
  "programName": "Kıyı Bilimleri ve Mühendisliği Yüksek Lisans",
  "faculty": "Lisansüstü Eğitim Enstitüsü",
  "level": "YL",
- "planLabel": "Kıyı Bilimleri ve Mühendisliği Yüksek Lisans Programı",
+ "planLabel": "Kıyı Bilimleri ve Mühendisliği Yüksek Lisans Programı 2024-2025 Güz Dönemi Sonrası",
  "totalCredits": "24,00",
- "totalEcts": "75,00",
+ "totalEcts": "82,50",
  "totalEctsComputed": true,
  "semesters": [
   {
@@ -31,9 +31,20 @@
      }
     },
     {
+     "course": {
+      "code": "LEE 903E",
+      "name": "Proje Döngüsü Yönetimi",
+      "language": "Türkçe / English",
+      "required": "Z",
+      "credits": 3,
+      "ects": 7.5,
+      "theory": 3
+     }
+    },
+    {
      "elective": {
       "title": "Zorunlu Matematik Dersi",
-      "groupId": "9623",
+      "groupId": "13752",
       "credits": "3",
       "ects": [
        7.5
@@ -49,7 +60,7 @@
     {
      "elective": {
       "title": "Zorunlu Seçmeli Ders I",
-      "groupId": "9624",
+      "groupId": "13753",
       "credits": "0 / 3",
       "ects": [
        0,
@@ -78,7 +89,7 @@
     {
      "elective": {
       "title": "Zorunlu Seçmeli Ders II",
-      "groupId": "9625",
+      "groupId": "13754",
       "credits": "0 / 3",
       "ects": [
        0,
@@ -107,7 +118,7 @@
     {
      "elective": {
       "title": "Zorunlu Seçmeli Ders III",
-      "groupId": "9626",
+      "groupId": "13755",
       "credits": "0 / 3",
       "ects": [
        0,
@@ -136,28 +147,21 @@
     {
      "elective": {
       "title": "Seçime Bağlı Ders I",
-      "groupId": "9627",
+      "groupId": "13756",
       "options": null
      }
     },
     {
      "elective": {
       "title": "Seçime Bağlı Ders II",
-      "groupId": "9628",
+      "groupId": "13757",
       "options": null
      }
     },
     {
      "elective": {
       "title": "Seçime Bağlı Ders III",
-      "groupId": "9629",
-      "options": null
-     }
-    },
-    {
-     "elective": {
-      "title": "Seçime Bağlı Ders IV",
-      "groupId": "9630",
+      "groupId": "13758",
       "options": null
      }
     }

@@ -3,9 +3,10 @@
  "programName": "Kutup Bilimleri (İngilizce) Yüksek Lisans",
  "faculty": "Lisansüstü Eğitim Enstitüsü",
  "level": "YL",
- "planLabel": "Kutup Bilimleri (%100 İngilizce) Yüksek Lisans Programı",
+ "planLabel": "Kutup Bilimleri (%100 İngilizce) Yüksek Lisans Programı 2026-2027 Güz Dönemi Sonrası",
  "totalCredits": "24,00",
- "totalEcts": "0,00",
+ "totalEcts": "127,50",
+ "totalEctsComputed": true,
  "semesters": [
   {
    "title": "Kutup Bilimleri (İngilizce) Yüksek Lisans",
@@ -13,85 +14,392 @@
     {
      "course": {
       "code": "",
-      "name": "Kimya Mühendisliği Lisans",
-      "language": "12.01.2026"
+      "name": "Tez Çalışması",
+      "language": "Türkçe",
+      "required": "Z",
+      "ects": 60
      }
     },
     {
      "course": {
-      "code": "",
-      "name": "Kimya Mühendisliği (İngilizce) Lisans",
-      "language": "12.01.2026"
+      "code": "KTB 596E",
+      "name": "Scien.Rese., Ethic&Seminar",
+      "language": "English",
+      "required": "Z",
+      "ects": 7.5,
+      "theory": 2
      }
     },
     {
-     "course": {
-      "code": "",
-      "name": "Endüstri Mühendisliği Lisans",
-      "language": "12.01.2026"
+     "elective": {
+      "title": "Zorunlu Matematik Dersi",
+      "groupId": "13796",
+      "credits": "3",
+      "ects": [
+       7.5
+      ],
+      "options": [
+       {
+        "code": "PST 509E",
+        "name": "Advanced Mathematics"
+       },
+       {
+        "code": "EBT 501E",
+        "name": "Engineering Mathematics"
+       }
+      ]
      }
     },
     {
-     "course": {
-      "code": "",
-      "name": "Endüstri Mühendisliği (İngilizce) Lisans",
-      "language": "12.01.2026"
+     "elective": {
+      "title": "Zorunlu Seçmeli Ders I",
+      "groupId": "13797",
+      "credits": "3",
+      "ects": [
+       7.5
+      ],
+      "options": [
+       {
+        "code": "YSB 583E",
+        "name": "Polar Oceanography"
+       },
+       {
+        "code": "KTB 502E",
+        "name": "Spati.Data&Sys.in Polar Regi."
+       },
+       {
+        "code": "KTB 501E",
+        "name": "Polar Meteorology and Climate"
+       },
+       {
+        "code": "KTB 504E",
+        "name": "Polar Biogeochemistry"
+       },
+       {
+        "code": "KTB 503E",
+        "name": "Glaciology, Sea Ice and Ice Sheet Science"
+       }
+      ]
      }
     },
     {
-     "course": {
-      "code": "",
-      "name": "Deniz Ulaştırma İşletme Mühendisliği Lisans",
-      "language": "12.01.2026"
+     "elective": {
+      "title": "Zorunlu Seçmeli Ders II",
+      "groupId": "13798",
+      "credits": "3",
+      "ects": [
+       7.5
+      ],
+      "options": [
+       {
+        "code": "YSB 583E",
+        "name": "Polar Oceanography"
+       },
+       {
+        "code": "KTB 502E",
+        "name": "Spati.Data&Sys.in Polar Regi."
+       },
+       {
+        "code": "KTB 501E",
+        "name": "Polar Meteorology and Climate"
+       },
+       {
+        "code": "KTB 504E",
+        "name": "Polar Biogeochemistry"
+       },
+       {
+        "code": "KTB 503E",
+        "name": "Glaciology, Sea Ice and Ice Sheet Science"
+       }
+      ]
      }
     },
     {
-     "course": {
-      "code": "",
-      "name": "Deniz Ulaştırma İşletme Mühendisliği (İngilizce) Lisans",
-      "language": "12.01.2026"
+     "elective": {
+      "title": "Zorunlu Seçmeli Ders III",
+      "groupId": "13799",
+      "credits": "3",
+      "ects": [
+       7.5
+      ],
+      "options": [
+       {
+        "code": "YSB 583E",
+        "name": "Polar Oceanography"
+       },
+       {
+        "code": "KTB 502E",
+        "name": "Spati.Data&Sys.in Polar Regi."
+       },
+       {
+        "code": "KTB 501E",
+        "name": "Polar Meteorology and Climate"
+       },
+       {
+        "code": "KTB 504E",
+        "name": "Polar Biogeochemistry"
+       },
+       {
+        "code": "KTB 503E",
+        "name": "Glaciology, Sea Ice and Ice Sheet Science"
+       }
+      ]
      }
     },
     {
-     "course": {
-      "code": "",
-      "name": "Gemi Makinaları İşletme Mühendisliği Lisans",
-      "language": "12.01.2026"
+     "elective": {
+      "title": "Seçime Bağlı Ders I",
+      "groupId": "13800",
+      "credits": "3",
+      "ects": [
+       7.5
+      ],
+      "options": [
+       {
+        "code": "YSB 583E",
+        "name": "Polar Oceanography"
+       },
+       {
+        "code": "KTB 502E",
+        "name": "Spati.Data&Sys.in Polar Regi."
+       },
+       {
+        "code": "KTB 510E",
+        "name": "Human Impact in the Polar Reg."
+       },
+       {
+        "code": "KTB 501E",
+        "name": "Polar Meteorology and Climate"
+       },
+       {
+        "code": "KTB 504E",
+        "name": "Polar Biogeochemistry"
+       },
+       {
+        "code": "KTB 511E",
+        "name": "Polar Remote Sensing"
+       },
+       {
+        "code": "KTB 512E",
+        "name": "Rol.of Cha.Arc.Cli.in Stra.Dy."
+       },
+       {
+        "code": "KTB 507E",
+        "name": "Polar Magmatism"
+       },
+       {
+        "code": "KTB 503E",
+        "name": "Glaciology, Sea Ice and Ice Sheet Science"
+       },
+       {
+        "code": "KTB 506E",
+        "name": "Late Quaternary Clima.Changes"
+       },
+       {
+        "code": "KTB 508E",
+        "name": "Discov.of New Natu.Biomol."
+       },
+       {
+        "code": "KTB 509E",
+        "name": "Modeling of Polar Regions"
+       },
+       {
+        "code": "KTB 505E",
+        "name": "Ecology of Polar Ecosystems"
+       }
+      ]
      }
     },
     {
-     "course": {
-      "code": "",
-      "name": "Gemi Makinaları İşletme Mühendisliği (İngilizce) Lisans",
-      "language": "12.01.2026"
+     "elective": {
+      "title": "Seçime Bağlı Ders II",
+      "groupId": "13801",
+      "credits": "3",
+      "ects": [
+       7.5
+      ],
+      "options": [
+       {
+        "code": "YSB 583E",
+        "name": "Polar Oceanography"
+       },
+       {
+        "code": "KTB 502E",
+        "name": "Spati.Data&Sys.in Polar Regi."
+       },
+       {
+        "code": "KTB 510E",
+        "name": "Human Impact in the Polar Reg."
+       },
+       {
+        "code": "KTB 501E",
+        "name": "Polar Meteorology and Climate"
+       },
+       {
+        "code": "KTB 504E",
+        "name": "Polar Biogeochemistry"
+       },
+       {
+        "code": "KTB 511E",
+        "name": "Polar Remote Sensing"
+       },
+       {
+        "code": "KTB 512E",
+        "name": "Rol.of Cha.Arc.Cli.in Stra.Dy."
+       },
+       {
+        "code": "KTB 507E",
+        "name": "Polar Magmatism"
+       },
+       {
+        "code": "KTB 503E",
+        "name": "Glaciology, Sea Ice and Ice Sheet Science"
+       },
+       {
+        "code": "KTB 506E",
+        "name": "Late Quaternary Clima.Changes"
+       },
+       {
+        "code": "KTB 508E",
+        "name": "Discov.of New Natu.Biomol."
+       },
+       {
+        "code": "KTB 509E",
+        "name": "Modeling of Polar Regions"
+       },
+       {
+        "code": "KTB 505E",
+        "name": "Ecology of Polar Ecosystems"
+       }
+      ]
      }
     },
     {
-     "course": {
-      "code": "",
-      "name": "Geomatik Mühendisliği Lisans",
-      "language": "12.01.2026"
+     "elective": {
+      "title": "Seçime Bağlı Ders III",
+      "groupId": "13802",
+      "credits": "3",
+      "ects": [
+       7.5
+      ],
+      "options": [
+       {
+        "code": "YSB 583E",
+        "name": "Polar Oceanography"
+       },
+       {
+        "code": "KTB 502E",
+        "name": "Spati.Data&Sys.in Polar Regi."
+       },
+       {
+        "code": "KTB 510E",
+        "name": "Human Impact in the Polar Reg."
+       },
+       {
+        "code": "KTB 501E",
+        "name": "Polar Meteorology and Climate"
+       },
+       {
+        "code": "KTB 504E",
+        "name": "Polar Biogeochemistry"
+       },
+       {
+        "code": "KTB 511E",
+        "name": "Polar Remote Sensing"
+       },
+       {
+        "code": "KTB 512E",
+        "name": "Rol.of Cha.Arc.Cli.in Stra.Dy."
+       },
+       {
+        "code": "KTB 507E",
+        "name": "Polar Magmatism"
+       },
+       {
+        "code": "KTB 503E",
+        "name": "Glaciology, Sea Ice and Ice Sheet Science"
+       },
+       {
+        "code": "KTB 506E",
+        "name": "Late Quaternary Clima.Changes"
+       },
+       {
+        "code": "KTB 508E",
+        "name": "Discov.of New Natu.Biomol."
+       },
+       {
+        "code": "KTB 509E",
+        "name": "Modeling of Polar Regions"
+       },
+       {
+        "code": "KTB 505E",
+        "name": "Ecology of Polar Ecosystems"
+       }
+      ]
      }
     },
     {
-     "course": {
-      "code": "",
-      "name": "Geomatik Mühendisliği (İngilizce) Lisans",
-      "language": "12.01.2026"
-     }
-    },
-    {
-     "course": {
-      "code": "",
-      "name": "Harita Mühendisliği Lisans",
-      "language": "22.01.2026"
-     }
-    },
-    {
-     "course": {
-      "code": "",
-      "name": "Harita Mühendisliği (İngilizce) Lisans",
-      "language": "22.01.2026"
+     "elective": {
+      "title": "Seçime Bağlı Ders IV",
+      "groupId": "13803",
+      "credits": "3",
+      "ects": [
+       7.5
+      ],
+      "options": [
+       {
+        "code": "YSB 583E",
+        "name": "Polar Oceanography"
+       },
+       {
+        "code": "KTB 502E",
+        "name": "Spati.Data&Sys.in Polar Regi."
+       },
+       {
+        "code": "KTB 510E",
+        "name": "Human Impact in the Polar Reg."
+       },
+       {
+        "code": "KTB 501E",
+        "name": "Polar Meteorology and Climate"
+       },
+       {
+        "code": "KTB 504E",
+        "name": "Polar Biogeochemistry"
+       },
+       {
+        "code": "KTB 511E",
+        "name": "Polar Remote Sensing"
+       },
+       {
+        "code": "KTB 512E",
+        "name": "Rol.of Cha.Arc.Cli.in Stra.Dy."
+       },
+       {
+        "code": "KTB 507E",
+        "name": "Polar Magmatism"
+       },
+       {
+        "code": "KTB 503E",
+        "name": "Glaciology, Sea Ice and Ice Sheet Science"
+       },
+       {
+        "code": "KTB 506E",
+        "name": "Late Quaternary Clima.Changes"
+       },
+       {
+        "code": "KTB 508E",
+        "name": "Discov.of New Natu.Biomol."
+       },
+       {
+        "code": "KTB 509E",
+        "name": "Modeling of Polar Regions"
+       },
+       {
+        "code": "KTB 505E",
+        "name": "Ecology of Polar Ecosystems"
+       }
+      ]
      }
     }
    ]

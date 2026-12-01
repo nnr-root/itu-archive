@@ -1,0 +1,2226 @@
+{
+ "programCode": "MUZE_LS",
+ "programName": "Müzikoloji (İngilizce) Lisans",
+ "faculty": "Türk Musikisi Devlet Konservatuvarı",
+ "level": "LS",
+ "planLabel": "Müzikoloji Lisans Programı (%100 İngilizce) 2011-2012 / Güz Dönemi Sonrası",
+ "totalCredits": "155,00",
+ "totalEcts": "240,50",
+ "totalEctsComputed": true,
+ "semesters": [
+  {
+   "title": "1. Yarıyıl",
+   "items": [
+    {
+     "course": {
+      "code": "MTR 101E",
+      "name": "Makam Theory I",
+      "language": "English",
+      "required": "Z",
+      "credits": 4,
+      "ects": 6,
+      "theory": 2,
+      "tutorial": 4,
+      "type": "TB"
+     }
+    },
+    {
+     "course": {
+      "code": "MTR 103E",
+      "name": "Music Theory I",
+      "language": "English",
+      "required": "Z",
+      "credits": 4,
+      "ects": 6,
+      "theory": 2,
+      "tutorial": 4,
+      "type": "TB"
+     }
+    },
+    {
+     "course": {
+      "code": "MUZ 111E",
+      "name": "Introduction to Research Methods in Music",
+      "language": "English",
+      "required": "Z",
+      "credits": 2.5,
+      "ects": 4,
+      "theory": 2,
+      "tutorial": 1,
+      "type": "TM"
+     }
+    },
+    {
+     "course": {
+      "code": "CAB 177E",
+      "name": "Piano I",
+      "language": "English",
+      "required": "Z",
+      "credits": 1,
+      "ects": 2,
+      "tutorial": 2,
+      "type": "TM"
+     }
+    },
+    {
+     "course": {
+      "code": "BIL 109E",
+      "name": "Computer",
+      "language": "English",
+      "required": "Z",
+      "credits": 1.5,
+      "ects": 2,
+      "theory": 1,
+      "tutorial": 1,
+      "type": "ITB"
+     }
+    },
+    {
+     "course": {
+      "code": "TUR 101",
+      "name": "Türk Dili I",
+      "language": "Türkçe",
+      "required": "Z",
+      "credits": 2,
+      "ects": 2,
+      "theory": 2,
+      "type": "ITB"
+     }
+    },
+    {
+     "course": {
+      "code": "MUZ 101E",
+      "name": "Music History I",
+      "language": "English",
+      "required": "Z",
+      "credits": 2,
+      "ects": 4,
+      "theory": 2,
+      "type": "TM"
+     }
+    },
+    {
+     "elective": {
+      "title": "English Course I",
+      "groupId": "6433",
+      "credits": "3",
+      "ects": [
+       3.5
+      ],
+      "options": [
+       {
+        "code": "ING 101",
+        "name": "English I"
+       },
+       {
+        "code": "ING 102",
+        "name": "English II"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "title": "2. Yarıyıl",
+   "items": [
+    {
+     "course": {
+      "code": "MTR 102E",
+      "name": "Makam Theory II",
+      "language": "English",
+      "required": "Z",
+      "credits": 4,
+      "ects": 6,
+      "theory": 2,
+      "tutorial": 4,
+      "type": "TB"
+     }
+    },
+    {
+     "course": {
+      "code": "MTR 104E",
+      "name": "Music Theory II",
+      "language": "English",
+      "required": "Z",
+      "credits": 4,
+      "ects": 6,
+      "theory": 2,
+      "tutorial": 4,
+      "type": "TB"
+     }
+    },
+    {
+     "course": {
+      "code": "MUZ 102E",
+      "name": "Music History II",
+      "language": "English",
+      "required": "Z",
+      "credits": 2,
+      "ects": 3,
+      "theory": 2,
+      "type": "TM"
+     }
+    },
+    {
+     "course": {
+      "code": "MUZ 112E",
+      "name": "Introduction to Musicology",
+      "language": "English",
+      "required": "Z",
+      "credits": 3,
+      "ects": 4,
+      "theory": 3,
+      "type": "TM"
+     }
+    },
+    {
+     "course": {
+      "code": "CAB 178E",
+      "name": "Piano II",
+      "language": "English",
+      "required": "Z",
+      "credits": 1,
+      "ects": 2,
+      "tutorial": 2,
+      "type": "TM"
+     }
+    },
+    {
+     "course": {
+      "code": "TUR 102",
+      "name": "Türk Dili II",
+      "language": "Türkçe",
+      "required": "Z",
+      "credits": 2,
+      "ects": 2,
+      "theory": 2,
+      "type": "ITB"
+     }
+    },
+    {
+     "elective": {
+      "title": "Elective Course HSS",
+      "groupId": "6435",
+      "credits": "3",
+      "ects": [
+       4
+      ],
+      "options": [
+       {
+        "code": "ISL 478E",
+        "name": "Entrepreneurship"
+       },
+       {
+        "code": "ISL 465E",
+        "name": "Int.to Entrepreneurship&Innov."
+       },
+       {
+        "code": "ING 103CO",
+        "name": "Profess.Communic.for Engineers"
+       },
+       {
+        "code": "ING 103SC",
+        "name": "Science Communication"
+       },
+       {
+        "code": "HUK 214E",
+        "name": "Protection of Technological Innovations"
+       },
+       {
+        "code": "HUK 216",
+        "name": "Telekomünikasyon Hukuku"
+       },
+       {
+        "code": "HUK 213E",
+        "name": "Occupational Safety and Health Law"
+       },
+       {
+        "code": "ITB 037E",
+        "name": "Knowledge, Language & Logic"
+       },
+       {
+        "code": "ITB 087E",
+        "name": "Media and Society"
+       },
+       {
+        "code": "ITB 094E",
+        "name": "International.Rel.and Globali."
+       },
+       {
+        "code": "ITB 095E",
+        "name": "Technology, Policy and Law"
+       },
+       {
+        "code": "ING 103ES",
+        "name": "Intercultural Citizenship in International Education"
+       },
+       {
+        "code": "HUK 217",
+        "name": "AR-GE Hukuku"
+       },
+       {
+        "code": "HUK 218E",
+        "name": "Commercial Law"
+       },
+       {
+        "code": "ITB 020E",
+        "name": "Formations of Modernity"
+       },
+       {
+        "code": "ITB 151E",
+        "name": "Human Resources and Management"
+       },
+       {
+        "code": "ITB 228E",
+        "name": "Gender Studies"
+       },
+       {
+        "code": "ITB 206E",
+        "name": "Issues in World Politics"
+       },
+       {
+        "code": "ITB 207E",
+        "name": "Ottoman History"
+       },
+       {
+        "code": "ITB 209E",
+        "name": "Türkiye in World Affairs"
+       },
+       {
+        "code": "ITB 217E",
+        "name": "Engineering Ethics"
+       },
+       {
+        "code": "ITB 233E",
+        "name": "Anthropology"
+       },
+       {
+        "code": "ITB 203E",
+        "name": "Sociology"
+       },
+       {
+        "code": "ITB 230E",
+        "name": "Disaster Awareness"
+       },
+       {
+        "code": "ITB 231E",
+        "name": "Volunteering Studies"
+       },
+       {
+        "code": "ITB 234E",
+        "name": "The Rise of Civilizations"
+       },
+       {
+        "code": "ITB 213E",
+        "name": "Toplics in Literature and Society"
+       },
+       {
+        "code": "ITB 219E",
+        "name": "Ethics"
+       },
+       {
+        "code": "ITB 179E",
+        "name": "Literatures of Intimate Separacies:Vizyones,Seyfettin,Armen"
+       },
+       {
+        "code": "ITB 202E",
+        "name": "World History"
+       },
+       {
+        "code": "ITB 215E",
+        "name": "Topics in Hist.and Society"
+       },
+       {
+        "code": "ITB 218E",
+        "name": "History of Science&Technology"
+       },
+       {
+        "code": "ITB 222E",
+        "name": "City and Society"
+       },
+       {
+        "code": "ITB 224E",
+        "name": "Environment and Society"
+       },
+       {
+        "code": "ITB 171E",
+        "name": "Science,Technology and Society"
+       },
+       {
+        "code": "ITB 201E",
+        "name": "Introduction to Humanities & Social Sciences"
+       },
+       {
+        "code": "ITB 205E",
+        "name": "Philosophy"
+       },
+       {
+        "code": "HUK 211",
+        "name": "Sosyal Güvenlik Hukuku"
+       },
+       {
+        "code": "HUK 212",
+        "name": "Sendika.&Toplu İş Sözl.Hukuku"
+       },
+       {
+        "code": "HUK 215",
+        "name": "Sözleşmeler Hukuku"
+       },
+       {
+        "code": "ITB 143E",
+        "name": "Durrel and Said : Orientalism Practiced and Theorized"
+       },
+       {
+        "code": "ITB 204E",
+        "name": "Political Science"
+       },
+       {
+        "code": "ITB 208E",
+        "name": "Formations of Modern Türkiye"
+       },
+       {
+        "code": "ITB 216E",
+        "name": "Economy and Society"
+       },
+       {
+        "code": "ITB 220E",
+        "name": "Psychology"
+       },
+       {
+        "code": "ITB 221E",
+        "name": "Anatolian Archaeology"
+       },
+       {
+        "code": "ITB 227E",
+        "name": "Political Theory"
+       }
+      ]
+     }
+    },
+    {
+     "elective": {
+      "title": "English Course II",
+      "groupId": "6436",
+      "credits": "3",
+      "ects": [
+       4
+      ],
+      "options": [
+       {
+        "code": "ING 103A",
+        "name": "Creative Writing"
+       },
+       {
+        "code": "ING 103N",
+        "name": "Film Studies"
+       },
+       {
+        "code": "ING 103I",
+        "name": "Short Stories"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "title": "3. Yarıyıl",
+   "items": [
+    {
+     "course": {
+      "code": "MTR 201E",
+      "name": "Makam Theory III",
+      "language": "English",
+      "required": "Z",
+      "credits": 4,
+      "ects": 6,
+      "theory": 2,
+      "tutorial": 4,
+      "type": "TB"
+     }
+    },
+    {
+     "course": {
+      "code": "MTR 203E",
+      "name": "Music Theory III",
+      "language": "English",
+      "required": "Z",
+      "credits": 4,
+      "ects": 6,
+      "theory": 2,
+      "tutorial": 4,
+      "type": "TB"
+     }
+    },
+    {
+     "course": {
+      "code": "MUZ 201E",
+      "name": "Music History III",
+      "language": "English",
+      "required": "Z",
+      "credits": 3,
+      "ects": 4,
+      "theory": 3,
+      "type": "TM"
+     }
+    },
+    {
+     "course": {
+      "code": "MUZ 221E",
+      "name": "Introduction to Ethnomusicology",
+      "language": "English",
+      "required": "Z",
+      "credits": 2,
+      "ects": 4,
+      "theory": 2,
+      "type": "TM"
+     }
+    },
+    {
+     "course": {
+      "code": "MUZ 211E",
+      "name": "Ottoman Language I",
+      "language": "English",
+      "required": "Z",
+      "credits": 2.5,
+      "ects": 4,
+      "theory": 2,
+      "tutorial": 1,
+      "type": "TM"
+     }
+    },
+    {
+     "elective": {
+      "title": "Instrument I (MT)",
+      "groupId": "6438",
+      "credits": "1",
+      "ects": [
+       2
+      ],
+      "options": [
+       {
+        "code": "CAB 151E",
+        "name": "Kanun I"
+       },
+       {
+        "code": "CAB 163E",
+        "name": "Mey I"
+       },
+       {
+        "code": "CAB 169E",
+        "name": "3 Strings Kemençe I"
+       },
+       {
+        "code": "CAB 1013E",
+        "name": "Viola I"
+       },
+       {
+        "code": "CAB 1101E",
+        "name": "Violin I"
+       },
+       {
+        "code": "CAB 155E",
+        "name": "Tar I"
+       },
+       {
+        "code": "CAB 165E",
+        "name": "Kaval I"
+       },
+       {
+        "code": "CAB 161E",
+        "name": "Ney I"
+       },
+       {
+        "code": "CAB 159E",
+        "name": "Ud I"
+       },
+       {
+        "code": "CAB 157E",
+        "name": "Bağlama I"
+       },
+       {
+        "code": "CAB 175E",
+        "name": "Kemane I"
+       },
+       {
+        "code": "CAB 187E",
+        "name": "Guitar I"
+       },
+       {
+        "code": "CAB 195E",
+        "name": "Violoncello I"
+       },
+       {
+        "code": "CAB 171E",
+        "name": "4 Strings Kemençe I"
+       },
+       {
+        "code": "CAB 191E",
+        "name": "Lavta I"
+       }
+      ]
+     }
+    },
+    {
+     "course": {
+      "code": "ING 201",
+      "name": "English III",
+      "language": "English",
+      "required": "Z",
+      "credits": 3,
+      "ects": 3.5,
+      "theory": 3,
+      "type": "ITB"
+     }
+    }
+   ]
+  },
+  {
+   "title": "4. Yarıyıl",
+   "items": [
+    {
+     "course": {
+      "code": "MTR 202E",
+      "name": "Makam Theory IV",
+      "language": "English",
+      "required": "Z",
+      "credits": 4,
+      "ects": 6,
+      "theory": 2,
+      "tutorial": 4,
+      "type": "TB"
+     }
+    },
+    {
+     "course": {
+      "code": "MTR 204E",
+      "name": "Music Theory IV",
+      "language": "English",
+      "required": "Z",
+      "credits": 4,
+      "ects": 6,
+      "theory": 2,
+      "tutorial": 4,
+      "type": "TB"
+     }
+    },
+    {
+     "course": {
+      "code": "MUZ 202E",
+      "name": "Music History IV",
+      "language": "English",
+      "required": "Z",
+      "credits": 3,
+      "ects": 4,
+      "theory": 3,
+      "type": "TM"
+     }
+    },
+    {
+     "course": {
+      "code": "MUZ 222E",
+      "name": "Music Paleography",
+      "language": "English",
+      "required": "Z",
+      "credits": 2,
+      "ects": 4,
+      "theory": 1,
+      "tutorial": 2,
+      "type": "TM"
+     }
+    },
+    {
+     "course": {
+      "code": "MUZ 212E",
+      "name": "Ottoman Language II",
+      "language": "English",
+      "required": "Z",
+      "credits": 2.5,
+      "ects": 4,
+      "theory": 2,
+      "tutorial": 1,
+      "type": "TM"
+     }
+    },
+    {
+     "elective": {
+      "title": "Instrument II(MT)",
+      "groupId": "6439",
+      "credits": "1",
+      "ects": [
+       2
+      ],
+      "options": [
+       {
+        "code": "CAB 1014E",
+        "name": "Viola II"
+       },
+       {
+        "code": "CAB 152E",
+        "name": "Kanun II"
+       },
+       {
+        "code": "CAB 162E",
+        "name": "Ney II"
+       },
+       {
+        "code": "CAB 164E",
+        "name": "Mey II"
+       },
+       {
+        "code": "CAB 172E",
+        "name": "4 Strings Kemençe II"
+       },
+       {
+        "code": "CAB 158E",
+        "name": "Bağlama II"
+       },
+       {
+        "code": "CAB 166E",
+        "name": "Kaval II"
+       },
+       {
+        "code": "CAB 188E",
+        "name": "Guitar II"
+       },
+       {
+        "code": "CAB 160E",
+        "name": "Ud II"
+       },
+       {
+        "code": "CAB 176E",
+        "name": "Kemane II"
+       },
+       {
+        "code": "CAB 170E",
+        "name": "3 Strings Kemençe II"
+       },
+       {
+        "code": "CAB 1102E",
+        "name": "Violin II"
+       },
+       {
+        "code": "CAB 156E",
+        "name": "Tar II"
+       },
+       {
+        "code": "CAB 192E",
+        "name": "Lavta II"
+       },
+       {
+        "code": "CAB 196E",
+        "name": "Violoncello II"
+       }
+      ]
+     }
+    },
+    {
+     "course": {
+      "code": "MUZ 496E",
+      "name": "Writing About Music",
+      "language": "English",
+      "required": "Z",
+      "credits": 3,
+      "ects": 3.5,
+      "theory": 3,
+      "type": "ITB"
+     }
+    }
+   ]
+  },
+  {
+   "title": "5. Yarıyıl",
+   "items": [
+    {
+     "course": {
+      "code": "KMP 193E",
+      "name": "Harmony I",
+      "language": "English",
+      "required": "Z",
+      "credits": 2,
+      "ects": 3,
+      "theory": 1,
+      "tutorial": 2,
+      "type": "MT"
+     }
+    },
+    {
+     "course": {
+      "code": "KMP 361E",
+      "name": "Form&Analy.in Turkish Music I",
+      "language": "English",
+      "required": "Z",
+      "credits": 2,
+      "ects": 3,
+      "theory": 1,
+      "tutorial": 2,
+      "type": "MT"
+     }
+    },
+    {
+     "course": {
+      "code": "MUZ 311E",
+      "name": "Folklore and Ethnography",
+      "language": "English",
+      "required": "Z",
+      "credits": 3,
+      "ects": 4,
+      "theory": 3,
+      "type": "MT"
+     }
+    },
+    {
+     "course": {
+      "code": "MUZ 301E",
+      "name": "Music History V",
+      "language": "English",
+      "required": "Z",
+      "credits": 3,
+      "ects": 4,
+      "theory": 3,
+      "type": "TM"
+     }
+    },
+    {
+     "course": {
+      "code": "MUZ 321E",
+      "name": "Introduction to Organology",
+      "language": "English",
+      "required": "Z",
+      "credits": 2,
+      "ects": 4,
+      "theory": 2,
+      "type": "MT"
+     }
+    },
+    {
+     "elective": {
+      "title": "Elective Course HSS",
+      "groupId": "6440",
+      "credits": "3",
+      "ects": [
+       4
+      ],
+      "options": [
+       {
+        "code": "ISL 478E",
+        "name": "Entrepreneurship"
+       },
+       {
+        "code": "ISL 465E",
+        "name": "Int.to Entrepreneurship&Innov."
+       },
+       {
+        "code": "ING 103CO",
+        "name": "Profess.Communic.for Engineers"
+       },
+       {
+        "code": "ING 103SC",
+        "name": "Science Communication"
+       },
+       {
+        "code": "HUK 214E",
+        "name": "Protection of Technological Innovations"
+       },
+       {
+        "code": "HUK 216",
+        "name": "Telekomünikasyon Hukuku"
+       },
+       {
+        "code": "HUK 213E",
+        "name": "Occupational Safety and Health Law"
+       },
+       {
+        "code": "ITB 037E",
+        "name": "Knowledge, Language & Logic"
+       },
+       {
+        "code": "ITB 087E",
+        "name": "Media and Society"
+       },
+       {
+        "code": "ITB 094E",
+        "name": "International.Rel.and Globali."
+       },
+       {
+        "code": "ITB 095E",
+        "name": "Technology, Policy and Law"
+       },
+       {
+        "code": "ING 103ES",
+        "name": "Intercultural Citizenship in International Education"
+       },
+       {
+        "code": "HUK 217",
+        "name": "AR-GE Hukuku"
+       },
+       {
+        "code": "HUK 218E",
+        "name": "Commercial Law"
+       },
+       {
+        "code": "ITB 020E",
+        "name": "Formations of Modernity"
+       },
+       {
+        "code": "ITB 151E",
+        "name": "Human Resources and Management"
+       },
+       {
+        "code": "ITB 228E",
+        "name": "Gender Studies"
+       },
+       {
+        "code": "ITB 206E",
+        "name": "Issues in World Politics"
+       },
+       {
+        "code": "ITB 207E",
+        "name": "Ottoman History"
+       },
+       {
+        "code": "ITB 209E",
+        "name": "Türkiye in World Affairs"
+       },
+       {
+        "code": "ITB 217E",
+        "name": "Engineering Ethics"
+       },
+       {
+        "code": "ITB 233E",
+        "name": "Anthropology"
+       },
+       {
+        "code": "ITB 203E",
+        "name": "Sociology"
+       },
+       {
+        "code": "ITB 230E",
+        "name": "Disaster Awareness"
+       },
+       {
+        "code": "ITB 231E",
+        "name": "Volunteering Studies"
+       },
+       {
+        "code": "ITB 234E",
+        "name": "The Rise of Civilizations"
+       },
+       {
+        "code": "ITB 213E",
+        "name": "Toplics in Literature and Society"
+       },
+       {
+        "code": "ITB 219E",
+        "name": "Ethics"
+       },
+       {
+        "code": "ITB 179E",
+        "name": "Literatures of Intimate Separacies:Vizyones,Seyfettin,Armen"
+       },
+       {
+        "code": "ITB 202E",
+        "name": "World History"
+       },
+       {
+        "code": "ITB 215E",
+        "name": "Topics in Hist.and Society"
+       },
+       {
+        "code": "ITB 218E",
+        "name": "History of Science&Technology"
+       },
+       {
+        "code": "ITB 222E",
+        "name": "City and Society"
+       },
+       {
+        "code": "ITB 224E",
+        "name": "Environment and Society"
+       },
+       {
+        "code": "ITB 171E",
+        "name": "Science,Technology and Society"
+       },
+       {
+        "code": "ITB 201E",
+        "name": "Introduction to Humanities & Social Sciences"
+       },
+       {
+        "code": "ITB 205E",
+        "name": "Philosophy"
+       },
+       {
+        "code": "HUK 211",
+        "name": "Sosyal Güvenlik Hukuku"
+       },
+       {
+        "code": "HUK 212",
+        "name": "Sendika.&Toplu İş Sözl.Hukuku"
+       },
+       {
+        "code": "HUK 215",
+        "name": "Sözleşmeler Hukuku"
+       },
+       {
+        "code": "ITB 143E",
+        "name": "Durrel and Said : Orientalism Practiced and Theorized"
+       },
+       {
+        "code": "ITB 204E",
+        "name": "Political Science"
+       },
+       {
+        "code": "ITB 208E",
+        "name": "Formations of Modern Türkiye"
+       },
+       {
+        "code": "ITB 216E",
+        "name": "Economy and Society"
+       },
+       {
+        "code": "ITB 220E",
+        "name": "Psychology"
+       },
+       {
+        "code": "ITB 221E",
+        "name": "Anatolian Archaeology"
+       },
+       {
+        "code": "ITB 227E",
+        "name": "Political Theory"
+       }
+      ]
+     }
+    },
+    {
+     "elective": {
+      "title": "5th Sem. Elective Course I(MT)",
+      "groupId": "6441",
+      "credits": "2",
+      "ects": [
+       3
+      ],
+      "options": [
+       {
+        "code": "MUZ 351",
+        "name": "Arapça I"
+       },
+       {
+        "code": "MUZ 357",
+        "name": "İleri Osmanlıca I"
+       },
+       {
+        "code": "MUZ 361",
+        "name": "İbranice I"
+       },
+       {
+        "code": "MUZ 359",
+        "name": "Yunanca I"
+       },
+       {
+        "code": "MUZ 353",
+        "name": "Farsça I"
+       },
+       {
+        "code": "MUZ 367",
+        "name": "İtalyanca I"
+       },
+       {
+        "code": "MUZ 363",
+        "name": "Fransızca I"
+       },
+       {
+        "code": "MUZ 369",
+        "name": "İspanyolca I"
+       },
+       {
+        "code": "MUZ 355",
+        "name": "Rusça I"
+       },
+       {
+        "code": "MUZ 371",
+        "name": "Ermenice I"
+       },
+       {
+        "code": "MUZ 373",
+        "name": "Kürtçe I"
+       },
+       {
+        "code": "MUZ 365",
+        "name": "Almanca I"
+       }
+      ]
+     }
+    },
+    {
+     "elective": {
+      "title": "5th Sem. Elective CourseII(MT)",
+      "groupId": "6442",
+      "credits": "2",
+      "ects": [
+       3
+      ],
+      "options": [
+       {
+        "code": "MUT 131E",
+        "name": "Acoustics I"
+       },
+       {
+        "code": "MUZ 379E",
+        "name": "Religious Music I"
+       },
+       {
+        "code": "MUZ 375E",
+        "name": "Historical Music Notation Systems"
+       },
+       {
+        "code": "MUZ 377E",
+        "name": "17th Century Ottoman Music"
+       },
+       {
+        "code": "MTR 333E",
+        "name": "Tuning Systems I"
+       },
+       {
+        "code": "MTR 335E",
+        "name": "Makam Theory in Manuscripts I"
+       }
+      ]
+     }
+    },
+    {
+     "elective": {
+      "title": "Instrument III(MT)",
+      "groupId": "6443",
+      "credits": "1",
+      "ects": [
+       2
+      ],
+      "options": [
+       {
+        "code": "CAB 2101E",
+        "name": "Violin III"
+       },
+       {
+        "code": "CAB 251E",
+        "name": "Kanun III"
+       },
+       {
+        "code": "CAB 2013E",
+        "name": "Viola III"
+       },
+       {
+        "code": "CAB 257E",
+        "name": "Bağlama III"
+       },
+       {
+        "code": "CAB 259E",
+        "name": "Ud III"
+       },
+       {
+        "code": "CAB 263E",
+        "name": "Mey III"
+       },
+       {
+        "code": "CAB 265E",
+        "name": "Kaval III"
+       },
+       {
+        "code": "CAB 261E",
+        "name": "Ney III"
+       },
+       {
+        "code": "CAB 255E",
+        "name": "Tar III"
+       },
+       {
+        "code": "CAB 271E",
+        "name": "4 Strings Kemençe III"
+       },
+       {
+        "code": "CAB 275E",
+        "name": "Kemane III"
+       },
+       {
+        "code": "CAB 287E",
+        "name": "Guitar III"
+       },
+       {
+        "code": "CAB 291E",
+        "name": "Lavta III"
+       },
+       {
+        "code": "CAB 295E",
+        "name": "Violoncello III"
+       },
+       {
+        "code": "CAB 269E",
+        "name": "3 Strings Kemençe III"
+       }
+      ]
+     }
+    },
+    {
+     "course": {
+      "code": "MUZ 341E",
+      "name": "Seminar I",
+      "language": "English",
+      "required": "Z",
+      "ects": 2,
+      "tutorial": 2,
+      "type": "TM"
+     }
+    }
+   ]
+  },
+  {
+   "title": "6. Yarıyıl",
+   "items": [
+    {
+     "course": {
+      "code": "KMP 364E",
+      "name": "Form and Analysis in Western Classical Music",
+      "language": "English",
+      "required": "Z",
+      "credits": 2,
+      "ects": 3,
+      "theory": 1,
+      "tutorial": 2,
+      "type": "MT"
+     }
+    },
+    {
+     "course": {
+      "code": "KMP 362E",
+      "name": "Form and Analysis in Turkish Music II",
+      "language": "English",
+      "required": "Z",
+      "credits": 2,
+      "ects": 3,
+      "theory": 1,
+      "tutorial": 2,
+      "type": "MT"
+     }
+    },
+    {
+     "course": {
+      "code": "MUZ 322E",
+      "name": "Fieldwork",
+      "language": "English",
+      "required": "Z",
+      "credits": 2,
+      "ects": 3,
+      "theory": 1,
+      "tutorial": 2,
+      "type": "MT"
+     }
+    },
+    {
+     "course": {
+      "code": "MUZ 302E",
+      "name": "Music History VI",
+      "language": "English",
+      "required": "Z",
+      "credits": 3,
+      "ects": 4,
+      "theory": 3,
+      "type": "TM"
+     }
+    },
+    {
+     "course": {
+      "code": "MUZ 312E",
+      "name": "Introduction to World Music Culture",
+      "language": "English",
+      "required": "Z",
+      "credits": 2,
+      "ects": 4,
+      "theory": 2,
+      "type": "MT"
+     }
+    },
+    {
+     "course": {
+      "code": "MUZ 332E",
+      "name": "Transcription",
+      "language": "English",
+      "required": "Z",
+      "credits": 2,
+      "ects": 4,
+      "theory": 2,
+      "type": "MT"
+     }
+    },
+    {
+     "course": {
+      "code": "MUZ 342E",
+      "name": "Seminar II",
+      "language": "English",
+      "required": "Z",
+      "ects": 2,
+      "tutorial": 2,
+      "type": "TM"
+     }
+    },
+    {
+     "elective": {
+      "title": "6thSem.Elective Course I(MT)",
+      "groupId": "6444",
+      "credits": "2",
+      "ects": [
+       3
+      ],
+      "options": [
+       {
+        "code": "MUZ 358",
+        "name": "İleri Osmanlıca II"
+       },
+       {
+        "code": "MUZ 352",
+        "name": "Arapça II"
+       },
+       {
+        "code": "MUZ 356",
+        "name": "Rusça II"
+       },
+       {
+        "code": "MUZ 360",
+        "name": "Yunanca II"
+       },
+       {
+        "code": "MUZ 354",
+        "name": "Farsça II"
+       },
+       {
+        "code": "MUZ 374",
+        "name": "Kürtçe II"
+       },
+       {
+        "code": "MUZ 372",
+        "name": "Ermenice II"
+       },
+       {
+        "code": "MUZ 366",
+        "name": "Almanca II"
+       },
+       {
+        "code": "MUZ 368",
+        "name": "İtalyanca II"
+       },
+       {
+        "code": "MUZ 362",
+        "name": "İbranice II"
+       },
+       {
+        "code": "MUZ 364",
+        "name": "Fransızca II"
+       },
+       {
+        "code": "MUZ 370",
+        "name": "İspanyolca II"
+       }
+      ]
+     }
+    },
+    {
+     "elective": {
+      "title": "6thSem.Elective Course II(MT)",
+      "groupId": "6445",
+      "credits": "2",
+      "ects": [
+       3
+      ],
+      "options": [
+       {
+        "code": "KMP 368E",
+        "name": "Analysis Methods"
+       },
+       {
+        "code": "MUZ 378E",
+        "name": "18th Century Ottoman Music"
+       },
+       {
+        "code": "MUZ 380E",
+        "name": "Religious Music II"
+       },
+       {
+        "code": "MUZ 382E",
+        "name": "History of Jazzmusic"
+       },
+       {
+        "code": "MTR 336E",
+        "name": "Makam Theory in Manuscripts II"
+       },
+       {
+        "code": "MTR 334E",
+        "name": "Tuning Systems II"
+       }
+      ]
+     }
+    },
+    {
+     "elective": {
+      "title": "Instrument IV(MT)",
+      "groupId": "6446",
+      "credits": "1",
+      "ects": [
+       2
+      ],
+      "options": [
+       {
+        "code": "CAB 2102E",
+        "name": "Violin IV"
+       },
+       {
+        "code": "CAB 2014E",
+        "name": "Viola IV"
+       },
+       {
+        "code": "CAB 262E",
+        "name": "Ney IV"
+       },
+       {
+        "code": "CAB 266E",
+        "name": "Kaval IV"
+       },
+       {
+        "code": "CAB 288E",
+        "name": "Guitar IV"
+       },
+       {
+        "code": "CAB 256E",
+        "name": "Tar IV"
+       },
+       {
+        "code": "CAB 252E",
+        "name": "Kanun IV"
+       },
+       {
+        "code": "CAB 260E",
+        "name": "Ud IV"
+       },
+       {
+        "code": "CAB 258E",
+        "name": "Bağlama IV"
+       },
+       {
+        "code": "CAB 270E",
+        "name": "3 Strings Kemençe IV"
+       },
+       {
+        "code": "CAB 276E",
+        "name": "Kemane IV"
+       },
+       {
+        "code": "CAB 264E",
+        "name": "Mey IV"
+       },
+       {
+        "code": "CAB 272E",
+        "name": "4 Strings Kemençe IV"
+       },
+       {
+        "code": "CAB 292E",
+        "name": "Lavta IV"
+       },
+       {
+        "code": "CAB 296E",
+        "name": "Violoncello IV"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "title": "7. Yarıyıl",
+   "items": [
+    {
+     "course": {
+      "code": "MUZ 411E",
+      "name": "Introduction to Musical Cultures of Türkiye",
+      "language": "English",
+      "required": "Z",
+      "credits": 2,
+      "ects": 4,
+      "theory": 2,
+      "type": "TM"
+     }
+    },
+    {
+     "course": {
+      "code": "MUZ 441E",
+      "name": "Seminar III",
+      "language": "English",
+      "required": "Z",
+      "ects": 3,
+      "tutorial": 2,
+      "type": "TM"
+     }
+    },
+    {
+     "course": {
+      "code": "MUZ 401E",
+      "name": "Music History VII",
+      "language": "English",
+      "required": "Z",
+      "credits": 2,
+      "ects": 4,
+      "theory": 2,
+      "type": "TM"
+     }
+    },
+    {
+     "elective": {
+      "title": "7th Sem. Elective Course I(MT)",
+      "groupId": "6447",
+      "credits": "2",
+      "ects": [
+       3
+      ],
+      "options": [
+       {
+        "code": "MUZ 455",
+        "name": "Rusça III"
+       },
+       {
+        "code": "MUZ 457",
+        "name": "İleri Osmanlıca III"
+       },
+       {
+        "code": "MUZ 453",
+        "name": "Farsça III"
+       },
+       {
+        "code": "MUZ 463",
+        "name": "Fransızca III"
+       },
+       {
+        "code": "MUZ 451",
+        "name": "Arapça III"
+       },
+       {
+        "code": "MUZ 459",
+        "name": "Yunanca III"
+       },
+       {
+        "code": "MUZ 469",
+        "name": "İspanyolca III"
+       },
+       {
+        "code": "MUZ 471",
+        "name": "Ermenice III"
+       },
+       {
+        "code": "MUZ 465",
+        "name": "Almanca III"
+       },
+       {
+        "code": "MUZ 467",
+        "name": "İtalyanca III"
+       },
+       {
+        "code": "MUZ 461",
+        "name": "İbranice III"
+       },
+       {
+        "code": "MUZ 473",
+        "name": "Kürtçe III"
+       }
+      ]
+     }
+    },
+    {
+     "elective": {
+      "title": "7th Sem.Elective Course II(MT)",
+      "groupId": "6448",
+      "credits": "2",
+      "ects": [
+       3
+      ],
+      "options": [
+       {
+        "code": "MUZ 477E",
+        "name": "Introduction to Foundation of Ethnomusicology"
+       },
+       {
+        "code": "MUZ 479E",
+        "name": "Introduction to Popular Music"
+       },
+       {
+        "code": "MUZ 483E",
+        "name": "Music-Dance and Cultural Theory I"
+       },
+       {
+        "code": "MUZ 475E",
+        "name": "Turkish Folk Music I"
+       },
+       {
+        "code": "MUZ 481E",
+        "name": "Introduction to Music Anthropology"
+       }
+      ]
+     }
+    },
+    {
+     "elective": {
+      "title": "7thSem.Elective Course III(MT)",
+      "groupId": "6449",
+      "credits": "3",
+      "ects": [
+       4
+      ],
+      "options": [
+       {
+        "code": "MUZ 485E",
+        "name": "Introduction to Music Physiology"
+       },
+       {
+        "code": "MUZ 489E",
+        "name": "Introduction to Recent Debates in Musicology"
+       },
+       {
+        "code": "MUZ 487E",
+        "name": "Introduction to Music Philosophy"
+       },
+       {
+        "code": "MUZ 491E",
+        "name": "Critical Reading and Writing"
+       }
+      ]
+     }
+    },
+    {
+     "elective": {
+      "title": "Elective Course HSS",
+      "groupId": "6450",
+      "credits": "3",
+      "ects": [
+       4
+      ],
+      "options": [
+       {
+        "code": "ISL 478E",
+        "name": "Entrepreneurship"
+       },
+       {
+        "code": "ISL 465E",
+        "name": "Int.to Entrepreneurship&Innov."
+       },
+       {
+        "code": "ING 103CO",
+        "name": "Profess.Communic.for Engineers"
+       },
+       {
+        "code": "ING 103SC",
+        "name": "Science Communication"
+       },
+       {
+        "code": "HUK 214E",
+        "name": "Protection of Technological Innovations"
+       },
+       {
+        "code": "HUK 216",
+        "name": "Telekomünikasyon Hukuku"
+       },
+       {
+        "code": "HUK 213E",
+        "name": "Occupational Safety and Health Law"
+       },
+       {
+        "code": "ITB 037E",
+        "name": "Knowledge, Language & Logic"
+       },
+       {
+        "code": "ITB 087E",
+        "name": "Media and Society"
+       },
+       {
+        "code": "ITB 094E",
+        "name": "International.Rel.and Globali."
+       },
+       {
+        "code": "ITB 095E",
+        "name": "Technology, Policy and Law"
+       },
+       {
+        "code": "ING 103ES",
+        "name": "Intercultural Citizenship in International Education"
+       },
+       {
+        "code": "HUK 217",
+        "name": "AR-GE Hukuku"
+       },
+       {
+        "code": "HUK 218E",
+        "name": "Commercial Law"
+       },
+       {
+        "code": "ITB 020E",
+        "name": "Formations of Modernity"
+       },
+       {
+        "code": "ITB 151E",
+        "name": "Human Resources and Management"
+       },
+       {
+        "code": "ITB 228E",
+        "name": "Gender Studies"
+       },
+       {
+        "code": "ITB 206E",
+        "name": "Issues in World Politics"
+       },
+       {
+        "code": "ITB 207E",
+        "name": "Ottoman History"
+       },
+       {
+        "code": "ITB 209E",
+        "name": "Türkiye in World Affairs"
+       },
+       {
+        "code": "ITB 217E",
+        "name": "Engineering Ethics"
+       },
+       {
+        "code": "ITB 233E",
+        "name": "Anthropology"
+       },
+       {
+        "code": "ITB 203E",
+        "name": "Sociology"
+       },
+       {
+        "code": "ITB 230E",
+        "name": "Disaster Awareness"
+       },
+       {
+        "code": "ITB 231E",
+        "name": "Volunteering Studies"
+       },
+       {
+        "code": "ITB 234E",
+        "name": "The Rise of Civilizations"
+       },
+       {
+        "code": "ITB 213E",
+        "name": "Toplics in Literature and Society"
+       },
+       {
+        "code": "ITB 219E",
+        "name": "Ethics"
+       },
+       {
+        "code": "ITB 179E",
+        "name": "Literatures of Intimate Separacies:Vizyones,Seyfettin,Armen"
+       },
+       {
+        "code": "ITB 202E",
+        "name": "World History"
+       },
+       {
+        "code": "ITB 215E",
+        "name": "Topics in Hist.and Society"
+       },
+       {
+        "code": "ITB 218E",
+        "name": "History of Science&Technology"
+       },
+       {
+        "code": "ITB 222E",
+        "name": "City and Society"
+       },
+       {
+        "code": "ITB 224E",
+        "name": "Environment and Society"
+       },
+       {
+        "code": "ITB 171E",
+        "name": "Science,Technology and Society"
+       },
+       {
+        "code": "ITB 201E",
+        "name": "Introduction to Humanities & Social Sciences"
+       },
+       {
+        "code": "ITB 205E",
+        "name": "Philosophy"
+       },
+       {
+        "code": "HUK 211",
+        "name": "Sosyal Güvenlik Hukuku"
+       },
+       {
+        "code": "HUK 212",
+        "name": "Sendika.&Toplu İş Sözl.Hukuku"
+       },
+       {
+        "code": "HUK 215",
+        "name": "Sözleşmeler Hukuku"
+       },
+       {
+        "code": "ITB 143E",
+        "name": "Durrel and Said : Orientalism Practiced and Theorized"
+       },
+       {
+        "code": "ITB 204E",
+        "name": "Political Science"
+       },
+       {
+        "code": "ITB 208E",
+        "name": "Formations of Modern Türkiye"
+       },
+       {
+        "code": "ITB 216E",
+        "name": "Economy and Society"
+       },
+       {
+        "code": "ITB 220E",
+        "name": "Psychology"
+       },
+       {
+        "code": "ITB 221E",
+        "name": "Anatolian Archaeology"
+       },
+       {
+        "code": "ITB 227E",
+        "name": "Political Theory"
+       }
+      ]
+     }
+    },
+    {
+     "elective": {
+      "title": "7th Sem.Elective Course IV(MT)",
+      "groupId": "6451",
+      "credits": "3",
+      "ects": [
+       4
+      ],
+      "options": [
+       {
+        "code": "MUZ 429E",
+        "name": "Introduction to Foundations of Turkish Musicology"
+       },
+       {
+        "code": "MUZ 433E",
+        "name": "Musical Forms and Trends from Tanzimat to Present"
+       },
+       {
+        "code": "MUZ 437E",
+        "name": "Bibliography Studies"
+       },
+       {
+        "code": "MUZ 439E",
+        "name": "Military Music"
+       },
+       {
+        "code": "MUZ 443E",
+        "name": "Contemporary Music History"
+       },
+       {
+        "code": "MUZ 445E",
+        "name": "Antique Musics of Near East"
+       },
+       {
+        "code": "MUZ 431E",
+        "name": "Traditional Drama and Music"
+       },
+       {
+        "code": "MUZ 447E",
+        "name": "19th Century Ottoman Music"
+       },
+       {
+        "code": "MUZ 449E",
+        "name": "20th Century Turkish Music"
+       },
+       {
+        "code": "MTR 435E",
+        "name": "Musical Manuscripts"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "title": "8. Yarıyıl",
+   "items": [
+    {
+     "course": {
+      "code": "MUZ 402E",
+      "name": "Music History VIII",
+      "language": "English",
+      "required": "Z",
+      "credits": 2,
+      "ects": 3,
+      "theory": 2,
+      "type": "TM"
+     }
+    },
+    {
+     "course": {
+      "code": "MUZ 492E",
+      "name": "Graduation Thesis",
+      "language": "English",
+      "required": "Z",
+      "credits": 3,
+      "ects": 5,
+      "tutorial": 6,
+      "type": "MT"
+     }
+    },
+    {
+     "course": {
+      "code": "MUZ 442E",
+      "name": "Seminar IV",
+      "language": "English",
+      "required": "Z",
+      "ects": 3,
+      "tutorial": 2,
+      "type": "TM"
+     }
+    },
+    {
+     "course": {
+      "code": "ATA 103",
+      "name": "Atatürk İlke ve Ink.Tarihi",
+      "language": "Türkçe",
+      "required": "Z",
+      "credits": 4,
+      "ects": 4,
+      "theory": 4,
+      "type": "ITB"
+     }
+    },
+    {
+     "elective": {
+      "title": "8th Sem. Elective Course I(MT)",
+      "groupId": "6452",
+      "credits": "2",
+      "ects": [
+       3
+      ],
+      "options": [
+       {
+        "code": "MUZ 458",
+        "name": "İleri Osmanlıca IV"
+       },
+       {
+        "code": "MUZ 456",
+        "name": "Rusça IV"
+       },
+       {
+        "code": "MUZ 466",
+        "name": "Almanca IV"
+       },
+       {
+        "code": "MUZ 468",
+        "name": "İtalyanca IV"
+       },
+       {
+        "code": "MUZ 474",
+        "name": "Kürtçe IV"
+       },
+       {
+        "code": "MUZ 470",
+        "name": "İspanyolca IV"
+       },
+       {
+        "code": "MUZ 452",
+        "name": "Arapça IV"
+       },
+       {
+        "code": "MUZ 460",
+        "name": "Yunanca IV"
+       },
+       {
+        "code": "MUZ 464",
+        "name": "Fransızca IV"
+       },
+       {
+        "code": "MUZ 454",
+        "name": "Farsça IV"
+       },
+       {
+        "code": "MUZ 462",
+        "name": "İbranice IV"
+       },
+       {
+        "code": "MUZ 472",
+        "name": "Ermenice IV"
+       }
+      ]
+     }
+    },
+    {
+     "elective": {
+      "title": "8th Sem.Elective Course II(MT)",
+      "groupId": "6453",
+      "credits": "2",
+      "ects": [
+       3
+      ],
+      "options": [
+       {
+        "code": "MUZ 478E",
+        "name": "Introduction to Recent Debates in Ethnomusicology"
+       },
+       {
+        "code": "MUZ 480E",
+        "name": "Introduction to Popular Music in Türkiye"
+       },
+       {
+        "code": "MUZ 482E",
+        "name": "Introduction to Applied Ethnomusicology"
+       },
+       {
+        "code": "MUZ 476E",
+        "name": "Turkish Folk Music II"
+       },
+       {
+        "code": "MUZ 484E",
+        "name": "Music-Dance and Cultural Theory II"
+       }
+      ]
+     }
+    },
+    {
+     "elective": {
+      "title": "8thSem.Elective Course III(MT)",
+      "groupId": "6454",
+      "credits": "3",
+      "ects": [
+       4
+      ],
+      "options": [
+       {
+        "code": "MUZ 490E",
+        "name": "Introduction to Music Sociology"
+       },
+       {
+        "code": "MUZ 488E",
+        "name": "Introduction to Music Aesthetics"
+       },
+       {
+        "code": "MUZ 486E",
+        "name": "Introduction to Music Pedagogy"
+       }
+      ]
+     }
+    },
+    {
+     "elective": {
+      "title": "Elective Course HSS",
+      "groupId": "6455",
+      "credits": "3",
+      "ects": [
+       4
+      ],
+      "options": [
+       {
+        "code": "ISL 478E",
+        "name": "Entrepreneurship"
+       },
+       {
+        "code": "ISL 465E",
+        "name": "Int.to Entrepreneurship&Innov."
+       },
+       {
+        "code": "ING 103CO",
+        "name": "Profess.Communic.for Engineers"
+       },
+       {
+        "code": "ING 103SC",
+        "name": "Science Communication"
+       },
+       {
+        "code": "HUK 214E",
+        "name": "Protection of Technological Innovations"
+       },
+       {
+        "code": "HUK 216",
+        "name": "Telekomünikasyon Hukuku"
+       },
+       {
+        "code": "HUK 213E",
+        "name": "Occupational Safety and Health Law"
+       },
+       {
+        "code": "ITB 037E",
+        "name": "Knowledge, Language & Logic"
+       },
+       {
+        "code": "ITB 087E",
+        "name": "Media and Society"
+       },
+       {
+        "code": "ITB 094E",
+        "name": "International.Rel.and Globali."
+       },
+       {
+        "code": "ITB 095E",
+        "name": "Technology, Policy and Law"
+       },
+       {
+        "code": "ING 103ES",
+        "name": "Intercultural Citizenship in International Education"
+       },
+       {
+        "code": "HUK 217",
+        "name": "AR-GE Hukuku"
+       },
+       {
+        "code": "HUK 218E",
+        "name": "Commercial Law"
+       },
+       {
+        "code": "ITB 020E",
+        "name": "Formations of Modernity"
+       },
+       {
+        "code": "ITB 151E",
+        "name": "Human Resources and Management"
+       },
+       {
+        "code": "ITB 228E",
+        "name": "Gender Studies"
+       },
+       {
+        "code": "ITB 206E",
+        "name": "Issues in World Politics"
+       },
+       {
+        "code": "ITB 207E",
+        "name": "Ottoman History"
+       },
+       {
+        "code": "ITB 209E",
+        "name": "Türkiye in World Affairs"
+       },
+       {
+        "code": "ITB 217E",
+        "name": "Engineering Ethics"
+       },
+       {
+        "code": "ITB 233E",
+        "name": "Anthropology"
+       },
+       {
+        "code": "ITB 203E",
+        "name": "Sociology"
+       },
+       {
+        "code": "ITB 230E",
+        "name": "Disaster Awareness"
+       },
+       {
+        "code": "ITB 231E",
+        "name": "Volunteering Studies"
+       },
+       {
+        "code": "ITB 234E",
+        "name": "The Rise of Civilizations"
+       },
+       {
+        "code": "ITB 213E",
+        "name": "Toplics in Literature and Society"
+       },
+       {
+        "code": "ITB 219E",
+        "name": "Ethics"
+       },
+       {
+        "code": "ITB 179E",
+        "name": "Literatures of Intimate Separacies:Vizyones,Seyfettin,Armen"
+       },
+       {
+        "code": "ITB 202E",
+        "name": "World History"
+       },
+       {
+        "code": "ITB 214E",
+        "name": "The Modern Middle East"
+       },
+       {
+        "code": "ITB 215E",
+        "name": "Topics in Hist.and Society"
+       },
+       {
+        "code": "ITB 218E",
+        "name": "History of Science&Technology"
+       },
+       {
+        "code": "ITB 222E",
+        "name": "City and Society"
+       },
+       {
+        "code": "ITB 224E",
+        "name": "Environment and Society"
+       },
+       {
+        "code": "ITB 171E",
+        "name": "Science,Technology and Society"
+       },
+       {
+        "code": "ITB 201E",
+        "name": "Introduction to Humanities & Social Sciences"
+       },
+       {
+        "code": "ITB 205E",
+        "name": "Philosophy"
+       },
+       {
+        "code": "HUK 211",
+        "name": "Sosyal Güvenlik Hukuku"
+       },
+       {
+        "code": "HUK 212",
+        "name": "Sendika.&Toplu İş Sözl.Hukuku"
+       },
+       {
+        "code": "HUK 215",
+        "name": "Sözleşmeler Hukuku"
+       },
+       {
+        "code": "ITB 143E",
+        "name": "Durrel and Said : Orientalism Practiced and Theorized"
+       },
+       {
+        "code": "ITB 204E",
+        "name": "Political Science"
+       },
+       {
+        "code": "ITB 208E",
+        "name": "Formations of Modern Türkiye"
+       },
+       {
+        "code": "ITB 216E",
+        "name": "Economy and Society"
+       },
+       {
+        "code": "ITB 220E",
+        "name": "Psychology"
+       },
+       {
+        "code": "ITB 221E",
+        "name": "Anatolian Archaeology"
+       },
+       {
+        "code": "ITB 227E",
+        "name": "Political Theory"
+       },
+       {
+        "code": "ITB 235E",
+        "name": "Türkiye and EuropeanUnion"
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

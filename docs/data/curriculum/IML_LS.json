@@ -3,9 +3,9 @@
  "programName": "İmalat Mühendisliği Lisans",
  "faculty": "Makina Fakültesi",
  "level": "LS",
- "planLabel": "İmalat Mühendisliği Lisans Programı 2017-2018 / Güz ile 2026-2027 / Güz Dönemleri Arası",
- "totalCredits": "154,00",
- "totalEcts": "240,50",
+ "planLabel": "İmalat Mühendisliği Lisans Programı 2026-2027 / Güz Dönemi Sonrası",
+ "totalCredits": "141,50",
+ "totalEcts": "244,00",
  "semesters": [
   {
    "title": "1. Yarıyıl",
@@ -49,8 +49,8 @@
     {
      "course": {
       "code": "",
-      "name": "Genel Kimya I Laboratuvarı",
-      "language": "Türkçe",
+      "name": "General Chemistry I Lab",
+      "language": "English",
       "required": "Z",
       "credits": 1,
       "ects": 1.5,
@@ -73,14 +73,14 @@
     },
     {
      "course": {
-      "code": "MAK 105",
-      "name": "Makine Tasarımına Giriş",
+      "code": "MAK 107",
+      "name": "Makina Tasarımına Giriş",
       "language": "Türkçe",
       "required": "Z",
-      "credits": 3.5,
+      "credits": 2.5,
       "ects": 4,
       "theory": 2,
-      "tutorial": 3,
+      "tutorial": 1,
       "type": "TM"
      }
     },
@@ -98,32 +98,31 @@
     },
     {
      "course": {
-      "code": "DAN 101",
-      "name": "Akademik Danışmanlık",
-      "language": "Türkçe",
-      "required": "Z",
-      "credits": 1,
-      "ects": 1,
-      "tutorial": 2,
-      "type": "ITB"
-     }
-    },
-    {
-     "course": {
-      "code": "ING 112",
-      "name": "English I",
+      "code": "ING 100",
+      "name": "EAP Through Global Goals",
       "language": "English",
       "required": "Z",
       "credits": 3,
       "ects": 3.5,
       "theory": 3,
-      "type": "EC"
+      "type": "ITB"
+     }
+    },
+    {
+     "course": {
+      "code": "MAK 198",
+      "name": "Atölye: İşSağ.&Güv. Mak.Elema.",
+      "language": "Türkçe",
+      "required": "Z",
+      "ects": 1,
+      "lab": 2,
+      "type": "TM"
      }
     },
     {
      "elective": {
       "title": "Beden Eğitimi I (ITB)",
-      "groupId": "3368",
+      "groupId": "13584",
       "credits": "0",
       "ects": [
        1
@@ -187,12 +186,12 @@
    "items": [
     {
      "course": {
-      "code": "MAK 200",
-      "name": "Atölye",
+      "code": "MAK 199",
+      "name": "Atölye:CAD Mod.Tersine Müh.",
       "language": "Türkçe",
       "required": "Z",
-      "ects": 6.5,
-      "lab": 8,
+      "ects": 1,
+      "lab": 2,
       "type": "TM"
      }
     },
@@ -261,33 +260,45 @@
     },
     {
      "course": {
-      "code": "MAK 114",
-      "name": "Lineer Cebir ve Uygulamaları",
+      "code": "MEK 207",
+      "name": "Mühendislik Mekaniği",
       "language": "Türkçe",
       "required": "Z",
-      "credits": 2.5,
-      "ects": 4,
-      "theory": 2,
-      "tutorial": 1,
-      "type": "TB"
+      "credits": 4,
+      "ects": 4.5,
+      "theory": 3,
+      "tutorial": 2,
+      "type": "TM"
      }
     },
     {
      "course": {
-      "code": "ING 201",
-      "name": "English III",
+      "code": "",
+      "name": "Basics of Academic Writing",
       "language": "English",
       "required": "Z",
-      "credits": 3,
+      "credits": 2,
       "ects": 3.5,
-      "theory": 3,
-      "type": "EC"
+      "theory": 1,
+      "tutorial": 2,
+      "type": "ITB"
+     }
+    },
+    {
+     "course": {
+      "code": "DAN 102",
+      "name": "Girişimcilik & Kariyer Danış.",
+      "language": "Türkçe",
+      "required": "Z",
+      "ects": 1,
+      "tutorial": 2,
+      "type": "ITB"
      }
     },
     {
      "elective": {
       "title": "Beden Eğitimi II (ITB)",
-      "groupId": "3384",
+      "groupId": "13585",
       "credits": "0",
       "ects": [
        1
@@ -363,37 +374,51 @@
     },
     {
      "course": {
-      "code": "MEK 207",
-      "name": "Mühendislik Mekaniği",
+      "code": "MAK 114",
+      "name": "Lineer Cebir ve Uygulamaları",
       "language": "Türkçe",
       "required": "Z",
-      "credits": 4,
-      "ects": 4.5,
-      "theory": 3,
-      "tutorial": 2,
+      "credits": 2.5,
+      "ects": 4,
+      "theory": 2,
+      "tutorial": 1,
+      "type": "TB"
+     }
+    },
+    {
+     "course": {
+      "code": "MAK 205",
+      "name": "Mukavemet I",
+      "language": "Türkçe",
+      "required": "Z",
+      "credits": 2.5,
+      "ects": 4,
+      "theory": 2,
+      "tutorial": 1,
       "type": "TM"
      }
     },
     {
      "course": {
-      "code": "TUR 101",
-      "name": "Türk Dili I",
-      "language": "Türkçe",
+      "code": "MAK 209E",
+      "name": "Probability and Statistics",
+      "language": "English",
       "required": "Z",
-      "credits": 2,
-      "ects": 2,
+      "credits": 2.5,
+      "ects": 4,
       "theory": 2,
-      "type": "ITB"
+      "tutorial": 1,
+      "type": "TB"
      }
     },
     {
      "course": {
-      "code": "MAK 213",
+      "code": "MAK 223",
       "name": "Malzeme Bilimi",
       "language": "Türkçe",
       "required": "Z",
       "credits": 3,
-      "ects": 5.5,
+      "ects": 4,
       "theory": 2,
       "tutorial": 1,
       "lab": 1,
@@ -402,34 +427,43 @@
     },
     {
      "course": {
-      "code": "MAK 211E",
-      "name": "Probability and Statistics",
-      "language": "English",
-      "required": "Z",
-      "credits": 2.5,
-      "ects": 4.5,
-      "theory": 2,
-      "tutorial": 1,
-      "type": "TB"
-     }
-    },
-    {
-     "course": {
-      "code": "IML 205",
-      "name": "Termodinamik",
+      "code": "MAK 231",
+      "name": "Termodinamik I",
       "language": "Türkçe",
       "required": "Z",
       "credits": 2.5,
-      "ects": 3.5,
+      "ects": 4,
       "theory": 2,
       "tutorial": 1,
       "type": "TM"
      }
     },
     {
+     "course": {
+      "code": "MAK 298",
+      "name": "Atölye: Malzemeler ve İmalat Yöntemleri",
+      "language": "Türkçe",
+      "required": "Z",
+      "ects": 1,
+      "lab": 2,
+      "type": "TM"
+     }
+    },
+    {
+     "course": {
+      "code": "TUR 121",
+      "name": "Türk Dili I",
+      "language": "Türkçe",
+      "required": "Z",
+      "ects": 2,
+      "theory": 2,
+      "type": "ITB"
+     }
+    },
+    {
      "elective": {
       "title": "3.yy Elective Course (ITB)",
-      "groupId": "3389",
+      "groupId": "13586",
       "credits": "3",
       "ects": [
        4
@@ -870,13 +904,13 @@
     },
     {
      "course": {
-      "code": "MUK 205",
-      "name": "Mukavemet",
+      "code": "MAK 206",
+      "name": "Mukavemet II",
       "language": "Türkçe",
       "required": "Z",
-      "credits": 4.5,
-      "ects": 6,
-      "theory": 4,
+      "credits": 2.5,
+      "ects": 4,
+      "theory": 2,
       "tutorial": 1,
       "type": "TM"
      }
@@ -896,11 +930,10 @@
     },
     {
      "course": {
-      "code": "TUR 102",
+      "code": "TUR 122",
       "name": "Türk Dili II",
       "language": "Türkçe",
       "required": "Z",
-      "credits": 2,
       "ects": 2,
       "theory": 2,
       "type": "ITB"
@@ -920,13 +953,11 @@
     },
     {
      "course": {
-      "code": "MAK 230E",
-      "name": "Alg.Dev.& Comp.App.with Python",
-      "language": "English",
+      "code": "MAK 299",
+      "name": "Atölye: Elektromekanik Sistemler",
+      "language": "Türkçe",
       "required": "Z",
-      "credits": 2,
-      "ects": 4.5,
-      "theory": 1,
+      "ects": 1,
       "lab": 2,
       "type": "TM"
      }
@@ -947,7 +978,7 @@
     {
      "elective": {
       "title": "4. yy Seçmeli Ders (ITB)",
-      "groupId": "3390",
+      "groupId": "13587",
       "credits": "3",
       "ects": [
        4
@@ -1083,28 +1114,27 @@
    "items": [
     {
      "course": {
-      "code": "MAK 312",
-      "name": "Ölçme Değerlendirme",
+      "code": "EKO 201",
+      "name": "Ekonomi",
       "language": "Türkçe",
       "required": "Z",
       "credits": 3,
-      "ects": 4.5,
-      "theory": 2,
-      "lab": 2,
-      "type": "MT"
+      "ects": 4,
+      "theory": 3,
+      "type": "ITB"
      }
     },
     {
      "course": {
-      "code": "MAK 333",
+      "code": "MAK 305",
       "name": "Sistem Dinamiği ve Kontrol",
       "language": "Türkçe",
       "required": "Z",
-      "credits": 3.5,
+      "credits": 3,
       "ects": 5,
-      "theory": 3,
-      "tutorial": 1,
-      "type": "MT"
+      "theory": 2,
+      "tutorial": 2,
+      "type": "TM"
      }
     },
     {
@@ -1148,14 +1178,25 @@
     },
     {
      "course": {
-      "code": "IML 305",
+      "code": "MAK 303",
       "name": "Isı Geçişi",
       "language": "Türkçe",
       "required": "Z",
-      "credits": 2.5,
+      "credits": 3,
       "ects": 5,
       "theory": 2,
-      "tutorial": 1,
+      "tutorial": 2,
+      "type": "TM"
+     }
+    },
+    {
+     "course": {
+      "code": "MAK 398",
+      "name": "Atölye: Kavramsal Tasarım",
+      "language": "Türkçe",
+      "required": "Z",
+      "ects": 1,
+      "lab": 2,
       "type": "TM"
      }
     }
@@ -1175,18 +1216,6 @@
       "theory": 2,
       "tutorial": 1,
       "type": "MT"
-     }
-    },
-    {
-     "course": {
-      "code": "EKO 201",
-      "name": "Ekonomi",
-      "language": "Türkçe",
-      "required": "Z",
-      "credits": 3,
-      "ects": 4,
-      "theory": 3,
-      "type": "ITB"
      }
     },
     {
@@ -1243,20 +1272,31 @@
     },
     {
      "course": {
-      "code": "DAN 301",
-      "name": "Kariyer Danışmanlığı",
-      "language": "Türkçe",
+      "code": "MAK 304E",
+      "name": "Meaurement Laboratory",
+      "language": "English",
       "required": "Z",
       "credits": 1,
+      "ects": 3,
+      "lab": 2,
+      "type": "MT"
+     }
+    },
+    {
+     "course": {
+      "code": "MAK 399",
+      "name": "Atölye: Prototipleme",
+      "language": "Türkçe",
+      "required": "Z",
       "ects": 1,
-      "tutorial": 2,
-      "type": "ITB"
+      "lab": 2,
+      "type": "TM"
      }
     },
     {
      "elective": {
       "title": "Seçime Bağlı Ders(TB)",
-      "groupId": "3399",
+      "groupId": "13588",
       "credits": "2,5",
       "ects": [
        5
@@ -1280,11 +1320,10 @@
    "items": [
     {
      "course": {
-      "code": "ATA 101",
+      "code": "ATA 121",
       "name": "Atatürk İlk & İnkılap Trh I",
       "language": "Türkçe",
       "required": "Z",
-      "credits": 2,
       "ects": 2,
       "theory": 2,
       "type": "ITB"
@@ -1318,11 +1357,10 @@
     {
      "elective": {
       "title": "7.yy Seçmeli Ders I (MT)",
-      "groupId": "3414",
+      "groupId": "13589",
       "credits": "3",
       "ects": [
        4,
-       5,
        5.5
       ],
       "options": [
@@ -1335,10 +1373,6 @@
         "name": "Lean Production Systems"
        },
        {
-        "code": "IML 427E",
-        "name": "Occupational Safety in Manufacturing"
-       },
-       {
         "code": "IML 460E",
         "name": "Plant Planning and Placing"
        }
@@ -1348,7 +1382,7 @@
     {
      "elective": {
       "title": "7.yy Seçmeli Ders II (MT)",
-      "groupId": "3415",
+      "groupId": "13590",
       "credits": "2,5",
       "ects": [
        4,
@@ -1366,6 +1400,10 @@
        {
         "code": "MAK 4032E",
         "name": "Metal Forming"
+       },
+       {
+        "code": "IML 465",
+        "name": "İleri İmalat Yöntemleri"
        }
       ]
      }
@@ -1373,19 +1411,13 @@
     {
      "elective": {
       "title": "7.yy Seçmeli Ders III (MT)",
-      "groupId": "3417",
+      "groupId": "13592",
       "credits": "2,5 / 3",
       "ects": [
        4,
-       4.5,
-       5,
        5.5
       ],
       "options": [
-       {
-        "code": "MAK 315E",
-        "name": "Mechanical Vibrations"
-       },
        {
         "code": "MAK 4015E",
         "name": "Materials Sel.in Dsgn and Mnfc"
@@ -1439,10 +1471,6 @@
         "name": "Group Technology and Flexible Manufacturing Systems"
        },
        {
-        "code": "TEK 361E",
-        "name": "Mechanisms"
-       },
-       {
         "code": "END 445E",
         "name": "Lean Production Systems"
        },
@@ -1455,12 +1483,16 @@
         "name": "Fluid Power Control"
        },
        {
-        "code": "IML 427E",
-        "name": "Occupational Safety in Manufacturing"
-       },
-       {
         "code": "IML 460E",
         "name": "Plant Planning and Placing"
+       },
+       {
+        "code": "MAK 309E",
+        "name": "Mechanical Vibrations"
+       },
+       {
+        "code": "IML 465",
+        "name": "İleri İmalat Yöntemleri"
        }
       ]
      }
@@ -1468,7 +1500,7 @@
     {
      "elective": {
       "title": "7.yy Seçime Bağlı Ders (ITB)",
-      "groupId": "3416",
+      "groupId": "13591",
       "credits": "3",
       "ects": [
        4
@@ -1496,11 +1528,10 @@
    "items": [
     {
      "course": {
-      "code": "ATA 102",
+      "code": "ATA 122",
       "name": "Atatürk İlk & İnkılap Trh II",
       "language": "Türkçe",
       "required": "Z",
-      "credits": 2,
       "ects": 2,
       "theory": 2,
       "type": "ITB"
@@ -1546,12 +1577,12 @@
     },
     {
      "course": {
-      "code": "MAK 405",
-      "name": "Mak. Müh. Yenilikçi Tas. Yönt.",
-      "language": "Türkçe",
+      "code": "IML 408E",
+      "name": "Digital Techniques and AI in Manufacturing.",
+      "language": "English",
       "required": "Z",
       "credits": 2,
-      "ects": 4,
+      "ects": 7.5,
       "theory": 1,
       "tutorial": 2,
       "type": "MT"
@@ -1560,18 +1591,16 @@
     {
      "elective": {
       "title": "8.yy Seçimeli Ders I (MT)",
-      "groupId": "3431",
+      "groupId": "13593",
       "credits": "2,5 / 3",
       "ects": [
        4,
-       4.5,
-       5,
        5.5
       ],
       "options": [
        {
-        "code": "MAK 315E",
-        "name": "Mechanical Vibrations"
+        "code": "MAK 4015E",
+        "name": "Materials Sel.in Dsgn and Mnfc"
        },
        {
         "code": "MAK 4019E",
@@ -1622,10 +1651,6 @@
         "name": "Group Technology and Flexible Manufacturing Systems"
        },
        {
-        "code": "TEK 361E",
-        "name": "Mechanisms"
-       },
-       {
         "code": "END 445E",
         "name": "Lean Production Systems"
        },
@@ -1638,12 +1663,16 @@
         "name": "Fluid Power Control"
        },
        {
-        "code": "IML 427E",
-        "name": "Occupational Safety in Manufacturing"
-       },
-       {
         "code": "IML 460E",
         "name": "Plant Planning and Placing"
+       },
+       {
+        "code": "MAK 309E",
+        "name": "Mechanical Vibrations"
+       },
+       {
+        "code": "IML 465",
+        "name": "İleri İmalat Yöntemleri"
        }
       ]
      }
@@ -1651,7 +1680,7 @@
     {
      "elective": {
       "title": "8.yy Seçimeli Ders II (MT)",
-      "groupId": "3432",
+      "groupId": "13594",
       "credits": "2,5",
       "ects": [
        5.5
@@ -1679,7 +1708,7 @@
     {
      "elective": {
       "title": "8.yy Seçimeli Ders III (MT)",
-      "groupId": "3433",
+      "groupId": "13595",
       "credits": "2,5",
       "ects": [
        4,

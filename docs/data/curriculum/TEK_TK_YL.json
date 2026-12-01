@@ -5,7 +5,7 @@
  "level": "YL",
  "planLabel": "Tekstil Mühendisliği Yüksek Lisans Programı 2025-2026 Güz Dönemi Sonrası",
  "totalCredits": "24,00",
- "totalEcts": "97,50",
+ "totalEcts": "105,00",
  "totalEctsComputed": true,
  "semesters": [
   {
@@ -28,6 +28,17 @@
       "required": "Z",
       "ects": 7.5,
       "theory": 2
+     }
+    },
+    {
+     "course": {
+      "code": "LEE 903E",
+      "name": "Project Cycle Management",
+      "language": "English / Türkçe",
+      "required": "Z",
+      "credits": 3,
+      "ects": 7.5,
+      "theory": 3
      }
     },
     {
@@ -164,6 +175,27 @@
     },
     {
      "elective": {
+      "title": "Seçime Bağlı Ders I",
+      "groupId": "12935",
+      "options": null
+     }
+    },
+    {
+     "elective": {
+      "title": "Seçime Bağlı Ders II",
+      "groupId": "12936",
+      "options": null
+     }
+    },
+    {
+     "elective": {
+      "title": "Seçime Bağlı Ders III",
+      "groupId": "12937",
+      "options": null
+     }
+    },
+    {
+     "elective": {
       "title": "Zorunlu Seçmeli Ders III",
       "groupId": "12942",
       "credits": "3",
@@ -196,34 +228,6 @@
         "name": "Advanced Fibre Science"
        }
       ]
-     }
-    },
-    {
-     "elective": {
-      "title": "Seçime Bağlı Ders I",
-      "groupId": "12935",
-      "options": null
-     }
-    },
-    {
-     "elective": {
-      "title": "Seçime Bağlı Ders II",
-      "groupId": "12936",
-      "options": null
-     }
-    },
-    {
-     "elective": {
-      "title": "Seçime Bağlı Ders III",
-      "groupId": "12937",
-      "options": null
-     }
-    },
-    {
-     "elective": {
-      "title": "Seçime Bağlı Ders IV",
-      "groupId": "12938",
-      "options": null
      }
     }
    ]

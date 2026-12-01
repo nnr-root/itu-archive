@@ -5,7 +5,7 @@
  "level": "YL",
  "planLabel": "Deprem Mühendisliği Yüksek Lisans Programı 2026-2027 / Güz Dönemi Sonrası",
  "totalCredits": "24,00",
- "totalEcts": "97,50",
+ "totalEcts": "105,00",
  "totalEctsComputed": true,
  "semesters": [
   {
@@ -28,6 +28,17 @@
       "required": "Z",
       "ects": 7.5,
       "theory": 2
+     }
+    },
+    {
+     "course": {
+      "code": "LEE 903E",
+      "name": "Proje Döngüsü Yönetimi",
+      "language": "Türkçe / English",
+      "required": "Z",
+      "credits": 3,
+      "ects": 7.5,
+      "theory": 3
      }
     },
     {
@@ -172,13 +183,6 @@
      "elective": {
       "title": "Seçime Bağlı Ders III",
       "groupId": "13338",
-      "options": null
-     }
-    },
-    {
-     "elective": {
-      "title": "Seçime Bağlı Ders IV",
-      "groupId": "13339",
       "options": null
      }
     }

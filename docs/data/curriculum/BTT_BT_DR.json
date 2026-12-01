@@ -3,9 +3,9 @@
  "programName": "Bilim ve Teknoloji Tarihi Doktora",
  "faculty": "Lisansüstü Eğitim Enstitüsü",
  "level": "DR",
- "planLabel": "Bilim ve Teknoloji Tarihi Doktora Programı 2022-2023 / Bahar Dönemi Sonrası",
+ "planLabel": "Bilim ve Teknoloji Tarihi Doktora Programı 2022-2023 / Bahar Dönemi Öncesi",
  "totalCredits": "21,00",
- "totalEcts": "195,00",
+ "totalEcts": "187,50",
  "totalEctsComputed": true,
  "semesters": [
   {
@@ -42,78 +42,49 @@
     {
      "elective": {
       "title": "Zorunlu Seçmeli ABD Dersi I",
-      "groupId": "10129",
+      "groupId": "10122",
       "options": null
      }
     },
     {
      "elective": {
       "title": "Zorunlu Seçmeli ABD Dersi II",
-      "groupId": "10130",
+      "groupId": "10123",
       "options": null
      }
     },
     {
      "elective": {
       "title": "Zorunlu Seçmeli ABD Dersi III",
-      "groupId": "10131",
+      "groupId": "10124",
       "options": null
      }
     },
     {
      "elective": {
       "title": "Zorunlu Seçmeli ABD Dersi IV",
-      "groupId": "10132",
+      "groupId": "10125",
       "options": null
      }
     },
     {
      "elective": {
-      "title": "LEE Seçmeli Dersi",
-      "groupId": "10133",
-      "credits": "3",
-      "ects": [
-       7.5
-      ],
-      "options": [
-       {
-        "code": "LEE 901E",
-        "name": "Academic Entrepreneurship"
-       },
-       {
-        "code": "LEE 905E",
-        "name": "Inovations Techniques and Patent Processes"
-       },
-       {
-        "code": "LEE 903E",
-        "name": "Project Cycle Management"
-       },
-       {
-        "code": "LEE 904E",
-        "name": "Directed Studies"
-       },
-       {
-        "code": "LEE 906E",
-        "name": "Blockchain Technology for Creative Industries"
-       },
-       {
-        "code": "LEE 907E",
-        "name": "Ethics of Technology"
-       }
-      ]
-     }
-    },
-    {
-     "elective": {
       "title": "Seçime Bağlı Ders I",
-      "groupId": "10134",
+      "groupId": "10126",
       "options": null
      }
     },
     {
      "elective": {
       "title": "Seçime Bağlı Ders II",
-      "groupId": "10135",
+      "groupId": "10127",
+      "options": null
+     }
+    },
+    {
+     "elective": {
+      "title": "Seçime Bağlı Ders III",
+      "groupId": "10128",
       "options": null
      }
     }

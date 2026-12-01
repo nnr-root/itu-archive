@@ -3,9 +3,9 @@
  "programName": "Gemi İnşaatı ve Gemi Makinaları Mühendisliği Yüksek Lisans",
  "faculty": "Lisansüstü Eğitim Enstitüsü",
  "level": "YL",
- "planLabel": "Gemi İnşaatı ve Gemi Makinaları Mühendisliği Yüksek Lisans Programı 2025-2026 Güz Dönemi Sonrası",
+ "planLabel": "Gemi İnşaatı ve Gemi Makinaları Mühendisliği Yüksek Lisans Programı 2026-2027 Güz Dönemi Sonrası",
  "totalCredits": "24,00",
- "totalEcts": "97,50",
+ "totalEcts": "105,00",
  "totalEctsComputed": true,
  "semesters": [
   {
@@ -31,9 +31,20 @@
      }
     },
     {
+     "course": {
+      "code": "LEE 903E",
+      "name": "Proje Döngüsü Yönetimi",
+      "language": "Türkçe / English",
+      "required": "Z",
+      "credits": 3,
+      "ects": 7.5,
+      "theory": 3
+     }
+    },
+    {
      "elective": {
       "title": "Zorunlu Matematik Dersi",
-      "groupId": "12951",
+      "groupId": "13786",
       "credits": "3",
       "ects": [
        7.5
@@ -61,7 +72,7 @@
     {
      "elective": {
       "title": "Zorunlu Seçmeli Ders I",
-      "groupId": "12952",
+      "groupId": "13787",
       "credits": "3",
       "ects": [
        7.5
@@ -93,7 +104,7 @@
     {
      "elective": {
       "title": "Zorunlu Seçmeli Ders II",
-      "groupId": "12953",
+      "groupId": "13788",
       "credits": "3",
       "ects": [
        7.5
@@ -125,7 +136,7 @@
     {
      "elective": {
       "title": "Zorunlu Seçmeli Ders III",
-      "groupId": "12954",
+      "groupId": "13789",
       "credits": "3",
       "ects": [
        7.5
@@ -157,28 +168,21 @@
     {
      "elective": {
       "title": "Seçime Bağlı Ders I",
-      "groupId": "12955",
+      "groupId": "13790",
       "options": null
      }
     },
     {
      "elective": {
       "title": "Seçime Bağlı Ders II",
-      "groupId": "12956",
+      "groupId": "13791",
       "options": null
      }
     },
     {
      "elective": {
       "title": "Seçime Bağlı Ders III",
-      "groupId": "12957",
-      "options": null
-     }
-    },
-    {
-     "elective": {
-      "title": "Seçime Bağlı Ders IV",
-      "groupId": "12958",
+      "groupId": "13792",
       "options": null
      }
     }

@@ -12,16 +12,16 @@
   "name": "Yapay Zeka ve Veri Mühendisliği (İngilizce) Lisans"
  },
  {
-  "code": "BLGE_LS",
-  "faculty": "Bilgisayar ve Bilişim Fakültesi",
-  "level": "LS",
-  "name": "Bilgisayar Mühendisliği (İngilizce) Lisans"
- },
- {
   "code": "DUI_LS",
   "faculty": "Denizcilik Fakültesi",
   "level": "LS",
   "name": "Deniz Ulaştırma İşletme Mühendisliği Lisans"
+ },
+ {
+  "code": "BLGE_LS",
+  "faculty": "Bilgisayar ve Bilişim Fakültesi",
+  "level": "LS",
+  "name": "Bilgisayar Mühendisliği (İngilizce) Lisans"
  },
  {
   "code": "BLG_LS",
@@ -102,6 +102,12 @@
   "name": "Robotik ve Otonom Sistemleri Mühendisliği Lisans"
  },
  {
+  "code": "TEL_LS",
+  "faculty": "Elektrik - Elektronik Fakültesi",
+  "level": "LS",
+  "name": "Telekomünikasyon Mühendisliği Lisans"
+ },
+ {
   "code": "KOME_LS",
   "faculty": "Elektrik - Elektronik Fakültesi",
   "level": "LS",
@@ -114,28 +120,22 @@
   "name": "Robotik ve Otonom Sistemleri Mühendisliği (İngilizce) Lisans"
  },
  {
-  "code": "TEL_LS",
-  "faculty": "Elektrik - Elektronik Fakültesi",
-  "level": "LS",
-  "name": "Telekomünikasyon Mühendisliği Lisans"
- },
- {
   "code": "BIOE_LS",
   "faculty": "Fen - Edebiyat Fakültesi",
   "level": "LS",
   "name": "Moleküler Biyoloji ve Genetik (İngilizce) Lisans"
  },
  {
-  "code": "FIZ_LS",
-  "faculty": "Fen - Edebiyat Fakültesi",
-  "level": "LS",
-  "name": "Fizik Mühendisliği Lisans"
- },
- {
   "code": "FZT_LS",
   "faculty": "Fen - Edebiyat Fakültesi",
   "level": "LS",
   "name": "Fizik"
+ },
+ {
+  "code": "FIZ_LS",
+  "faculty": "Fen - Edebiyat Fakültesi",
+  "level": "LS",
+  "name": "Fizik Mühendisliği Lisans"
  },
  {
   "code": "MAT_LS",
@@ -156,10 +156,10 @@
   "name": "Kimya (İngilizce) Lisans"
  },
  {
-  "code": "MATE_LS",
-  "faculty": "Fen - Edebiyat Fakültesi",
+  "code": "GEM_LS",
+  "faculty": "Gemi İnşaatı ve Deniz Bilimleri Fakültesi",
   "level": "LS",
-  "name": "Matematik Mühendisliği (İngilizce) Lisans"
+  "name": "Gemi İnşaatı ve Gemi Makinaları Mühendisliği Lisans"
  },
  {
   "code": "DEN_LS",
@@ -168,10 +168,10 @@
   "name": "Gemi ve Deniz Teknolojisi Mühendisliği Lisans"
  },
  {
-  "code": "GEM_LS",
-  "faculty": "Gemi İnşaatı ve Deniz Bilimleri Fakültesi",
+  "code": "MTT_LS",
+  "faculty": "Fen - Edebiyat Fakültesi",
   "level": "LS",
-  "name": "Gemi İnşaatı ve Gemi Makinaları Mühendisliği Lisans"
+  "name": "Matematik"
  },
  {
   "code": "DENE_LS",
@@ -204,16 +204,16 @@
   "name": "Gemi İnşaatı ve Gemi Makinaları Mühendisliği (İngilizce) Lisans"
  },
  {
-  "code": "MTT_LS",
-  "faculty": "Fen - Edebiyat Fakültesi",
-  "level": "LS",
-  "name": "Matematik"
- },
- {
   "code": "GEOE_LS",
   "faculty": "İnşaat Fakültesi",
   "level": "LS",
   "name": "Geomatik Mühendisliği (İngilizce) Lisans"
+ },
+ {
+  "code": "FIZE_LS",
+  "faculty": "Fen - Edebiyat Fakültesi",
+  "level": "LS",
+  "name": "Fizik Mühendisliği (İngilizce) Lisans"
  },
  {
   "code": "HTA_LS",
@@ -232,6 +232,12 @@
   "faculty": "İnşaat Fakültesi",
   "level": "LS",
   "name": "İnşaat Mühendisliği Lisans"
+ },
+ {
+  "code": "MATE_LS",
+  "faculty": "Fen - Edebiyat Fakültesi",
+  "level": "LS",
+  "name": "Matematik Mühendisliği (İngilizce) Lisans"
  },
  {
   "code": "INSE_LS",
@@ -264,22 +270,16 @@
   "name": "Endüstri Mühendisliği (İngilizce) (TAU)"
  },
  {
-  "code": "FIZE_LS",
-  "faculty": "Fen - Edebiyat Fakültesi",
+  "code": "ISLE_LS",
+  "faculty": "İşletme Fakültesi",
   "level": "LS",
-  "name": "Fizik Mühendisliği (İngilizce) Lisans"
+  "name": "İşletme Mühendisliği (İngilizce) Lisans"
  },
  {
   "code": "ISL_LS",
   "faculty": "İşletme Fakültesi",
   "level": "LS",
   "name": "İşletme Mühendisliği Lisans"
- },
- {
-  "code": "ISLE_LS",
-  "faculty": "İşletme Fakültesi",
-  "level": "LS",
-  "name": "İşletme Mühendisliği (İngilizce) Lisans"
  },
  {
   "code": "ARC_LS",
@@ -300,6 +300,12 @@
   "name": "Veri Bilimi ve Analitiği (İngilizce) Lisans"
  },
  {
+  "code": "IAD_LS",
+  "faculty": "İTÜ-KKTC Eğitim-Araştırma Yerleşkeleri",
+  "level": "LS",
+  "name": "İç Mimarlık (İngilizce) (KKTC) Lisans"
+ },
+ {
   "code": "EFN_LS",
   "faculty": "İTÜ-KKTC Eğitim-Araştırma Yerleşkeleri",
   "level": "LS",
@@ -312,22 +318,10 @@
   "name": "Denizcilik İşletmeleri Yönetimi (İngilizce) (KKTC) Lisans"
  },
  {
-  "code": "IAD_LS",
-  "faculty": "İTÜ-KKTC Eğitim-Araştırma Yerleşkeleri",
-  "level": "LS",
-  "name": "İç Mimarlık (İngilizce) (KKTC) Lisans"
- },
- {
   "code": "IND_LS",
   "faculty": "İTÜ-KKTC Eğitim-Araştırma Yerleşkeleri",
   "level": "LS",
   "name": "Endüstri Mühendisliği (İngilizce) (KKTC) Lisans"
- },
- {
-  "code": "EEE_LS",
-  "faculty": "İTÜ-KKTC Eğitim-Araştırma Yerleşkeleri",
-  "level": "LS",
-  "name": "Elektrik - Elektronik Mühendisliği (İngilizce) (KKTC) Lisans"
  },
  {
   "code": "MEN_LS",
@@ -336,16 +330,22 @@
   "name": "Gemi Makinaları İşletme Mühendisliği (İngilizce) (KKTC) Lisans"
  },
  {
-  "code": "MTM_LS",
+  "code": "EEE_LS",
   "faculty": "İTÜ-KKTC Eğitim-Araştırma Yerleşkeleri",
   "level": "LS",
-  "name": "Deniz Ulaştırma İşletme Mühendisliği (İngilizce) (KKTC) Lisans"
+  "name": "Elektrik - Elektronik Mühendisliği (İngilizce) (KKTC) Lisans"
  },
  {
   "code": "NAE_LS",
   "faculty": "İTÜ-KKTC Eğitim-Araştırma Yerleşkeleri",
   "level": "LS",
   "name": "Gemi İnşaatı ve Gemi Makinaları Mühendisliği (İngilizce) (KKTC) Lisans"
+ },
+ {
+  "code": "MTM_LS",
+  "faculty": "İTÜ-KKTC Eğitim-Araştırma Yerleşkeleri",
+  "level": "LS",
+  "name": "Deniz Ulaştırma İşletme Mühendisliği (İngilizce) (KKTC) Lisans"
  },
  {
   "code": "GID_LS",
@@ -360,16 +360,16 @@
   "name": "Kimya Mühendisliği Lisans"
  },
  {
-  "code": "MET_LS",
-  "faculty": "Kimya - Metalurji Fakültesi",
-  "level": "LS",
-  "name": "Metalurji ve Malzeme Mühendisliği Lisans"
- },
- {
   "code": "KMME_LS",
   "faculty": "Kimya - Metalurji Fakültesi",
   "level": "LS",
   "name": "Kimya Mühendisliği (İngilizce) Lisans"
+ },
+ {
+  "code": "MET_LS",
+  "faculty": "Kimya - Metalurji Fakültesi",
+  "level": "LS",
+  "name": "Metalurji ve Malzeme Mühendisliği Lisans"
  },
  {
   "code": "METE_LS",
@@ -414,6 +414,12 @@
   "name": "Maden Mühendisliği Lisans"
  },
  {
+  "code": "JEFE_LS",
+  "faculty": "Maden Fakültesi",
+  "level": "LS",
+  "name": "Jeofizik Mühendisliği (İngilizce) Lisans"
+ },
+ {
   "code": "JEOE_LS",
   "faculty": "Maden Fakültesi",
   "level": "LS",
@@ -450,22 +456,10 @@
   "name": "İmalat Mühendisliği (İngilizce) Lisans"
  },
  {
-  "code": "JEFE_LS",
-  "faculty": "Maden Fakültesi",
-  "level": "LS",
-  "name": "Jeofizik Mühendisliği (İngilizce) Lisans"
- },
- {
   "code": "MAK_LS",
   "faculty": "Makina Fakültesi",
   "level": "LS",
   "name": "Makina Mühendisliği Lisans"
- },
- {
-  "code": "ENTE_LS",
-  "faculty": "Mimarlık Fakültesi",
-  "level": "LS",
-  "name": "Endüstriyel Tasarım (İngilizce) Lisans"
  },
  {
   "code": "MAKE_LS",
@@ -474,10 +468,10 @@
   "name": "Makina Mühendisliği (İngilizce) Lisans"
  },
  {
-  "code": "EUT_LS",
+  "code": "ENTE_LS",
   "faculty": "Mimarlık Fakültesi",
   "level": "LS",
-  "name": "Endüstri Ürünleri Tasarımı Lisans"
+  "name": "Endüstriyel Tasarım (İngilizce) Lisans"
  },
  {
   "code": "ICM_LS",
@@ -486,16 +480,22 @@
   "name": "İç Mimarlık Lisans"
  },
  {
-  "code": "EUTE_LS",
+  "code": "EUT_LS",
   "faculty": "Mimarlık Fakültesi",
   "level": "LS",
-  "name": "Endüstri Ürünleri Tasarımı (İngilizce) Lisans"
+  "name": "Endüstri Ürünleri Tasarımı Lisans"
  },
  {
   "code": "MIM_LS",
   "faculty": "Mimarlık Fakültesi",
   "level": "LS",
   "name": "Mimarlık Lisans"
+ },
+ {
+  "code": "EUTE_LS",
+  "faculty": "Mimarlık Fakültesi",
+  "level": "LS",
+  "name": "Endüstri Ürünleri Tasarımı (İngilizce) Lisans"
  },
  {
   "code": "MIME_LS",
@@ -528,16 +528,22 @@
   "name": "Şehir ve Bölge Planlama (İngilizce) Lisans"
  },
  {
+  "code": "TEK_LS",
+  "faculty": "Tekstil Teknolojileri ve Tasarımı Fakültesi",
+  "level": "LS",
+  "name": "Tekstil Mühendisliği Lisans"
+ },
+ {
   "code": "TEKE_LS",
   "faculty": "Tekstil Teknolojileri ve Tasarımı Fakültesi",
   "level": "LS",
   "name": "Tekstil Mühendisliği (İngilizce) Lisans"
  },
  {
-  "code": "TEK_LS",
-  "faculty": "Tekstil Teknolojileri ve Tasarımı Fakültesi",
+  "code": "BST_LS",
+  "faculty": "Türk Musikisi Devlet Konservatuvarı",
   "level": "LS",
-  "name": "Tekstil Mühendisliği Lisans"
+  "name": "Bestecilik Lisans"
  },
  {
   "code": "KMP_LS",
@@ -552,64 +558,10 @@
   "name": "Müzik Teorisi Lisans"
  },
  {
-  "code": "BST_LS",
-  "faculty": "Türk Musikisi Devlet Konservatuvarı",
-  "level": "LS",
-  "name": "Bestecilik Lisans"
- },
- {
-  "code": "CEB_LS",
-  "faculty": "Türk Musikisi Devlet Konservatuvarı",
-  "level": "LS",
-  "name": "Çalgı Eğitimi Lisans"
- },
- {
-  "code": "MUT_LS",
-  "faculty": "Türk Musikisi Devlet Konservatuvarı",
-  "level": "LS",
-  "name": "Müzik Teknolojileri Lisans"
- },
- {
   "code": "CAB_LS",
   "faculty": "Türk Musikisi Devlet Konservatuvarı",
   "level": "LS",
   "name": "Çalgı Lisans"
- },
- {
-  "code": "SES_TH_LS",
-  "faculty": "Türk Musikisi Devlet Konservatuvarı",
-  "level": "LS",
-  "name": "Ses Eğitimi (THM) Lisans"
- },
- {
-  "code": "SES_TS_LS",
-  "faculty": "Türk Musikisi Devlet Konservatuvarı",
-  "level": "LS",
-  "name": "Ses Eğitimi (TSM) Lisans"
- },
- {
-  "code": "MZT_LS",
-  "faculty": "Türk Musikisi Devlet Konservatuvarı",
-  "level": "LS",
-  "name": "Müzik Teknolojisi Lisans"
- },
- {
-  "code": "THO_LS",
-  "faculty": "Türk Musikisi Devlet Konservatuvarı",
-  "level": "LS",
-  "name": "Türk Halk Oyunları Lisans"
- },
- {
-  "code": "IBM_LS",
-  "faculty": "Uçak ve Uzay Bilimleri Fakültesi",
-  "level": "LS",
-  "name": "İklim Bilimi ve Meteoroloji Mühendisliği Lisans"
- },
- {
-  "code": "MTO_LS",
-  "faculty": "Uçak ve Uzay Bilimleri Fakültesi",
-  "level": "LS",
-  "name": "Meteoroloji Mühendisliği Lisans"
  },
  {
   "code": "MUZ_LS",
@@ -618,10 +570,58 @@
   "name": "Müzikoloji Lisans"
  },
  {
-  "code": "UCK_LS",
+  "code": "MUT_LS",
+  "faculty": "Türk Musikisi Devlet Konservatuvarı",
+  "level": "LS",
+  "name": "Müzik Teknolojileri Lisans"
+ },
+ {
+  "code": "CEB_LS",
+  "faculty": "Türk Musikisi Devlet Konservatuvarı",
+  "level": "LS",
+  "name": "Çalgı Eğitimi Lisans"
+ },
+ {
+  "code": "MUZE_LS",
+  "faculty": "Türk Musikisi Devlet Konservatuvarı",
+  "level": "LS",
+  "name": "Müzikoloji (İngilizce) Lisans"
+ },
+ {
+  "code": "IBM_LS",
   "faculty": "Uçak ve Uzay Bilimleri Fakültesi",
   "level": "LS",
-  "name": "Uçak Mühendisliği Lisans"
+  "name": "İklim Bilimi ve Meteoroloji Mühendisliği Lisans"
+ },
+ {
+  "code": "SES_TS_LS",
+  "faculty": "Türk Musikisi Devlet Konservatuvarı",
+  "level": "LS",
+  "name": "Ses Eğitimi (TSM) Lisans"
+ },
+ {
+  "code": "SES_TH_LS",
+  "faculty": "Türk Musikisi Devlet Konservatuvarı",
+  "level": "LS",
+  "name": "Ses Eğitimi (THM) Lisans"
+ },
+ {
+  "code": "THO_LS",
+  "faculty": "Türk Musikisi Devlet Konservatuvarı",
+  "level": "LS",
+  "name": "Türk Halk Oyunları Lisans"
+ },
+ {
+  "code": "MZT_LS",
+  "faculty": "Türk Musikisi Devlet Konservatuvarı",
+  "level": "LS",
+  "name": "Müzik Teknolojisi Lisans"
+ },
+ {
+  "code": "MTO_LS",
+  "faculty": "Uçak ve Uzay Bilimleri Fakültesi",
+  "level": "LS",
+  "name": "Meteoroloji Mühendisliği Lisans"
  },
  {
   "code": "UZBE_LS",
@@ -630,16 +630,10 @@
   "name": "Uzay Mühendisliği (İngilizce) Lisans"
  },
  {
-  "code": "SES_LS",
-  "faculty": "Türk Musikisi Devlet Konservatuvarı",
-  "level": "LS",
-  "name": "Ses Eğitimi Lisans"
- },
- {
-  "code": "UZB_LS",
+  "code": "UCK_LS",
   "faculty": "Uçak ve Uzay Bilimleri Fakültesi",
   "level": "LS",
-  "name": "Uzay Mühendisliği Lisans"
+  "name": "Uçak Mühendisliği Lisans"
  },
  {
   "code": "AYN_ATY_YL",
@@ -648,10 +642,22 @@
   "name": "Afet Yönetimi Yüksek Lisans"
  },
  {
+  "code": "UZB_LS",
+  "faculty": "Uçak ve Uzay Bilimleri Fakültesi",
+  "level": "LS",
+  "name": "Uzay Mühendisliği Lisans"
+ },
+ {
   "code": "DEP_DMY_YL",
   "faculty": "Afet Yönetimi Enstitüsü",
   "level": "YL",
   "name": "Deprem Mühendisliği Yüksek Lisans"
+ },
+ {
+  "code": "SES_LS",
+  "faculty": "Türk Musikisi Devlet Konservatuvarı",
+  "level": "LS",
+  "name": "Ses Eğitimi Lisans"
  },
  {
   "code": "IDB_YSY_YL",
@@ -696,16 +702,16 @@
   "name": "Coğrafi Bilgi Teknolojileri Yüksek Lisans"
  },
  {
-  "code": "UAH_UAY_YL",
-  "faculty": "Bilişim Enstitüsü",
-  "level": "YL",
-  "name": "Uydu Haberleşmesi ve Uzaktan Algılama Yüksek Lisans"
- },
- {
   "code": "HBM_HBY_YL",
   "faculty": "Bilişim Enstitüsü",
   "level": "YL",
   "name": "Hesaplamalı Bilim ve Mühendislik Yüksek Lisans"
+ },
+ {
+  "code": "UAH_UAY_YL",
+  "faculty": "Bilişim Enstitüsü",
+  "level": "YL",
+  "name": "Uydu Haberleşmesi ve Uzaktan Algılama Yüksek Lisans"
  },
  {
   "code": "NEM_NEY_YL",
@@ -732,16 +738,16 @@
   "name": "Savunma Teknolojileri Yüksek Lisans"
  },
  {
-  "code": "ADM_AT_YL",
-  "faculty": "Lisansüstü Eğitim Enstitüsü",
-  "level": "YL",
-  "name": "Açık Deniz Mühendisliği (İngilizce) Yüksek Lisans"
- },
- {
   "code": "AYN_AT_YL",
   "faculty": "Lisansüstü Eğitim Enstitüsü",
   "level": "YL",
   "name": "Afet Yönetimi Yüksek Lisans"
+ },
+ {
+  "code": "ADM_AT_YL",
+  "faculty": "Lisansüstü Eğitim Enstitüsü",
+  "level": "YL",
+  "name": "Açık Deniz Mühendisliği (İngilizce) Yüksek Lisans"
  },
  {
   "code": "BBL_BB_YL",
@@ -756,16 +762,16 @@
   "name": "Afet Yönetimi Tezsiz Yüksek Lisans"
  },
  {
-  "code": "BLG_BG_YL",
-  "faculty": "Lisansüstü Eğitim Enstitüsü",
-  "level": "YL",
-  "name": "Bilgisayar Mühendisliği Yüksek Lisans"
- },
- {
   "code": "BGM_KR_YL",
   "faculty": "Lisansüstü Eğitim Enstitüsü",
   "level": "YL",
   "name": "Bilgi Güvenliği Mühendisliği ve Kriptografi Yüksek Lisans"
+ },
+ {
+  "code": "BLG_BG_YL",
+  "faculty": "Lisansüstü Eğitim Enstitüsü",
+  "level": "YL",
+  "name": "Bilgisayar Mühendisliği Yüksek Lisans"
  },
  {
   "code": "BTT_BT_YL",
@@ -810,28 +816,28 @@
   "name": "Çalgı-Ses Yüksek Lisans"
  },
  {
-  "code": "CEV_EB_YL",
-  "faculty": "Lisansüstü Eğitim Enstitüsü",
-  "level": "YL",
-  "name": "Çevre Biyoteknolojisi (İngilizce) Yüksek Lisans"
- },
- {
   "code": "CVH_CV_YL",
   "faculty": "Lisansüstü Eğitim Enstitüsü",
   "level": "YL",
   "name": "Cevher Hazırlama Mühendisliği Yüksek Lisans"
  },
  {
-  "code": "DEN_DT_YL",
+  "code": "CEV_EB_YL",
   "faculty": "Lisansüstü Eğitim Enstitüsü",
   "level": "YL",
-  "name": "Gemi ve Deniz Teknolojisi Mühendisliği Yüksek Lisans"
+  "name": "Çevre Biyoteknolojisi (İngilizce) Yüksek Lisans"
  },
  {
   "code": "DEP_DM_YL",
   "faculty": "Lisansüstü Eğitim Enstitüsü",
   "level": "YL",
   "name": "Deprem Mühendisliği Yüksek Lisans"
+ },
+ {
+  "code": "DEN_DT_YL",
+  "faculty": "Lisansüstü Eğitim Enstitüsü",
+  "level": "YL",
+  "name": "Gemi ve Deniz Teknolojisi Mühendisliği Yüksek Lisans"
  },
  {
   "code": "DUM_DU_YL",
@@ -876,6 +882,12 @@
   "name": "Elektrik Mühendisliği Yüksek Lisans"
  },
  {
+  "code": "ETY_ET_YL",
+  "faculty": "Lisansüstü Eğitim Enstitüsü",
+  "level": "YL",
+  "name": "Endüstriyel Tasarım Yüksek Lisans"
+ },
+ {
   "code": "END_EM_YL",
   "faculty": "Lisansüstü Eğitim Enstitüsü",
   "level": "YL",
@@ -886,12 +898,6 @@
   "faculty": "Lisansüstü Eğitim Enstitüsü",
   "level": "YL",
   "name": "Mühendislik Yönetimi Yüksek Lisans"
- },
- {
-  "code": "ETY_ET_YL",
-  "faculty": "Lisansüstü Eğitim Enstitüsü",
-  "level": "YL",
-  "name": "Endüstriyel Tasarım Yüksek Lisans"
  },
  {
   "code": "EUT_ET_YL",
@@ -912,16 +918,16 @@
   "name": "Oyun ve Etkileşim Teknolojileri (İngilizce) Yüksek Lisans"
  },
  {
-  "code": "GDP_GD_YL",
-  "faculty": "Lisansüstü Eğitim Enstitüsü",
-  "level": "YL",
-  "name": "Geleneksel Danslar Yüksek Lisans"
- },
- {
   "code": "GEM_GI_YL",
   "faculty": "Lisansüstü Eğitim Enstitüsü",
   "level": "YL",
   "name": "Gemi İnşaatı ve Gemi Makinaları Mühendisliği Yüksek Lisans"
+ },
+ {
+  "code": "GDP_GD_YL",
+  "faculty": "Lisansüstü Eğitim Enstitüsü",
+  "level": "YL",
+  "name": "Geleneksel Danslar Yüksek Lisans"
  },
  {
   "code": "GGP_GG_YL",
@@ -942,16 +948,16 @@
   "name": "Hesaplamalı Bilim ve Mühendislik Yüksek Lisans"
  },
  {
-  "code": "ICM_IM_YL",
-  "faculty": "Lisansüstü Eğitim Enstitüsü",
-  "level": "YL",
-  "name": "İç Mimarlık (İngilizce) Yüksek Lisans"
- },
- {
   "code": "IMT_IM_YL",
   "faculty": "Lisansüstü Eğitim Enstitüsü",
   "level": "YL",
   "name": "İç Mimari Tasarım Uluslararası (IMIAD) Yüksek Lisans"
+ },
+ {
+  "code": "ICM_IM_YL",
+  "faculty": "Lisansüstü Eğitim Enstitüsü",
+  "level": "YL",
+  "name": "İç Mimarlık (İngilizce) Yüksek Lisans"
  },
  {
   "code": "IDB_YS_YL",
@@ -1056,22 +1062,16 @@
   "name": "Jeodinamik Yüksek Lisans"
  },
  {
-  "code": "JEO_UJ_YL",
-  "faculty": "Lisansüstü Eğitim Enstitüsü",
-  "level": "YL",
-  "name": "Jeoloji Mühendisliği Yüksek Lisans"
- },
- {
   "code": "KBM_KB_YL",
   "faculty": "Lisansüstü Eğitim Enstitüsü",
   "level": "YL",
   "name": "Kıyı Bilimleri ve Mühendisliği Yüksek Lisans"
  },
  {
-  "code": "KTB_KB_YL",
+  "code": "JEO_UJ_YL",
   "faculty": "Lisansüstü Eğitim Enstitüsü",
   "level": "YL",
-  "name": "Kutup Bilimleri (İngilizce) Yüksek Lisans"
+  "name": "Jeoloji Mühendisliği Yüksek Lisans"
  },
  {
   "code": "KIM_KY_YL",
@@ -1096,6 +1096,12 @@
   "faculty": "Lisansüstü Eğitim Enstitüsü",
   "level": "YL",
   "name": "Kontrol ve Otomasyon Mühendisliği Yüksek Lisans"
+ },
+ {
+  "code": "KTB_KB_YL",
+  "faculty": "Lisansüstü Eğitim Enstitüsü",
+  "level": "YL",
+  "name": "Kutup Bilimleri (İngilizce) Yüksek Lisans"
  },
  {
   "code": "MAD_MM_YL",
@@ -1140,16 +1146,16 @@
   "name": "Otomotiv Yüksek Lisans"
  },
  {
-  "code": "MAK_SD_YL",
-  "faculty": "Lisansüstü Eğitim Enstitüsü",
-  "level": "YL",
-  "name": "Sistem Dinamiği ve Kontrol Yüksek Lisans"
- },
- {
   "code": "MAT_MM_YL",
   "faculty": "Lisansüstü Eğitim Enstitüsü",
   "level": "YL",
   "name": "Matematik Mühendisliği Yüksek Lisans"
+ },
+ {
+  "code": "MAK_SD_YL",
+  "faculty": "Lisansüstü Eğitim Enstitüsü",
+  "level": "YL",
+  "name": "Sistem Dinamiği ve Kontrol Yüksek Lisans"
  },
  {
   "code": "MBG_MG_YL",
@@ -1176,6 +1182,12 @@
   "name": "Seramik Mühendisliği Yüksek Lisans"
  },
  {
+  "code": "MDP_MZ_YL",
+  "faculty": "Lisansüstü Eğitim Enstitüsü",
+  "level": "YL",
+  "name": "Müzik (İngilizce) Yüksek Lisans"
+ },
+ {
   "code": "MET_UT_YL",
   "faculty": "Lisansüstü Eğitim Enstitüsü",
   "level": "YL",
@@ -1186,12 +1198,6 @@
   "faculty": "Lisansüstü Eğitim Enstitüsü",
   "level": "YL",
   "name": "Çevre Kontrolü ve Yapı Teknolojisi Yüksek Lisans"
- },
- {
-  "code": "MDP_MZ_YL",
-  "faculty": "Lisansüstü Eğitim Enstitüsü",
-  "level": "YL",
-  "name": "Müzik (İngilizce) Yüksek Lisans"
  },
  {
   "code": "MIM_MS_YL",
@@ -1302,16 +1308,16 @@
   "name": "Raylı Sistemler Mühendisliği Yüksek Lisans"
  },
  {
-  "code": "SBP_SP_YL",
-  "faculty": "Lisansüstü Eğitim Enstitüsü",
-  "level": "YL",
-  "name": "Şehir Planlama Yüksek Lisans"
- },
- {
   "code": "SBP_BP_YL",
   "faculty": "Lisansüstü Eğitim Enstitüsü",
   "level": "YL",
   "name": "Bölge Planlama Yüksek Lisans"
+ },
+ {
+  "code": "SBP_SP_YL",
+  "faculty": "Lisansüstü Eğitim Enstitüsü",
+  "level": "YL",
+  "name": "Şehir Planlama Yüksek Lisans"
  },
  {
   "code": "STR_ST_YL",
@@ -1338,16 +1344,16 @@
   "name": "Savunma Teknolojileri Yüksek Lisans"
  },
  {
-  "code": "SYC_SY_YL",
-  "faculty": "Lisansüstü Eğitim Enstitüsü",
-  "level": "YL",
-  "name": "Siyaset Çalışmaları (İngilizce) Yüksek Lisans"
- },
- {
   "code": "TEK_TK_YL",
   "faculty": "Lisansüstü Eğitim Enstitüsü",
   "level": "YL",
   "name": "Tekstil Mühendisliği Yüksek Lisans"
+ },
+ {
+  "code": "SYC_SY_YL",
+  "faculty": "Lisansüstü Eğitim Enstitüsü",
+  "level": "YL",
+  "name": "Siyaset Çalışmaları (İngilizce) Yüksek Lisans"
  },
  {
   "code": "TMP_TM_YL",
@@ -1476,16 +1482,16 @@
   "name": "Bilgisayar Mühendisliği Doktora"
  },
  {
-  "code": "BTT_BT_DR",
-  "faculty": "Lisansüstü Eğitim Enstitüsü",
-  "level": "DR",
-  "name": "Bilim ve Teknoloji Tarihi Doktora"
- },
- {
   "code": "BLG_HB_DR",
   "faculty": "Lisansüstü Eğitim Enstitüsü",
   "level": "DR",
   "name": "Bilgi ve Haberleşme Mühendisliği Doktora"
+ },
+ {
+  "code": "BTT_BT_DR",
+  "faculty": "Lisansüstü Eğitim Enstitüsü",
+  "level": "DR",
+  "name": "Bilim ve Teknoloji Tarihi Doktora"
  },
  {
   "code": "CBT_CT_DR",
@@ -1632,16 +1638,16 @@
   "name": "Hidrolik ve Su Kaynakları Mühendisliği Doktora"
  },
  {
-  "code": "IKT_IN_DR",
-  "faculty": "Lisansüstü Eğitim Enstitüsü",
-  "level": "DR",
-  "name": "İktisat (İngilizce) Doktora"
- },
- {
   "code": "INS_UL_DR",
   "faculty": "Lisansüstü Eğitim Enstitüsü",
   "level": "DR",
   "name": "Ulaştırma Mühendisliği Doktora"
+ },
+ {
+  "code": "IKT_IN_DR",
+  "faculty": "Lisansüstü Eğitim Enstitüsü",
+  "level": "DR",
+  "name": "İktisat (İngilizce) Doktora"
  },
  {
   "code": "INS_YA_DR",
@@ -1752,16 +1758,16 @@
   "name": "Metalurji ve Malzeme Mühendisliği Doktora"
  },
  {
-  "code": "MIM_MS_DR",
-  "faculty": "Lisansüstü Eğitim Enstitüsü",
-  "level": "DR",
-  "name": "Mimari Tasarım Doktora"
- },
- {
   "code": "MDP_MZ_DR",
   "faculty": "Lisansüstü Eğitim Enstitüsü",
   "level": "DR",
   "name": "Müzik (İngilizce) Doktora"
+ },
+ {
+  "code": "MIM_MS_DR",
+  "faculty": "Lisansüstü Eğitim Enstitüsü",
+  "level": "DR",
+  "name": "Mimari Tasarım Doktora"
  },
  {
   "code": "MIM_PY_DR",
@@ -1860,12 +1866,6 @@
   "name": "Savunma Teknolojileri Doktora"
  },
  {
-  "code": "SYC_TD_DR",
-  "faculty": "Lisansüstü Eğitim Enstitüsü",
-  "level": "DR",
-  "name": "Siyasal ve Toplumsal Düşünceler (İngilizce) Doktora"
- },
- {
   "code": "TEK_TK_DR",
   "faculty": "Lisansüstü Eğitim Enstitüsü",
   "level": "DR",
@@ -1876,6 +1876,12 @@
   "faculty": "Lisansüstü Eğitim Enstitüsü",
   "level": "DR",
   "name": "Uydu Haberleşmesi ve Uzaktan Algılama Doktora"
+ },
+ {
+  "code": "SYC_TD_DR",
+  "faculty": "Lisansüstü Eğitim Enstitüsü",
+  "level": "DR",
+  "name": "Siyasal ve Toplumsal Düşünceler (İngilizce) Doktora"
  },
  {
   "code": "UUM_UU_DR",

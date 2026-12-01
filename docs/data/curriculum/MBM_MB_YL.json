@@ -3,7 +3,7 @@
  "programName": "Malzeme Bilimi ve Mühendisliği Yüksek Lisans",
  "faculty": "Lisansüstü Eğitim Enstitüsü",
  "level": "YL",
- "planLabel": "Malzeme Bilimi ve Mühendisliği Yüksek Lisans Programı 2025-2026 Güz Dönemi Sonrası",
+ "planLabel": "Malzeme Bilimi ve Mühendisliği Yüksek Lisans Programı 2026-2027 Güz Dönemi Sonrası",
  "totalCredits": "24,00",
  "totalEcts": "127,50",
  "totalEctsComputed": true,
@@ -31,9 +31,20 @@
      }
     },
     {
+     "course": {
+      "code": "LEE 903E",
+      "name": "Proje Döngüsü Yönetimi",
+      "language": "Türkçe / English",
+      "required": "Z",
+      "credits": 3,
+      "ects": 7.5,
+      "theory": 3
+     }
+    },
+    {
      "elective": {
       "title": "Zorunlu Matematik Dersi",
-      "groupId": "12591",
+      "groupId": "13760",
       "credits": "3",
       "ects": [
        7.5
@@ -93,7 +104,7 @@
     {
      "elective": {
       "title": "Zorunlu Seçmeli Ders I",
-      "groupId": "12592",
+      "groupId": "13761",
       "credits": "3",
       "ects": [
        7.5
@@ -125,7 +136,7 @@
     {
      "elective": {
       "title": "Zorunlu Seçmeli Ders II",
-      "groupId": "12593",
+      "groupId": "13762",
       "credits": "3",
       "ects": [
        7.5
@@ -157,7 +168,7 @@
     {
      "elective": {
       "title": "Zorunlu Seçmeli Ders III",
-      "groupId": "12594",
+      "groupId": "13763",
       "credits": "3",
       "ects": [
        7.5
@@ -189,7 +200,7 @@
     {
      "elective": {
       "title": "Seçime Bağlı Ders I",
-      "groupId": "12595",
+      "groupId": "13764",
       "credits": "3",
       "ects": [
        7.5
@@ -221,7 +232,7 @@
     {
      "elective": {
       "title": "Seçime Bağlı Ders II",
-      "groupId": "12596",
+      "groupId": "13765",
       "credits": "3",
       "ects": [
        7.5
@@ -249,35 +260,7 @@
     {
      "elective": {
       "title": "Seçime Bağlı Ders III",
-      "groupId": "12597",
-      "credits": "3",
-      "ects": [
-       7.5
-      ],
-      "options": [
-       {
-        "code": "MET 619",
-        "name": "Nadir Toprak&Krit.Met.Metalu."
-       },
-       {
-        "code": "UMT 518E",
-        "name": "Computa.Thermo.for Metal.Proce"
-       },
-       {
-        "code": "UMT 522E",
-        "name": "Industrial Electroche.Tech."
-       },
-       {
-        "code": "MAM 506E",
-        "name": "Phase Transformations"
-       }
-      ]
-     }
-    },
-    {
-     "elective": {
-      "title": "Seçime Bağlı Ders IV",
-      "groupId": "12598",
+      "groupId": "13766",
       "credits": "3",
       "ects": [
        7.5

@@ -3,9 +3,9 @@
  "programName": "Gemi ve Deniz Teknolojisi Mühendisliği Yüksek Lisans",
  "faculty": "Lisansüstü Eğitim Enstitüsü",
  "level": "YL",
- "planLabel": "Gemi ve Deniz Teknolojisi Mühendisliği Yüksek Lisans Programı 2025-2026 Güz Dönemi Sonrası",
+ "planLabel": "Gemi ve Deniz Teknolojisi Mühendisliği Yüksek Lisans Programı 2026-2027 Güz Dönemi Sonrası",
  "totalCredits": "24,00",
- "totalEcts": "97,50",
+ "totalEcts": "105,00",
  "totalEctsComputed": true,
  "semesters": [
   {
@@ -23,7 +23,7 @@
     {
      "elective": {
       "title": "Scien.Rese., Ethic&Seminar",
-      "groupId": "12685",
+      "groupId": "13783",
       "credits": "0",
       "ects": [
        7.5
@@ -41,9 +41,20 @@
      }
     },
     {
+     "course": {
+      "code": "LEE 903E",
+      "name": "Proje Döngüsü Yönetimi",
+      "language": "Türkçe / English",
+      "required": "Z",
+      "credits": 3,
+      "ects": 7.5,
+      "theory": 3
+     }
+    },
+    {
      "elective": {
       "title": "Zorunlu Matematik Dersi",
-      "groupId": "12677",
+      "groupId": "13776",
       "credits": "3",
       "ects": [
        7.5
@@ -107,7 +118,7 @@
     {
      "elective": {
       "title": "Zorunlu Seçmeli Ders I",
-      "groupId": "12678",
+      "groupId": "13777",
       "credits": "3",
       "ects": [
        7.5
@@ -139,7 +150,7 @@
     {
      "elective": {
       "title": "Zorunlu Seçmeli Ders II",
-      "groupId": "12679",
+      "groupId": "13778",
       "credits": "3",
       "ects": [
        7.5
@@ -171,7 +182,7 @@
     {
      "elective": {
       "title": "Zorunlu Seçmeli Ders III",
-      "groupId": "12680",
+      "groupId": "13779",
       "credits": "3",
       "ects": [
        7.5
@@ -203,28 +214,21 @@
     {
      "elective": {
       "title": "Seçime Bağlı Ders I",
-      "groupId": "12681",
+      "groupId": "13780",
       "options": null
      }
     },
     {
      "elective": {
       "title": "Seçime Bağlı Ders II",
-      "groupId": "12682",
+      "groupId": "13781",
       "options": null
      }
     },
     {
      "elective": {
       "title": "Seçime Bağlı Ders III",
-      "groupId": "12683",
-      "options": null
-     }
-    },
-    {
-     "elective": {
-      "title": "Seçime Bağlı Ders IV",
-      "groupId": "12684",
+      "groupId": "13782",
       "options": null
      }
     }

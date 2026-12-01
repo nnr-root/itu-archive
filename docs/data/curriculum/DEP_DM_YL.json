@@ -3,9 +3,9 @@
  "programName": "Deprem Mühendisliği Yüksek Lisans",
  "faculty": "Lisansüstü Eğitim Enstitüsü",
  "level": "YL",
- "planLabel": "Deprem Mühendisliği Yüksek Lisans Programı 2026-2027 / Güz Dönemi Öncesi",
+ "planLabel": "Deprem Mühendisliği Yüksek Lisans Programı 2024-2025 / Güz ile 2026-2027 Güz Dönemi arası",
  "totalCredits": "24,00",
- "totalEcts": "97,50",
+ "totalEcts": "105,00",
  "totalEctsComputed": true,
  "semesters": [
   {
@@ -31,9 +31,20 @@
      }
     },
     {
+     "course": {
+      "code": "LEE 903E",
+      "name": "Proje Döngüsü Yönetimi",
+      "language": "Türkçe / English",
+      "required": "Z",
+      "credits": 3,
+      "ects": 7.5,
+      "theory": 3
+     }
+    },
+    {
      "elective": {
       "title": "Zorunlu Matematik Dersi",
-      "groupId": "9398",
+      "groupId": "13744",
       "credits": "3",
       "ects": [
        7.5
@@ -49,7 +60,7 @@
     {
      "elective": {
       "title": "Zorunlu Seçmeli Ders I",
-      "groupId": "9399",
+      "groupId": "13745",
       "credits": "3",
       "ects": [
        7.5
@@ -85,7 +96,7 @@
     {
      "elective": {
       "title": "Zorunlu Seçmeli Ders II",
-      "groupId": "9400",
+      "groupId": "13746",
       "credits": "3",
       "ects": [
        7.5
@@ -121,7 +132,7 @@
     {
      "elective": {
       "title": "Zorunlu Seçmeli Ders III",
-      "groupId": "9401",
+      "groupId": "13747",
       "credits": "3",
       "ects": [
        7.5
@@ -157,28 +168,21 @@
     {
      "elective": {
       "title": "Seçime Bağlı Ders I",
-      "groupId": "9402",
+      "groupId": "13748",
       "options": null
      }
     },
     {
      "elective": {
       "title": "Seçime Bağlı Ders II",
-      "groupId": "9403",
+      "groupId": "13749",
       "options": null
      }
     },
     {
      "elective": {
       "title": "Seçime Bağlı Ders III",
-      "groupId": "9404",
-      "options": null
-     }
-    },
-    {
-     "elective": {
-      "title": "Seçime Bağlı Ders IV",
-      "groupId": "9405",
+      "groupId": "13750",
       "options": null
      }
     }
