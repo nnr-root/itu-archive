@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T19:12:20Z",
+ "generatedAt": "2026-12-03T00:24:18Z",
  "nodes": [
   {
    "code": "AKM 202",
@@ -2092,6 +2092,16 @@
    "name": "Kuantum Kriptografi",
    "branch": "BLG",
    "requirement": "BLG 353E MIN. DD Veya BLG 355E MIN. DD"
+  },
+  {
+   "code": "BTK 304",
+   "name": "Bilim Tarihinde Yöntem ve Tarih Yazımı",
+   "branch": "BTK"
+  },
+  {
+   "code": "BTK 304E",
+   "name": "",
+   "branch": "BTK"
   },
   {
    "code": "BUS 101",
@@ -23949,13 +23959,13 @@
    "code": "MAT 438",
    "name": "Matematik Tarihi",
    "branch": "MAT",
-   "requirement": "( MAT 117 MIN. DD Veya MAT 117E MIN. DD )"
+   "requirement": "( MAT 117 MIN. DD Veya MAT 117E MIN. DD ) Veya ( BTK 304E MIN. DD Veya BTK 304 MIN. DD )"
   },
   {
    "code": "MAT 438E",
    "name": "History of Mathematics",
    "branch": "MAT",
-   "requirement": "( MAT 117 MIN. DD Veya MAT 117E MIN. DD )"
+   "requirement": "( MAT 117 MIN. DD Veya MAT 117E MIN. DD ) Veya ( BTK 304E MIN. DD Veya BTK 304 MIN. DD )"
   },
   {
    "code": "MAT 443",
@@ -41072,6 +41082,22 @@
   {
    "from": "BLG 454E",
    "to": "YZV 448E"
+  },
+  {
+   "from": "BTK 304",
+   "to": "MAT 438"
+  },
+  {
+   "from": "BTK 304",
+   "to": "MAT 438E"
+  },
+  {
+   "from": "BTK 304E",
+   "to": "MAT 438"
+  },
+  {
+   "from": "BTK 304E",
+   "to": "MAT 438E"
   },
   {
    "from": "BUS 101",

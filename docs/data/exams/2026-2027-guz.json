@@ -1,7 +1,7 @@
 {
  "term": "2026-2027 Güz Dönemi",
  "slug": "2026-2027-guz",
- "scrapedAt": "2026-12-01T19:11:58Z",
+ "scrapedAt": "2026-12-03T00:23:57Z",
  "exams": [
   {
    "crn": "10001",
@@ -12286,7 +12286,7 @@
    "name": "Teknik Resim",
    "instructor": "Selim Ertürk",
    "type": "Final Sınavı",
-   "place": "Ayazağa/Kimya-Metalurji Binası-GZ103",
+   "place": "Ayazağa/İnşaat Binası-D100 Ayazağa/İnşaat Binası-D101 Ayazağa/İnşaat Binası-D104",
    "day": "Cumartesi",
    "time": "12:00-14:00",
    "date": "02 Ocak 2027"
@@ -18334,7 +18334,7 @@
    "name": "Cost Accounting",
    "instructor": "Oktay Taş",
    "type": "Final Sınavı",
-   "place": "Maçka/İşletme Binası-108 Maçka/İşletme Binası-203",
+   "place": "Maçka/Maçka Silahhane Binası-203 Maçka/Maçka Silahhane Binası-204",
    "day": "Pazar",
    "time": "12:00-14:00",
    "date": "10 Ocak 2027"
@@ -18346,7 +18346,7 @@
    "name": "Cost Accounting",
    "instructor": "Oktay Taş",
    "type": "Final Sınavı",
-   "place": "Maçka/İşletme Binası-103 Maçka/İşletme Binası-204",
+   "place": "Maçka/Maçka Silahhane Binası-101 Maçka/Maçka Silahhane Binası-104",
    "day": "Pazar",
    "time": "12:00-14:00",
    "date": "10 Ocak 2027"
@@ -32938,7 +32938,7 @@
    "name": "Yap. Bilg. Dest. Model. Giriş",
    "instructor": "Fethi Kadıoğlu",
    "type": "Final Sınavı",
-   "place": "Ayazağa/İnşaat Binası-A102 Ayazağa/İnşaat Binası-D203",
+   "place": "Ayazağa/İnşaat Binası-D103",
    "day": "Perşembe",
    "time": "12:00-14:00",
    "date": "07 Ocak 2027"
@@ -37907,9 +37907,9 @@
    "instructor": "İsmail Akyıldız",
    "type": "Final Sınavı",
    "place": "Maçka/Konservatuvar Binası-İlgili Bölümce Açıklanacak Maçka/Maçka Silahhane Binası-212",
-   "day": "Cumartesi",
-   "time": "12:00-14:00",
-   "date": "02 Ocak 2027"
+   "day": "Pazar",
+   "time": "15:30-17:30",
+   "date": "03 Ocak 2027"
   },
   {
    "crn": "15124",
@@ -37919,18 +37919,6 @@
    "instructor": "İsmail Akyıldız",
    "type": "Final Sınavı",
    "place": "Maçka/Konservatuvar Binası-İlgili Bölümce Açıklanacak Maçka/Maçka Silahhane Binası-212",
-   "day": "Pazar",
-   "time": "15:30-17:30",
-   "date": "03 Ocak 2027"
-  },
-  {
-   "crn": "15125",
-   "code": "ING 105",
-   "branch": "ING",
-   "name": "English I",
-   "instructor": "Mevlüt Kahraman",
-   "type": "Final Sınavı",
-   "place": "Maçka/Konservatuvar Binası-İlgili Bölümce Açıklanacak Maçka/Maçka Silahhane Binası-B01",
    "day": "Cumartesi",
    "time": "12:00-14:00",
    "date": "02 Ocak 2027"
@@ -37948,6 +37936,18 @@
    "date": "03 Ocak 2027"
   },
   {
+   "crn": "15125",
+   "code": "ING 105",
+   "branch": "ING",
+   "name": "English I",
+   "instructor": "Mevlüt Kahraman",
+   "type": "Final Sınavı",
+   "place": "Maçka/Konservatuvar Binası-İlgili Bölümce Açıklanacak Maçka/Maçka Silahhane Binası-B01",
+   "day": "Cumartesi",
+   "time": "12:00-14:00",
+   "date": "02 Ocak 2027"
+  },
+  {
    "crn": "15126",
    "code": "ING 205",
    "branch": "ING",
@@ -37979,9 +37979,9 @@
    "instructor": "Mevlüt Kahraman",
    "type": "Final Sınavı",
    "place": "Maçka/Konservatuvar Binası-İlgili Bölümce Açıklanacak Maçka/Maçka Silahhane Binası-B04",
-   "day": "Pazar",
-   "time": "10:00-12:00",
-   "date": "10 Ocak 2027"
+   "day": "Çarşamba",
+   "time": "09:00-11:00",
+   "date": "06 Ocak 2027"
   },
   {
    "crn": "15127",
@@ -37991,9 +37991,9 @@
    "instructor": "Mevlüt Kahraman",
    "type": "Final Sınavı",
    "place": "Maçka/Konservatuvar Binası-İlgili Bölümce Açıklanacak Maçka/Maçka Silahhane Binası-B04",
-   "day": "Çarşamba",
-   "time": "09:00-11:00",
-   "date": "06 Ocak 2027"
+   "day": "Pazar",
+   "time": "10:00-12:00",
+   "date": "10 Ocak 2027"
   },
   {
    "crn": "15128",
@@ -41579,9 +41579,9 @@
    "instructor": "Mevlüt Kahraman",
    "type": "Final Sınavı",
    "place": "Maçka/Konservatuvar Binası-İlgili Bölümce Açıklanacak Maçka/Maçka Silahhane Binası-113",
-   "day": "Çarşamba",
-   "time": "09:00-11:00",
-   "date": "06 Ocak 2027"
+   "day": "Pazar",
+   "time": "15:30-17:30",
+   "date": "10 Ocak 2027"
   },
   {
    "crn": "15592",
@@ -41591,9 +41591,9 @@
    "instructor": "Mevlüt Kahraman",
    "type": "Final Sınavı",
    "place": "Maçka/Konservatuvar Binası-İlgili Bölümce Açıklanacak Maçka/Maçka Silahhane Binası-113",
-   "day": "Pazar",
-   "time": "15:30-17:30",
-   "date": "10 Ocak 2027"
+   "day": "Çarşamba",
+   "time": "09:00-11:00",
+   "date": "06 Ocak 2027"
   },
   {
    "crn": "15593",
@@ -44951,9 +44951,9 @@
    "instructor": "Sanem Kabadayı",
    "type": "Ek Sınav",
    "place": "Ayazağa/Bilgisayar ve Bilişim Binası-Z-23",
-   "day": "Cumartesi",
-   "time": "15:00-17:00",
-   "date": "02 Ocak 2027"
+   "day": "Perşembe",
+   "time": "09:00-11:00",
+   "date": "07 Ocak 2027"
   },
   {
    "crn": "16056",
