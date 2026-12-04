@@ -352,7 +352,7 @@
    "--"
   ],
   "capacity": 15,
-  "enrolled": 10,
+  "enrolled": 9,
   "reserved": "-",
   "programs": [
    "PEM_LS",
@@ -454,7 +454,7 @@
    "214"
   ],
   "capacity": 13,
-  "enrolled": 15,
+  "enrolled": 14,
   "reserved": "-",
   "programs": [
    "PEM_LS",
@@ -556,7 +556,7 @@
    "217C"
   ],
   "capacity": 9,
-  "enrolled": 8,
+  "enrolled": 7,
   "reserved": "-",
   "programs": [
    "PEM_LS",
@@ -744,7 +744,7 @@
    "--"
   ],
   "capacity": 80,
-  "enrolled": 56,
+  "enrolled": 55,
   "reserved": "-",
   "programs": [
    "PEM_LS",
@@ -858,7 +858,7 @@
    "--"
   ],
   "capacity": 80,
-  "enrolled": 49,
+  "enrolled": 48,
   "reserved": "-",
   "programs": [
    "PEM_LS",
@@ -948,7 +948,7 @@
    "214"
   ],
   "capacity": 90,
-  "enrolled": 59,
+  "enrolled": 58,
   "reserved": "-",
   "programs": [
    "PEM_LS",
@@ -1038,7 +1038,7 @@
    "309"
   ],
   "capacity": 32,
-  "enrolled": 29,
+  "enrolled": 28,
   "reserved": "-",
   "programs": [
    "EUT_LS",
@@ -1075,7 +1075,7 @@
    "3503"
   ],
   "capacity": 33,
-  "enrolled": 36,
+  "enrolled": 35,
   "reserved": "-",
   "programs": [
    "PEM_LS",
@@ -1204,7 +1204,7 @@
   ],
   "rooms": [],
   "capacity": 0,
-  "enrolled": 1,
+  "enrolled": 0,
   "reserved": "-",
   "programs": [],
   "prereq": "-",
@@ -1225,7 +1225,7 @@
   ],
   "rooms": [],
   "capacity": 0,
-  "enrolled": 1,
+  "enrolled": 0,
   "reserved": "-",
   "programs": [],
   "prereq": "Detay",
