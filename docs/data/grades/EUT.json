@@ -1384,6 +1384,16 @@
   "sourceUrl": "https://obs.itu.edu.tr/public/DersNotDagilimi/NotDagilimiSearch?bransKodu=EUT&dersNo=559&yil=2025"
  },
  {
+  "code": "EUT 596",
+  "term": "2024-2025 Güz Dönemi",
+  "donem": "202510",
+  "total": 14,
+  "grades": {
+   "BL": 14
+  },
+  "sourceUrl": "https://obs.itu.edu.tr/public/DersNotDagilimi/NotDagilimiSearch?bransKodu=EUT&dersNo=596&yil=2025"
+ },
+ {
   "code": "EUT 561E",
   "term": "2025-2026 Güz Dönemi",
   "donem": "202610",
@@ -1433,15 +1443,5 @@
    "FF": 1
   },
   "sourceUrl": "https://obs.itu.edu.tr/public/DersNotDagilimi/NotDagilimiSearch?bransKodu=EUT&dersNo=563&yil=2025"
- },
- {
-  "code": "EUT 596",
-  "term": "2024-2025 Güz Dönemi",
-  "donem": "202510",
-  "total": 14,
-  "grades": {
-   "BL": 14
-  },
-  "sourceUrl": "https://obs.itu.edu.tr/public/DersNotDagilimi/NotDagilimiSearch?bransKodu=EUT&dersNo=596&yil=2025"
  }
 ]
