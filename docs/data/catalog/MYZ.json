@@ -1490,10 +1490,15 @@
    "local": 2.5,
    "ects": 4.5
   },
-  "description": "- -",
-  "outcomes": null,
+  "description": "Makina öğrenmesine giriş, makina öğrenmesi yöntemleri, genetik algoritmalar (GA), yapay sinir ağları (YSA), derin öğrenme (DÖ), bulanık mantık (BM), YSA – GA yöntemi, BM – GA yöntemi, uyarlamalı sinirsel bulanık denetim sistemi (ANFIS). Introduction to machine learning, methods of machine learning, genetic algorithms (GA), artificial neural networks (ANN), deep learning (DL), fuzzy logic (FL), ANN – GA method, FL – GA method, adaptive neural – fuzzy inference system (ANFIS).",
+  "outcomes": [
+   "1. Makina öğrenmesini öğrenecek,",
+   "Makina öğrenmesinde kullanılan yöntemler ile tanışacak,",
+   "Yapay zekâ temelinde yer alan yöntemleri öğrenecek,",
+   "Öğrenilen yöntemleri meteorolojik uygulamalara uygulayabilecek."
+  ],
   "textbooks": [
-   "-"
+   "1. Necmi Gürsakal, 2021, Makina Öğrenmesi, Dora Yayıncılık. 2. Zhi-Hua Zhou, 2021, Machine Learning, https://doi.org/10.1007/978 981-15-1967-3 3. Zekai Şen, 2004, Genetik Algoritmalar ve En İyileme Yöntemleri, Su Vakfı Yayınları. 4. Zekai Şen, 2004, Yapay Sinir Ağları İlkeleri, Su Vakfı Yayınları. 5. Zekai Şen, 2004, Mühendislikte Bulanık Mantık İle Modelleme Prensipleri, Su Vakfı Yayınları."
   ],
   "sourceUrl": "https://obs.itu.edu.tr/public/DersKatalog/DersKatalogBilgiBransDersKodu?bransKodu=MYZ&dersNo=312"
  },
