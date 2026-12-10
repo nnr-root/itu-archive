@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T14:47:25Z",
+ "generatedAt": "2026-12-10T16:49:31Z",
  "nodes": [
   {
    "code": "AKM 202",
@@ -21632,7 +21632,7 @@
   },
   {
    "code": "MAK 304E",
-   "name": "Meaurement Laboratory",
+   "name": "Measurement Laboratory",
    "branch": "MAK",
    "requirement": "( ( MAK 209E MIN. DD Veya MAK 209 MIN. DD ) Veya ( MAK 211 MIN. DD Veya MAK 211E MIN. DD ) ) Ve ( ( MAK 231 MIN. DD Veya MAK 231E MIN. DD ) Veya ( MAK 215 MIN. DD Veya MAK 215E MIN. DD ) ) Ve ( ( MAK 205 MIN. DD Veya MAK 205E MIN. DD ) Veya ( MAK 219 MIN. DD Veya MAK 219E MIN. DD ) ) Ve ( ( MAK 234 MIN. DD Veya MAK 234E MIN. DD ) Veya ( MAK 228 MIN. DD Veya MAK 228E MIN. DD ) )"
   },
