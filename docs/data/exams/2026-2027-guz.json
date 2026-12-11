@@ -1,7 +1,7 @@
 {
  "term": "2026-2027 Güz Dönemi",
  "slug": "2026-2027-guz",
- "scrapedAt": "2026-12-10T16:49:09Z",
+ "scrapedAt": "2026-12-11T18:06:20Z",
  "exams": [
   {
    "crn": "10001",
@@ -3620,7 +3620,7 @@
    "code": "ITB 235",
    "branch": "ITB",
    "name": "Türkiye ve Avrupa Birliği",
-   "instructor": "Didem Özgür",
+   "instructor": "Şükrü Alper Yurttaş",
    "type": "Final Sınavı",
    "place": "Ayazağa/Fen-Edebiyat Binası-D101",
    "day": "Cuma",
@@ -22528,18 +22528,6 @@
    "date": "03 Ocak 2027"
   },
   {
-   "crn": "12939",
-   "code": "KMM 615E",
-   "branch": "KMM",
-   "name": "Surface Science in Catalysis",
-   "instructor": "Burcu Selen Çağlayan",
-   "type": "Final Sınavı",
-   "place": "İlgili Bölümce Açıklanacak",
-   "day": "Perşembe",
-   "time": "15:00-17:00",
-   "date": "07 Ocak 2027"
-  },
-  {
    "crn": "12940",
    "code": "KMM 547E",
    "branch": "KMM",
@@ -34784,7 +34772,7 @@
    "code": "EEE 210E",
    "branch": "EEE",
    "name": "Differential Equations",
-   "instructor": "Cemanur Aydınalp",
+   "instructor": "Emre İşcan",
    "type": "Final Sınavı",
    "place": "Ayazağa/Elektrik-Elektronik Binası-Z1",
    "day": "Perşembe",
@@ -42202,7 +42190,7 @@
    "name": "Korece I",
    "instructor": "Sibel Söğütlü",
    "type": "Final Sınavı",
-   "place": "Ayazağa/Merkezi Derslik Binası-B35",
+   "place": "Ayazağa/Yabancı Diller Yüksekokulu-174",
    "day": "Perşembe",
    "time": "15:00-17:00",
    "date": "14 Ocak 2027"
@@ -42214,7 +42202,7 @@
    "name": "Korece I",
    "instructor": "Sibel Söğütlü",
    "type": "Final Sınavı",
-   "place": "Ayazağa/Merkezi Derslik Binası-B37",
+   "place": "Ayazağa/Yabancı Diller Yüksekokulu-175",
    "day": "Perşembe",
    "time": "15:00-17:00",
    "date": "14 Ocak 2027"
@@ -42226,7 +42214,7 @@
    "name": "Korece I",
    "instructor": "Sibel Söğütlü",
    "type": "Final Sınavı",
-   "place": "Ayazağa/Merkezi Derslik Binası-A12",
+   "place": "Ayazağa/Yabancı Diller Yüksekokulu-176",
    "day": "Perşembe",
    "time": "15:00-17:00",
    "date": "14 Ocak 2027"
@@ -42238,7 +42226,7 @@
    "name": "Korece I",
    "instructor": "Sibel Söğütlü",
    "type": "Final Sınavı",
-   "place": "Ayazağa/Merkezi Derslik Binası-B36",
+   "place": "Ayazağa/Yabancı Diller Yüksekokulu-177",
    "day": "Perşembe",
    "time": "15:00-17:00",
    "date": "14 Ocak 2027"
