@@ -1,7 +1,7 @@
 {
  "term": "2026-2027 Güz Dönemi",
  "slug": "2026-2027-guz",
- "scrapedAt": "2026-12-13T15:57:17Z",
+ "scrapedAt": "2026-12-14T17:20:30Z",
  "exams": [
   {
    "crn": "10001",
@@ -7139,9 +7139,9 @@
    "instructor": "Ibragım Orazov",
    "type": "Final Sınavı",
    "place": "Maçka/Konservatuvar Binası-İlgili Bölümce Açıklanacak",
-   "day": "Pazartesi",
-   "time": "11:20-11:40",
-   "date": "04 Ocak 2027"
+   "day": "Cuma",
+   "time": "10:20-11:00",
+   "date": "08 Ocak 2027"
   },
   {
    "crn": "10881",
@@ -7163,9 +7163,9 @@
    "instructor": "Ibragım Orazov",
    "type": "Final Sınavı",
    "place": "Maçka/Konservatuvar Binası-İlgili Bölümce Açıklanacak",
-   "day": "Pazartesi",
-   "time": "11:40-12:00",
-   "date": "04 Ocak 2027"
+   "day": "Cuma",
+   "time": "11:00-11:40",
+   "date": "08 Ocak 2027"
   },
   {
    "crn": "10883",
@@ -7175,9 +7175,9 @@
    "instructor": "Ahmet Hakan Şensoy",
    "type": "Final Sınavı",
    "place": "Maçka/Konservatuvar Binası-İlgili Bölümce Açıklanacak",
-   "day": "Pazartesi",
-   "time": "11:00-11:20",
-   "date": "04 Ocak 2027"
+   "day": "Cuma",
+   "time": "11:40-12:00",
+   "date": "08 Ocak 2027"
   },
   {
    "crn": "10884",
@@ -11878,7 +11878,7 @@
    "name": "Introduction to Geophysics",
    "instructor": "Ahmet Murat Akoğlu",
    "type": "Final Sınavı",
-   "place": "Ayazağa/Maden Binası-A203",
+   "place": "Ayazağa/Maden Binası-A301",
    "day": "Perşembe",
    "time": "15:00-17:00",
    "date": "07 Ocak 2027"
@@ -12527,9 +12527,9 @@
    "instructor": "Eray Cömert",
    "type": "Final Sınavı",
    "place": "Maçka/Konservatuvar Binası-İlgili Bölümce Açıklanacak",
-   "day": "Çarşamba",
-   "time": "13:00-15:00",
-   "date": "13 Ocak 2027"
+   "day": "Cuma",
+   "time": "15:00-17:00",
+   "date": "15 Ocak 2027"
   },
   {
    "crn": "11498",
@@ -12563,9 +12563,9 @@
    "instructor": "Zeynep Gonca İncedere",
    "type": "Final Sınavı",
    "place": "Maçka/Konservatuvar Binası-İlgili Bölümce Açıklanacak",
-   "day": "Pazartesi",
+   "day": "Perşembe",
    "time": "10:00-12:00",
-   "date": "04 Ocak 2027"
+   "date": "14 Ocak 2027"
   },
   {
    "crn": "11501",
@@ -12696,8 +12696,8 @@
    "type": "Final Sınavı",
    "place": "Maçka/Konservatuvar Binası-İlgili Bölümce Açıklanacak",
    "day": "Cumartesi",
-   "time": "10:00-12:00",
-   "date": "09 Ocak 2027"
+   "time": "13:00-15:00",
+   "date": "16 Ocak 2027"
   },
   {
    "crn": "11513",
@@ -14196,8 +14196,8 @@
    "type": "Final Sınavı",
    "place": "Maçka/Konservatuvar Binası-İlgili Bölümce Açıklanacak",
    "day": "Pazartesi",
-   "time": "11:30-13:30",
-   "date": "04 Ocak 2027"
+   "time": "15:30-17:30",
+   "date": "11 Ocak 2027"
   },
   {
    "crn": "11652",
@@ -15200,7 +15200,7 @@
    "code": "MTO 311E",
    "branch": "MTO",
    "name": "Data Analysis",
-   "instructor": "Kasım Koçak",
+   "instructor": "Hüseyin Toros",
    "type": "Final Sınavı",
    "place": "Ayazağa/Merkezi Derslik C Binası-1D10 Ayazağa/Merkezi Derslik C Binası-2D18",
    "day": "Salı",
@@ -15320,7 +15320,7 @@
    "code": "MTO 455",
    "branch": "MTO",
    "name": "Hidrometri",
-   "instructor": "Kasım Koçak",
+   "instructor": "Bahtiyar Efe",
    "type": "Final Sınavı",
    "place": "Ayazağa/Merkezi Derslik C Binası-1D3",
    "day": "Pazartesi",
@@ -17846,6 +17846,18 @@
    "day": "Pazar",
    "time": "09:00-11:00",
    "date": "03 Ocak 2027"
+  },
+  {
+   "crn": "12164",
+   "code": "END 327E",
+   "branch": "END",
+   "name": "Decision Theory",
+   "instructor": "Burhaneddin Sandıkçı",
+   "type": "Final Sınavı",
+   "place": "Maçka/İşletme Binası-108",
+   "day": "Salı",
+   "time": "09:00-11:00",
+   "date": "12 Ocak 2027"
   },
   {
    "crn": "12165",
@@ -39683,9 +39695,9 @@
    "instructor": "Ahmet Hakan Şensoy",
    "type": "Final Sınavı",
    "place": "Maçka/Konservatuvar Binası-İlgili Bölümce Açıklanacak",
-   "day": "Pazartesi",
-   "time": "10:40-11:00",
-   "date": "04 Ocak 2027"
+   "day": "Cuma",
+   "time": "10:00-10:20",
+   "date": "08 Ocak 2027"
   },
   {
    "crn": "15318",
