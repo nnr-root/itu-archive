@@ -1,12 +1,12 @@
 {
  "currentTerm": "2026-2027 Güz Dönemi",
  "currentSlug": "2026-2027-guz",
- "scrapedAt": "2026-12-15T05:19:26Z",
+ "scrapedAt": "2026-12-15T21:36:03Z",
  "terms": [
   {
    "slug": "2026-2027-guz",
    "label": "2026-2027 Güz Dönemi",
-   "scrapedAt": "2026-12-15T05:19:26Z",
+   "scrapedAt": "2026-12-15T21:36:03Z",
    "source": "itu-archive",
    "live": true,
    "sections": 5067
@@ -213,7 +213,7 @@
   {
    "yearId": "854",
    "label": "2026-2027 Eğitim - Öğretim Yılı",
-   "events": 273,
+   "events": 276,
    "types": [
     "hazirlik",
     "ikinci-ogretim-lisansustu",
@@ -269,6 +269,6 @@
   "branches": 235,
   "instructors": 1964,
   "capacity": 250033,
-  "enrolled": 140331
+  "enrolled": 140330
  }
 }
