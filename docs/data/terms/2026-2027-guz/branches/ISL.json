@@ -173,8 +173,8 @@
    "103"
   ],
   "capacity": 80,
-  "enrolled": 57,
-  "reserved": "CHZ_LS/5/2 | GIDE_LS/5/0 | GID_LS/5/1 | Diğer/65/54",
+  "enrolled": 58,
+  "reserved": "CHZ_LS/5/2 | GIDE_LS/5/0 | GID_LS/5/1 | Diğer/65/55",
   "programs": [
    "CHZ_LS",
    "GID_LS",
@@ -342,8 +342,8 @@
    "B13"
   ],
   "capacity": 80,
-  "enrolled": 89,
-  "reserved": "ECNE_LS/5/11 | GID_LS/3/8 | GIDE_LS/5/0 | MMD_LS/5/0 | Diğer/62/70",
+  "enrolled": 90,
+  "reserved": "ECNE_LS/5/11 | GID_LS/3/8 | GIDE_LS/5/0 | MMD_LS/5/0 | Diğer/62/71",
   "programs": [
    "ECNE_LS",
    "GID_LS",
@@ -469,8 +469,8 @@
    "204"
   ],
   "capacity": 80,
-  "enrolled": 90,
-  "reserved": "EFN_LS/10/7 | END_LS/5/2 | ENDE_LS/5/0 | ECNE_LS/5/11 | Diğer/55/70",
+  "enrolled": 91,
+  "reserved": "EFN_LS/10/7 | END_LS/5/2 | ENDE_LS/5/0 | ECNE_LS/5/11 | Diğer/55/71",
   "programs": [
    "ECNE_LS",
    "EFN_LS",
@@ -850,7 +850,7 @@
    "212"
   ],
   "capacity": 60,
-  "enrolled": 52,
+  "enrolled": 53,
   "reserved": "-",
   "programs": [
    "ISL_LS",
