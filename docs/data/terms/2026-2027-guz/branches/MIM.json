@@ -1343,7 +1343,7 @@
    "231"
   ],
   "capacity": 125,
-  "enrolled": 92,
+  "enrolled": 91,
   "reserved": "-",
   "programs": [
    "MIM_LS"
@@ -2285,8 +2285,8 @@
    "--"
   ],
   "capacity": 15,
-  "enrolled": 16,
-  "reserved": "MIM_LS/10/1 | MIME_LS/4/2 | ARC_LS/1/1 | Diğer/0/12",
+  "enrolled": 15,
+  "reserved": "MIM_LS/10/0 | MIME_LS/4/2 | ARC_LS/1/1 | Diğer/0/12",
   "programs": [
    "ARC_LS",
    "MIM_LS",
@@ -2702,7 +2702,7 @@
    "3402"
   ],
   "capacity": 18,
-  "enrolled": 21,
+  "enrolled": 20,
   "reserved": "-",
   "programs": [
    "MIM_LS"
@@ -3921,7 +3921,7 @@
    "3403"
   ],
   "capacity": 10,
-  "enrolled": 10,
+  "enrolled": 9,
   "reserved": "-",
   "programs": [
    "MIM_LS"
