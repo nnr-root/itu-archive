@@ -1,7 +1,7 @@
 {
  "term": "2026-2027 Güz Dönemi",
  "slug": "2026-2027-guz",
- "scrapedAt": "2026-12-18T08:10:32Z",
+ "scrapedAt": "2026-12-19T07:52:17Z",
  "exams": [
   {
    "crn": "10001",
@@ -742,7 +742,7 @@
    "name": "Economics",
    "instructor": "Gülen Derya Zayim Gider",
    "type": "Final Sınavı",
-   "place": "Ayazağa/Maden Binası-A101 Ayazağa/Maden Binası-A102 Ayazağa/Maden Binası-A103 Ayazağa/Maden Binası-A301",
+   "place": "Ayazağa/Maden Binası-A101 Ayazağa/Maden Binası-A102 Ayazağa/Maden Binası-A103 Ayazağa/Maden Binası-B206",
    "day": "Cumartesi",
    "time": "15:00-17:00",
    "date": "16 Ocak 2027"
@@ -754,7 +754,7 @@
    "name": "Economics",
    "instructor": "Gülen Derya Zayim Gider",
    "type": "Final Sınavı",
-   "place": "Ayazağa/Maden Binası-A201 Ayazağa/Maden Binası-A202 Ayazağa/Maden Binası-A204 Ayazağa/Maden Binası-A205 Ayazağa/Maden Binası-B204 Ayazağa/Maden Binası-A302",
+   "place": "Ayazağa/Maden Binası-A201 Ayazağa/Maden Binası-A202 Ayazağa/Maden Binası-A204 Ayazağa/Maden Binası-A205 Ayazağa/Maden Binası-B204 Ayazağa/Maden Binası-B205 Ayazağa/Maden Binası-B208",
    "day": "Cumartesi",
    "time": "15:00-17:00",
    "date": "16 Ocak 2027"
@@ -7343,9 +7343,21 @@
    "instructor": "Cenk Öztürk",
    "type": "Final Sınavı",
    "place": "Maçka/Konservatuvar Binası-İlgili Bölümce Açıklanacak",
-   "day": "Pazartesi",
+   "day": "Cuma",
    "time": "09:00-09:20",
-   "date": "04 Ocak 2027"
+   "date": "08 Ocak 2027"
+  },
+  {
+   "crn": "10916",
+   "code": "CAB 233",
+   "branch": "CAB",
+   "name": "Viyolonsel III",
+   "instructor": "Yelda Özgen Öztürk",
+   "type": "Final Sınavı",
+   "place": "İlgili Bölümce Açıklanacak",
+   "day": "Cuma",
+   "time": "10:00-10:20",
+   "date": "08 Ocak 2027"
   },
   {
    "crn": "10917",
@@ -7355,9 +7367,9 @@
    "instructor": "Cenk Öztürk",
    "type": "Final Sınavı",
    "place": "Maçka/Konservatuvar Binası-İlgili Bölümce Açıklanacak",
-   "day": "Pazartesi",
+   "day": "Cuma",
    "time": "09:20-09:40",
-   "date": "04 Ocak 2027"
+   "date": "08 Ocak 2027"
   },
   {
    "crn": "10919",
@@ -11354,6 +11366,18 @@
    "day": "Salı",
    "time": "14:00-15:00",
    "date": "12 Ocak 2027"
+  },
+  {
+   "crn": "11351",
+   "code": "CAB 785",
+   "branch": "CAB",
+   "name": "Oda Müziği I",
+   "instructor": "Yelda Özgen Öztürk",
+   "type": "Final Sınavı",
+   "place": "İlgili Bölümce Açıklanacak",
+   "day": "Pazartesi",
+   "time": "10:30-12:00",
+   "date": "11 Ocak 2027"
   },
   {
    "crn": "11353",
@@ -15503,9 +15527,9 @@
    "instructor": "Yelda Özgen Öztürk",
    "type": "Final Sınavı",
    "place": "Maçka/Konservatuvar Binası-İlgili Bölümce Açıklanacak",
-   "day": "Pazartesi",
+   "day": "Cuma",
    "time": "10:20-10:40",
-   "date": "04 Ocak 2027"
+   "date": "08 Ocak 2027"
   },
   {
    "crn": "11825",
@@ -44435,9 +44459,9 @@
    "instructor": "Cenk Öztürk",
    "type": "Final Sınavı",
    "place": "Maçka/Konservatuvar Binası-İlgili Bölümce Açıklanacak",
-   "day": "Pazartesi",
+   "day": "Cuma",
    "time": "09:40-10:00",
-   "date": "04 Ocak 2027"
+   "date": "08 Ocak 2027"
   },
   {
    "crn": "16009",
