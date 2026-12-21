@@ -2401,9 +2401,107 @@
    "ects": 6
   },
   "description": "Elektrik Yükler ve Coulomb Yasası, Gauss Yasası, Elektrik Potansiyel, Kondansatörler ve Dielektrik Maddeler, Akım-Direnç ve EMK, DA Devreleri, Manyetik alan ve Manyetik Kuvvetler, Manyetik Alan Kaynakları, Maddenin Manyetik Özellikleri, Manyetik İndüksiyon ve Faraday yasası, İndüklem, Elektromanyetik salınımlar ve AA devreleri. Electric Charges and Coulomb’s Law, Gauss’ Law, Electric Potential, Capacitance and Dielectric Materials, Current-Resistance and EMF, DC Circuits, Magnetic Field and Magnetic Forces, Sources of Magnetic Field, Magnetic Properties of Matter, Magnetic Induction and Faraday’s Law, Inductance, Electromagnetic Oscillations and AC Circuits.",
-  "outcomes": null,
+  "outcomes": [
+   "Noktasal yüklerin ve basit sürekli yük dağılımlarının oluşturduğu elektrik alanı ve elektrik potansiyelini hesaplayabilme",
+   "Gauss yasasını elektrik alan hesabında ve iletkenlerin elektrostatik özelliklerini açıklamada kullanabilme",
+   "Kondansatörlerin sığasını ve depoladıkları elektrostatik enerjiyi hesaplayabilme, dielektrik maddelerin sığa ve enerji üzerindeki etkilerini açıklayabilme.",
+   "Kirchhoff yasalarını kullanarak doğru akım (DA) devrelerini analiz edebilme.",
+   "Manyetik alanların temel özelliklerini ve manyetik alanların hareketli elektrik yükleri ve akım taşıyan iletken teller üzerindeki etkilerini açıklayabilme",
+   "Hareketli elektrik yüklerinin ve elektrik akımlarının nasıl manyetik alan oluşturduğunu açıklayabilme ve basit akım konfigürasyonları için manyetik alanları hesaplayabilme.",
+   "Manyetik akı değişiminin elektrik alan ve indüksiyon akımı oluşturmasını açıklayabilme.",
+   "Zamanla değişen elektrik alanların nasıl manyetik alan oluşturduğunu açıklayabilme",
+   "Alternatif akım (AA) devrelerini analiz edebilme."
+  ],
+  "weeklyTopics": [
+   "Hafta 1 · Coulomb yasası",
+   "Hafta 2 · Elektrik alan",
+   "Hafta 3 · Gauss yasası",
+   "Hafta 4 · Elektrik potansiyel",
+   "Hafta 5 · Kapasitans(sığa), elektrik enerjisi ve yalıtkanların özellikleri",
+   "Hafta 6 · Kapasitans (devam)",
+   "Hafta 7 · Akım ve direnç",
+   "Hafta 8 · DA devrelerinde enerji ve akım",
+   "Hafta 9 · Magnetik alan",
+   "Hafta 10 · Magnetik alan kaynakları",
+   "Hafta 11 · Faraday yasası",
+   "Hafta 12 · İndüklem",
+   "Hafta 13 · Madde içinde manyetik alanlar",
+   "Hafta 14 · Elektromanyetik salınımlar ve AA devreleri"
+  ],
+  "weeklyPlan": [
+   {
+    "week": 1,
+    "topic": "Coulomb yasası",
+    "outcomes": "1"
+   },
+   {
+    "week": 2,
+    "topic": "Elektrik alan",
+    "outcomes": "1"
+   },
+   {
+    "week": 3,
+    "topic": "Gauss yasası",
+    "outcomes": "1-2"
+   },
+   {
+    "week": 4,
+    "topic": "Elektrik potansiyel",
+    "outcomes": "1-2"
+   },
+   {
+    "week": 5,
+    "topic": "Kapasitans(sığa), elektrik enerjisi ve yalıtkanların özellikleri",
+    "outcomes": "1-2-3"
+   },
+   {
+    "week": 6,
+    "topic": "Kapasitans (devam)",
+    "outcomes": "1-2-3"
+   },
+   {
+    "week": 7,
+    "topic": "Akım ve direnç",
+    "outcomes": "4"
+   },
+   {
+    "week": 8,
+    "topic": "DA devrelerinde enerji ve akım",
+    "outcomes": "4"
+   },
+   {
+    "week": 9,
+    "topic": "Magnetik alan",
+    "outcomes": "5"
+   },
+   {
+    "week": 10,
+    "topic": "Magnetik alan kaynakları",
+    "outcomes": "5-6-8"
+   },
+   {
+    "week": 11,
+    "topic": "Faraday yasası",
+    "outcomes": "6-7"
+   },
+   {
+    "week": 12,
+    "topic": "İndüklem",
+    "outcomes": "4-7"
+   },
+   {
+    "week": 13,
+    "topic": "Madde içinde manyetik alanlar",
+    "outcomes": "5"
+   },
+   {
+    "week": 14,
+    "topic": "Elektromanyetik salınımlar ve AA devreleri",
+    "outcomes": "9"
+   }
+  ],
   "textbooks": [
-   "-"
+   "(1) H. D. Young and R. A. Freedman, University Physics (12th Ed.), Pearson (2008)"
   ],
   "sourceUrl": "https://obs.itu.edu.tr/public/DersKatalog/DersKatalogBilgiBransDersKodu?bransKodu=FIZ&dersNo=213"
  },
@@ -2420,9 +2518,107 @@
    "ects": 6
   },
   "description": "Elektrik Yükler ve Coulomb Yasası, Gauss Yasası, Elektrik Potansiyel, Kondansatörler ve Dielektrik Maddeler, Akım-Direnç ve EMK, DA Devreleri, Manyetik alan ve Manyetik Kuvvetler, Manyetik Alan Kaynakları, Maddenin Manyetik Özellikleri, Manyetik İndüksiyon ve Faraday yasası, İndüklem, Elektromanyetik salınımlar ve AA devreleri. Electric Charges and Coulomb’s Law, Gauss’ Law, Electric Potential, Capacitance and Dielectric Materials, Current-Resistance and EMF, DC Circuits, Magnetic Field and Magnetic Forces, Sources of Magnetic Field, Magnetic Properties of Matter, Magnetic Induction and Faraday’s Law, Inductance, Electromagnetic Oscillations and AC Circuits.",
-  "outcomes": null,
+  "outcomes": [
+   "Noktasal yüklerin ve basit sürekli yük dağılımlarının oluşturduğu elektrik alanı ve elektrik potansiyelini hesaplayabilme",
+   "Gauss yasasını elektrik alan hesabında ve iletkenlerin elektrostatik özelliklerini açıklamada kullanabilme",
+   "Kondansatörlerin sığasını ve depoladıkları elektrostatik enerjiyi hesaplayabilme, dielektrik maddelerin sığa ve enerji üzerindeki etkilerini açıklayabilme.",
+   "Kirchhoff yasalarını kullanarak doğru akım (DA) devrelerini analiz edebilme.",
+   "Manyetik alanların temel özelliklerini ve manyetik alanların hareketli elektrik yükleri ve akım taşıyan iletken teller üzerindeki etkilerini açıklayabilme",
+   "Hareketli elektrik yüklerinin ve elektrik akımlarının nasıl manyetik alan oluşturduğunu açıklayabilme ve basit akım konfigürasyonları için manyetik alanları hesaplayabilme.",
+   "Manyetik akı değişiminin elektrik alan ve indüksiyon akımı oluşturmasını açıklayabilme.",
+   "Zamanla değişen elektrik alanların nasıl manyetik alan oluşturduğunu açıklayabilme",
+   "Alternatif akım (AA) devrelerini analiz edebilme."
+  ],
+  "weeklyTopics": [
+   "Hafta 1 · Coulomb yasası",
+   "Hafta 2 · Elektrik alan",
+   "Hafta 3 · Gauss yasası",
+   "Hafta 4 · Elektrik potansiyel",
+   "Hafta 5 · Kapasitans(sığa), elektrik enerjisi ve yalıtkanların özellikleri",
+   "Hafta 6 · Kapasitans (devam)",
+   "Hafta 7 · Akım ve direnç",
+   "Hafta 8 · DA devrelerinde enerji ve akım",
+   "Hafta 9 · Magnetik alan",
+   "Hafta 10 · Magnetik alan kaynakları",
+   "Hafta 11 · Faraday yasası",
+   "Hafta 12 · İndüklem",
+   "Hafta 13 · Madde içinde manyetik alanlar",
+   "Hafta 14 · Elektromanyetik salınımlar ve AA devreleri"
+  ],
+  "weeklyPlan": [
+   {
+    "week": 1,
+    "topic": "Coulomb yasası",
+    "outcomes": "1"
+   },
+   {
+    "week": 2,
+    "topic": "Elektrik alan",
+    "outcomes": "1"
+   },
+   {
+    "week": 3,
+    "topic": "Gauss yasası",
+    "outcomes": "1-2"
+   },
+   {
+    "week": 4,
+    "topic": "Elektrik potansiyel",
+    "outcomes": "1-2"
+   },
+   {
+    "week": 5,
+    "topic": "Kapasitans(sığa), elektrik enerjisi ve yalıtkanların özellikleri",
+    "outcomes": "1-2-3"
+   },
+   {
+    "week": 6,
+    "topic": "Kapasitans (devam)",
+    "outcomes": "1-2-3"
+   },
+   {
+    "week": 7,
+    "topic": "Akım ve direnç",
+    "outcomes": "4"
+   },
+   {
+    "week": 8,
+    "topic": "DA devrelerinde enerji ve akım",
+    "outcomes": "4"
+   },
+   {
+    "week": 9,
+    "topic": "Magnetik alan",
+    "outcomes": "5"
+   },
+   {
+    "week": 10,
+    "topic": "Magnetik alan kaynakları",
+    "outcomes": "5-6-8"
+   },
+   {
+    "week": 11,
+    "topic": "Faraday yasası",
+    "outcomes": "6-7"
+   },
+   {
+    "week": 12,
+    "topic": "İndüklem",
+    "outcomes": "4-7"
+   },
+   {
+    "week": 13,
+    "topic": "Madde içinde manyetik alanlar",
+    "outcomes": "5"
+   },
+   {
+    "week": 14,
+    "topic": "Elektromanyetik salınımlar ve AA devreleri",
+    "outcomes": "9"
+   }
+  ],
   "textbooks": [
-   "-"
+   "(1) H. D. Young and R. A. Freedman, University Physics (12th Ed.), Pearson (2008)"
   ],
   "sourceUrl": "https://obs.itu.edu.tr/public/DersKatalog/DersKatalogBilgiBransDersKodu?bransKodu=FIZ&dersNo=213"
  },
@@ -2439,9 +2635,107 @@
    "ects": 6
   },
   "description": "Elektrik Yükler ve Coulomb Yasası, Gauss Yasası, Elektrik Potansiyel, Kondansatörler ve Dielektrik Maddeler, Akım-Direnç ve EMK, DA Devreleri, Manyetik alan ve Manyetik Kuvvetler, Manyetik Alan Kaynakları, Maddenin Manyetik Özellikleri, Manyetik İndüksiyon ve Faraday yasası, İndüklem, Elektromanyetik salınımlar ve AA devreleri. Electric Charges and Coulomb’s Law, Gauss’ Law, Electric Potential, Capacitance and Dielectric Materials, Current-Resistance and EMF, DC Circuits, Magnetic Field and Magnetic Forces, Sources of Magnetic Field, Magnetic Properties of Matter, Magnetic Induction and Faraday’s Law, Inductance, Electromagnetic Oscillations and AC Circuits.",
-  "outcomes": null,
+  "outcomes": [
+   "Noktasal yüklerin ve basit sürekli yük dağılımlarının oluşturduğu elektrik alanı ve elektrik potansiyelini hesaplayabilme",
+   "Gauss yasasını elektrik alan hesabında ve iletkenlerin elektrostatik özelliklerini açıklamada kullanabilme",
+   "Kondansatörlerin sığasını ve depoladıkları elektrostatik enerjiyi hesaplayabilme, dielektrik maddelerin sığa ve enerji üzerindeki etkilerini açıklayabilme.",
+   "Kirchhoff yasalarını kullanarak doğru akım (DA) devrelerini analiz edebilme.",
+   "Manyetik alanların temel özelliklerini ve manyetik alanların hareketli elektrik yükleri ve akım taşıyan iletken teller üzerindeki etkilerini açıklayabilme",
+   "Hareketli elektrik yüklerinin ve elektrik akımlarının nasıl manyetik alan oluşturduğunu açıklayabilme ve basit akım konfigürasyonları için manyetik alanları hesaplayabilme.",
+   "Manyetik akı değişiminin elektrik alan ve indüksiyon akımı oluşturmasını açıklayabilme.",
+   "Zamanla değişen elektrik alanların nasıl manyetik alan oluşturduğunu açıklayabilme",
+   "Alternatif akım (AA) devrelerini analiz edebilme."
+  ],
+  "weeklyTopics": [
+   "Hafta 1 · Coulomb yasası",
+   "Hafta 2 · Elektrik alan",
+   "Hafta 3 · Gauss yasası",
+   "Hafta 4 · Elektrik potansiyel",
+   "Hafta 5 · Kapasitans(sığa), elektrik enerjisi ve yalıtkanların özellikleri",
+   "Hafta 6 · Kapasitans (devam)",
+   "Hafta 7 · Akım ve direnç",
+   "Hafta 8 · DA devrelerinde enerji ve akım",
+   "Hafta 9 · Magnetik alan",
+   "Hafta 10 · Magnetik alan kaynakları",
+   "Hafta 11 · Faraday yasası",
+   "Hafta 12 · İndüklem",
+   "Hafta 13 · Madde içinde manyetik alanlar",
+   "Hafta 14 · Elektromanyetik salınımlar ve AA devreleri"
+  ],
+  "weeklyPlan": [
+   {
+    "week": 1,
+    "topic": "Coulomb yasası",
+    "outcomes": "1"
+   },
+   {
+    "week": 2,
+    "topic": "Elektrik alan",
+    "outcomes": "1"
+   },
+   {
+    "week": 3,
+    "topic": "Gauss yasası",
+    "outcomes": "1-2"
+   },
+   {
+    "week": 4,
+    "topic": "Elektrik potansiyel",
+    "outcomes": "1-2"
+   },
+   {
+    "week": 5,
+    "topic": "Kapasitans(sığa), elektrik enerjisi ve yalıtkanların özellikleri",
+    "outcomes": "1-2-3"
+   },
+   {
+    "week": 6,
+    "topic": "Kapasitans (devam)",
+    "outcomes": "1-2-3"
+   },
+   {
+    "week": 7,
+    "topic": "Akım ve direnç",
+    "outcomes": "4"
+   },
+   {
+    "week": 8,
+    "topic": "DA devrelerinde enerji ve akım",
+    "outcomes": "4"
+   },
+   {
+    "week": 9,
+    "topic": "Magnetik alan",
+    "outcomes": "5"
+   },
+   {
+    "week": 10,
+    "topic": "Magnetik alan kaynakları",
+    "outcomes": "5-6-8"
+   },
+   {
+    "week": 11,
+    "topic": "Faraday yasası",
+    "outcomes": "6-7"
+   },
+   {
+    "week": 12,
+    "topic": "İndüklem",
+    "outcomes": "4-7"
+   },
+   {
+    "week": 13,
+    "topic": "Madde içinde manyetik alanlar",
+    "outcomes": "5"
+   },
+   {
+    "week": 14,
+    "topic": "Elektromanyetik salınımlar ve AA devreleri",
+    "outcomes": "9"
+   }
+  ],
   "textbooks": [
-   "-"
+   "(1) H. D. Young and R. A. Freedman, University Physics (12th Ed.), Pearson (2008)"
   ],
   "sourceUrl": "https://obs.itu.edu.tr/public/DersKatalog/DersKatalogBilgiBransDersKodu?bransKodu=FIZ&dersNo=213"
  },
