@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T08:50:59Z",
+ "generatedAt": "2026-12-22T08:51:10Z",
  "nodes": [
   {
    "code": "AKM 202",
@@ -23785,13 +23785,13 @@
    "code": "MAT 368",
    "name": "Matematiksel Modelleme",
    "branch": "MAT",
-   "requirement": "( MAT 232 MIN. DD Veya MAT 232E MIN. DD ) Veya ( MAK 201E MIN. DD Veya MAK 201 MIN. DD )"
+   "requirement": "( MAT 232 MIN. DD Veya MAT 232E MIN. DD ) Veya ( MAK 201E MIN. DD Veya MAK 201 MIN. DD ) Veya ( MAT 201 MIN. DD Veya MAT 201E MIN. DD ) Veya ( MAT 210 MIN. DD Veya MAT 210E MIN. DD )"
   },
   {
    "code": "MAT 368E",
    "name": "Mathematical Modeling",
    "branch": "MAT",
-   "requirement": "( MAT 232 MIN. DD Veya MAT 232E MIN. DD ) Veya ( MAK 201E MIN. DD Veya MAK 201 MIN. DD )"
+   "requirement": "( MAT 232 MIN. DD Veya MAT 232E MIN. DD ) Veya ( MAK 201E MIN. DD Veya MAK 201 MIN. DD ) Veya ( MAT 201 MIN. DD Veya MAT 201E MIN. DD ) Veya ( MAT 210 MIN. DD Veya MAT 210E MIN. DD )"
   },
   {
    "code": "MAT 374",
@@ -84765,6 +84765,14 @@
   },
   {
    "from": "MAT 201",
+   "to": "MAT 368"
+  },
+  {
+   "from": "MAT 201",
+   "to": "MAT 368E"
+  },
+  {
+   "from": "MAT 201",
    "to": "MAT 374"
   },
   {
@@ -85218,6 +85226,14 @@
   {
    "from": "MAT 201E",
    "to": "MAT 342E"
+  },
+  {
+   "from": "MAT 201E",
+   "to": "MAT 368"
+  },
+  {
+   "from": "MAT 201E",
+   "to": "MAT 368E"
   },
   {
    "from": "MAT 201E",
@@ -85890,6 +85906,14 @@
   {
    "from": "MAT 210",
    "to": "MAT 357E"
+  },
+  {
+   "from": "MAT 210",
+   "to": "MAT 368"
+  },
+  {
+   "from": "MAT 210",
+   "to": "MAT 368E"
   },
   {
    "from": "MAT 210",
@@ -86418,6 +86442,14 @@
   {
    "from": "MAT 210E",
    "to": "MAT 357E"
+  },
+  {
+   "from": "MAT 210E",
+   "to": "MAT 368"
+  },
+  {
+   "from": "MAT 210E",
+   "to": "MAT 368E"
   },
   {
    "from": "MAT 210E",
