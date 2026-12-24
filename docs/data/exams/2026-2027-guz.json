@@ -1,7 +1,7 @@
 {
  "term": "2026-2027 Güz Dönemi",
  "slug": "2026-2027-guz",
- "scrapedAt": "2026-12-23T08:45:59Z",
+ "scrapedAt": "2026-12-24T08:48:36Z",
  "exams": [
   {
    "crn": "10001",
@@ -9280,6 +9280,18 @@
    "date": "12 Ocak 2027"
   },
   {
+   "crn": "11133",
+   "code": "CAB 729",
+   "branch": "CAB",
+   "name": "Uslup Tavır ve Yorum III",
+   "instructor": "Erhan Özdemir",
+   "type": "Final Sınavı",
+   "place": "İlgili Bölümce Açıklanacak",
+   "day": "Cuma",
+   "time": "10:30-12:00",
+   "date": "15 Ocak 2027"
+  },
+  {
    "crn": "11134",
    "code": "DFH 203",
    "branch": "DFH",
@@ -15658,7 +15670,7 @@
    "name": "Macroeconomics I",
    "instructor": "Şerife Genç İleri",
    "type": "Final Sınavı",
-   "place": "İlgili Bölümce Açıklanacak",
+   "place": "Maçka/İşletme Binası-103",
    "day": "Pazartesi",
    "time": "09:00-11:00",
    "date": "04 Ocak 2027"
@@ -15670,7 +15682,7 @@
    "name": "Microeconomics I",
    "instructor": "Qian Li",
    "type": "Final Sınavı",
-   "place": "İlgili Bölümce Açıklanacak",
+   "place": "Maçka/Maçka Silahhane Binası-204",
    "day": "Çarşamba",
    "time": "15:00-17:00",
    "date": "06 Ocak 2027"
@@ -15682,7 +15694,7 @@
    "name": "Research Meth.in Economics I",
    "instructor": "Osman Doğan",
    "type": "Final Sınavı",
-   "place": "İlgili Bölümce Açıklanacak",
+   "place": "Maçka/Maçka Silahhane Binası-101",
    "day": "Pazar",
    "time": "15:00-17:00",
    "date": "03 Ocak 2027"
@@ -15706,7 +15718,7 @@
    "name": "Game Theory",
    "instructor": "Sinan Ertemel",
    "type": "Final Sınavı",
-   "place": "İlgili Bölümce Açıklanacak",
+   "place": "Maçka/Maçka Silahhane Binası-204",
    "day": "Perşembe",
    "time": "15:00-17:00",
    "date": "07 Ocak 2027"
@@ -15718,7 +15730,7 @@
    "name": "Advanced Microeconomics",
    "instructor": "Sinan Ertemel",
    "type": "Final Sınavı",
-   "place": "İlgili Bölümce Açıklanacak",
+   "place": "Maçka/Maçka Silahhane Binası-210",
    "day": "Perşembe",
    "time": "09:00-11:00",
    "date": "07 Ocak 2027"
@@ -15730,7 +15742,7 @@
    "name": "Advanced Research Methods",
    "instructor": "Bülent Güloğlu",
    "type": "Final Sınavı",
-   "place": "İlgili Bölümce Açıklanacak",
+   "place": "Maçka/Maçka Silahhane Binası-103",
    "day": "Pazartesi",
    "time": "12:00-14:00",
    "date": "04 Ocak 2027"
@@ -16198,7 +16210,7 @@
    "name": "Yöneticiler için İstatistik",
    "instructor": "Suat Küçükçifçi",
    "type": "Final Sınavı",
-   "place": "İlgili Bölümce Açıklanacak",
+   "place": "Maçka/Maçka Silahhane Binası-101",
    "day": "Salı",
    "time": "09:00-11:00",
    "date": "05 Ocak 2027"
@@ -16210,7 +16222,7 @@
    "name": "Financial Accounting",
    "instructor": "Oktay Taş",
    "type": "Final Sınavı",
-   "place": "İlgili Bölümce Açıklanacak",
+   "place": "Maçka/Maçka Silahhane Binası-216",
    "day": "Salı",
    "time": "15:00-17:00",
    "date": "05 Ocak 2027"
@@ -16246,7 +16258,7 @@
    "name": "Marketing Management",
    "instructor": "Huriye Şebnem Burnaz",
    "type": "Final Sınavı",
-   "place": "İlgili Bölümce Açıklanacak",
+   "place": "Maçka/İşletme Binası-102",
    "day": "Pazartesi",
    "time": "12:00-14:00",
    "date": "04 Ocak 2027"
@@ -16282,7 +16294,7 @@
    "name": "Financial Markets&Instutions",
    "instructor": "Ahmet Göncü",
    "type": "Final Sınavı",
-   "place": "İlgili Bölümce Açıklanacak",
+   "place": "Maçka/İşletme Binası-204",
    "day": "Cuma",
    "time": "15:00-17:00",
    "date": "08 Ocak 2027"
@@ -16306,7 +16318,7 @@
    "name": "Selected Topics in Macroeconomics for Management",
    "instructor": "İpek İlkkaracan Ajas",
    "type": "Final Sınavı",
-   "place": "İlgili Bölümce Açıklanacak",
+   "place": "Maçka/İşletme Binası-206",
    "day": "Salı",
    "time": "15:00-17:00",
    "date": "12 Ocak 2027"
@@ -22114,7 +22126,7 @@
    "name": "Business Development",
    "instructor": "Vehbi Tufan Koç",
    "type": "Final Sınavı",
-   "place": "İlgili Bölümce Açıklanacak",
+   "place": "Maçka/Maçka Silahhane Binası-109",
    "day": "Cuma",
    "time": "15:00-17:00",
    "date": "08 Ocak 2027"
@@ -22126,7 +22138,7 @@
    "name": "Management of Tech.&Innovation",
    "instructor": "Vehbi Tufan Koç",
    "type": "Final Sınavı",
-   "place": "İlgili Bölümce Açıklanacak",
+   "place": "Maçka/İşletme Binası-102",
    "day": "Salı",
    "time": "09:00-11:00",
    "date": "05 Ocak 2027"
@@ -22150,7 +22162,7 @@
    "name": "Yönetimde Yeni Paradigmalar",
    "instructor": "Cemil Ceylan",
    "type": "Final Sınavı",
-   "place": "İlgili Bölümce Açıklanacak",
+   "place": "Maçka/İşletme Binası-207",
    "day": "Cuma",
    "time": "09:00-11:00",
    "date": "08 Ocak 2027"
@@ -22174,7 +22186,7 @@
    "name": "İnsan Yönetiminde Ölçümleme",
    "instructor": "Cahit Ali Bayraktar",
    "type": "Final Sınavı",
-   "place": "İlgili Bölümce Açıklanacak",
+   "place": "Maçka/Maçka Silahhane Binası-113",
    "day": "Çarşamba",
    "time": "15:00-17:00",
    "date": "06 Ocak 2027"
@@ -22222,7 +22234,7 @@
    "name": "Engineering Mathematics",
    "instructor": "Erkan Işıklı",
    "type": "Final Sınavı",
-   "place": "İlgili Bölümce Açıklanacak",
+   "place": "Maçka/Maçka Silahhane Binası-101",
    "day": "Perşembe",
    "time": "09:00-11:00",
    "date": "07 Ocak 2027"
@@ -22270,7 +22282,7 @@
    "name": "Advanced Engineering Economics",
    "instructor": "Cengiz Kahraman",
    "type": "Final Sınavı",
-   "place": "İlgili Bölümce Açıklanacak",
+   "place": "Maçka/İşletme Binası-204",
    "day": "Cuma",
    "time": "09:00-11:00",
    "date": "08 Ocak 2027"
@@ -22282,7 +22294,7 @@
    "name": "Mathematical Programming",
    "instructor": "Hatice Tekiner Moğulkoç",
    "type": "Final Sınavı",
-   "place": "İlgili Bölümce Açıklanacak",
+   "place": "Maçka/İşletme Binası-202",
    "day": "Pazartesi",
    "time": "12:00-14:00",
    "date": "04 Ocak 2027"
@@ -22294,7 +22306,7 @@
    "name": "Heuristic Optimization Methods",
    "instructor": "Seda Yanık Özbay",
    "type": "Final Sınavı",
-   "place": "İlgili Bölümce Açıklanacak",
+   "place": "Maçka/Maçka Silahhane Binası-109",
    "day": "Perşembe",
    "time": "15:00-17:00",
    "date": "14 Ocak 2027"
@@ -22330,7 +22342,7 @@
    "name": "Business Intell.&Mac.Lear.App.",
    "instructor": "Ömer Faruk Beyca",
    "type": "Final Sınavı",
-   "place": "İlgili Bölümce Açıklanacak",
+   "place": "Maçka/Maçka Silahhane Binası-216",
    "day": "Çarşamba",
    "time": "09:00-11:00",
    "date": "13 Ocak 2027"
@@ -22342,7 +22354,7 @@
    "name": "Stochastic Models in Op.Res.",
    "instructor": "Esra Baş",
    "type": "Final Sınavı",
-   "place": "İlgili Bölümce Açıklanacak",
+   "place": "Maçka/Maçka Silahhane Binası-113",
    "day": "Çarşamba",
    "time": "15:00-17:00",
    "date": "13 Ocak 2027"
@@ -22378,7 +22390,7 @@
    "name": "Fuzzy Logic and Modelling",
    "instructor": "Cengiz Kahraman",
    "type": "Final Sınavı",
-   "place": "İlgili Bölümce Açıklanacak",
+   "place": "Maçka/İşletme Binası-210",
    "day": "Pazartesi",
    "time": "15:00-17:00",
    "date": "04 Ocak 2027"
@@ -22402,7 +22414,7 @@
    "name": "Örgütsel Davranış",
    "instructor": "Gaye Karaçay Aydın",
    "type": "Final Sınavı",
-   "place": "İlgili Bölümce Açıklanacak",
+   "place": "Maçka/Maçka Silahhane Binası-210",
    "day": "Perşembe",
    "time": "15:00-17:00",
    "date": "07 Ocak 2027"
@@ -22426,7 +22438,7 @@
    "name": "Proje Yönetimi",
    "instructor": "Ayberk Soyer",
    "type": "Final Sınavı",
-   "place": "İlgili Bölümce Açıklanacak",
+   "place": "Maçka/İşletme Binası-207",
    "day": "Salı",
    "time": "12:00-14:00",
    "date": "05 Ocak 2027"
@@ -22450,7 +22462,7 @@
    "name": "Kamuda İnsan Kaynakları Yönetimi",
    "instructor": "Salim Atay",
    "type": "Final Sınavı",
-   "place": "İlgili Bölümce Açıklanacak",
+   "place": "Maçka/Maçka Silahhane Binası-103",
    "day": "Pazartesi",
    "time": "09:00-11:00",
    "date": "04 Ocak 2027"
@@ -22462,7 +22474,7 @@
    "name": "İnsan Kaynaklarında Dijitalleşme",
    "instructor": "Neşe Gülmez",
    "type": "Final Sınavı",
-   "place": "İlgili Bölümce Açıklanacak",
+   "place": "Maçka/İşletme Binası-206",
    "day": "Salı",
    "time": "12:00-14:00",
    "date": "12 Ocak 2027"
@@ -29266,10 +29278,10 @@
    "name": "Advances in Data Science",
    "instructor": "Sefer Baday",
    "type": "Final Sınavı",
-   "place": "İlgili Bölümce Açıklanacak",
-   "day": "Çarşamba",
-   "time": "12:00-14:00",
-   "date": "06 Ocak 2027"
+   "place": "Maçka/Maçka Silahhane Binası-101",
+   "day": "Pazar",
+   "time": "00:00-14:00",
+   "date": "31 Aralık 1899"
   },
   {
    "crn": "14028",
@@ -29278,9 +29290,9 @@
    "name": "Deep Learning App in Business",
    "instructor": "Mehmet Güray Güler",
    "type": "Final Sınavı",
-   "place": "İlgili Bölümce Açıklanacak",
+   "place": "Maçka/Maçka Silahhane Binası-203",
    "day": "Perşembe",
-   "time": "15:00-17:00",
+   "time": "15:00-00:00",
    "date": "07 Ocak 2027"
   },
   {
@@ -35086,7 +35098,7 @@
    "name": "Advanced App.to Management",
    "instructor": "Zeynep Erden Bayazıt",
    "type": "Final Sınavı",
-   "place": "İlgili Bölümce Açıklanacak",
+   "place": "Maçka/Maçka Silahhane Binası-104",
    "day": "Perşembe",
    "time": "09:00-11:00",
    "date": "07 Ocak 2027"
@@ -35110,7 +35122,7 @@
    "name": "Çok Değişkenli Istat. Çözüm.",
    "instructor": "Kemal Burç Ülengin",
    "type": "Final Sınavı",
-   "place": "İlgili Bölümce Açıklanacak",
+   "place": "Maçka/İşletme Binası-202",
    "day": "Çarşamba",
    "time": "09:00-11:00",
    "date": "06 Ocak 2027"
@@ -35122,7 +35134,7 @@
    "name": "Yatırım Analizi",
    "instructor": "Cumhur Enis Ekinci",
    "type": "Final Sınavı",
-   "place": "İlgili Bölümce Açıklanacak",
+   "place": "Maçka/Maçka Silahhane Binası-113",
    "day": "Cuma",
    "time": "09:00-11:00",
    "date": "08 Ocak 2027"
@@ -35134,7 +35146,7 @@
    "name": "Management of Technology",
    "instructor": "Nihan Yıldırım",
    "type": "Final Sınavı",
-   "place": "İlgili Bölümce Açıklanacak",
+   "place": "Maçka/Maçka Silahhane Binası-101",
    "day": "Pazartesi",
    "time": "09:00-11:00",
    "date": "04 Ocak 2027"
@@ -35158,7 +35170,7 @@
    "name": "Research Methods I",
    "instructor": "Tolga Kaya",
    "type": "Final Sınavı",
-   "place": "İlgili Bölümce Açıklanacak",
+   "place": "Maçka/İşletme Binası-206",
    "day": "Çarşamba",
    "time": "09:00-11:00",
    "date": "13 Ocak 2027"
@@ -35170,7 +35182,7 @@
    "name": "Teknoloji,Kürese.&İktis.Perfo.",
    "instructor": "Derya Gültekin",
    "type": "Final Sınavı",
-   "place": "İlgili Bölümce Açıklanacak",
+   "place": "Maçka/Maçka Silahhane Binası-103",
    "day": "Çarşamba",
    "time": "12:00-14:00",
    "date": "06 Ocak 2027"
@@ -35182,7 +35194,7 @@
    "name": "Applied Artificial Intelligence",
    "instructor": "Osman Taylan",
    "type": "Final Sınavı",
-   "place": "İlgili Bölümce Açıklanacak",
+   "place": "Maçka/İşletme Binası-107",
    "day": "Pazartesi",
    "time": "12:00-14:00",
    "date": "11 Ocak 2027"
@@ -35194,7 +35206,7 @@
    "name": "Fikri-Sanayi Mülkiyet Hukuku",
    "instructor": "Özgür Öztürk",
    "type": "Final Sınavı",
-   "place": "İlgili Bölümce Açıklanacak",
+   "place": "Maçka/İşletme Binası-206",
    "day": "Pazar",
    "time": "12:00-14:00",
    "date": "17 Ocak 2027"
@@ -42494,18 +42506,6 @@
    "day": "Pazartesi",
    "time": "15:00-17:00",
    "date": "04 Ocak 2027"
-  },
-  {
-   "crn": "15705",
-   "code": "ELE 505E",
-   "branch": "ELE",
-   "name": "L-volt. Anal. Integ.Cir.Desig",
-   "instructor": "Hacer Atar Yıldız",
-   "type": "Final Sınavı",
-   "place": "İlgili Bölümce Açıklanacak",
-   "day": "Cuma",
-   "time": "09:00-11:00",
-   "date": "08 Ocak 2027"
   },
   {
    "crn": "15706",
