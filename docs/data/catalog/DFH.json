@@ -25,12 +25,12 @@
   "language": "Türkçe/English",
   "credits": {
    "theory": 1,
-   "practice": 2,
-   "lab": 1,
+   "practice": 0,
+   "lab": 3,
    "local": 2.5,
-   "ects": 4
+   "ects": 2.5
   },
-  "description": "Bu ders IMO/STCW çerçevesinde öğrencilerin gemi stajlarına çıkabilmeleri için gerekli sertifikaları kazandıracak şu eğitimleri içerir: Denizde kişisel can kurtarma teknikleri, Can kurtarma araçlarını kullanabilme, Yangın önleme ve yangınla mücadele, Temel ilk yardım, Personel güvenliği (kişisel güvenlik) ve sosyal sorumluluk. This course includes the following topics necessary for students to do their onboard training under the IMO/STCW framework: Personal survival techniques at sea, Survival craft and rescue boats, Fire prevention and firefighting, Elementary first aid, Personal safety and social responsibilities.",
+  "description": "",
   "outcomes": [
    "Deniz şartlarında canlı kalmayı öğrenir.",
    "Can kurtarma araç ve gereçlerinin kullanımını öğrenir.",
@@ -144,12 +144,12 @@
   "language": "Türkçe/English",
   "credits": {
    "theory": 1,
-   "practice": 2,
-   "lab": 1,
+   "practice": 0,
+   "lab": 3,
    "local": 2.5,
-   "ects": 4
+   "ects": 2.5
   },
-  "description": "Bu ders IMO/STCW çerçevesinde öğrencilerin gemi stajlarına çıkabilmeleri için gerekli sertifikaları kazandıracak şu eğitimleri içerir: Denizde kişisel can kurtarma teknikleri, Can kurtarma araçlarını kullanabilme, Yangın önleme ve yangınla mücadele, Temel ilk yardım, Personel güvenliği (kişisel güvenlik) ve sosyal sorumluluk. This course includes the following topics necessary for students to do their onboard training under the IMO/STCW framework: Personal survival techniques at sea, Survival craft and rescue boats, Fire prevention and firefighting, Elementary first aid, Personal safety and social responsibilities.",
+  "description": "",
   "outcomes": [
    "Deniz şartlarında canlı kalmayı öğrenir.",
    "Can kurtarma araç ve gereçlerinin kullanımını öğrenir.",
@@ -728,7 +728,7 @@
    "local": 2,
    "ects": 4
   },
-  "description": "Kimya ve stokiyometri. Atomlar ve atom teorileri. Periyodik cetvel ve bazı atomik özellikler. Kimyasal bağlar. Moleküler geometri. Gazlar ve gaz yasaları, sıvılar, katılar, çözeltiler ve fiziksel özellikleri. Termokimya. Kimyasal denge. Asit ve bazlar. Deniz suyunun özellikleri. Korozyon ve kontrolü. Deniz boyaları. Yakıt ve yağ kimyası, yağların çeşitleri ve özellikleri. Tehlikeli maddeler. Deniz kirliliği. Chemistry and stoichiometry. Atoms and atomic theories. The periodic table displays various atomic properties. Chemical bonds. Molecular geometry. Properties of gases and gas laws, along with liquids, solids, solutions, and their physical properties, are all important. Thermochemistry. Chemical equilibrium. Acids and bases. Characteristics of seawater. Corrosion and its control measures. Marine paints. Chemistry of fuels and oils, including the different types and properties of oils. Hazardous materials. Marine pollution.",
+  "description": "",
   "outcomes": [
    "Deniz suyunun kimyasal bileşenlerini ve iz elementleri tanımlayabilirler.",
    "Sudaki oksijenin önemini bunun zamansal ve mekânsal değişimini açıklayabilirler.",
@@ -840,7 +840,7 @@
    "local": 2,
    "ects": 4
   },
-  "description": "Kimya ve stokiyometri. Atomlar ve atom teorileri. Periyodik cetvel ve bazı atomik özellikler. Kimyasal bağlar. Moleküler geometri. Gazlar ve gaz yasaları, sıvılar, katılar, çözeltiler ve fiziksel özellikleri. Termokimya. Kimyasal denge. Asit ve bazlar. Deniz suyunun özellikleri. Korozyon ve kontrolü. Deniz boyaları. Yakıt ve yağ kimyası, yağların çeşitleri ve özellikleri. Tehlikeli maddeler. Deniz kirliliği. Chemistry and stoichiometry. Atoms and atomic theories. The periodic table displays various atomic properties. Chemical bonds. Molecular geometry. Properties of gases and gas laws, along with liquids, solids, solutions, and their physical properties, are all important. Thermochemistry. Chemical equilibrium. Acids and bases. Characteristics of seawater. Corrosion and its control measures. Marine paints. Chemistry of fuels and oils, including the different types and properties of oils. Hazardous materials. Marine pollution.",
+  "description": "",
   "outcomes": [
    "Deniz suyunun kimyasal bileşenlerini ve iz elementleri tanımlayabilirler.",
    "Sudaki oksijenin önemini bunun zamansal ve mekânsal değişimini açıklayabilirler.",
@@ -2516,44 +2516,6 @@
   ],
   "sourceUrl": "https://obs.itu.edu.tr/public/DersKatalog/DersKatalogBilgiBransDersKodu?bransKodu=DFH&dersNo=203"
  },
- "DFH 211": {
-  "code": "DFH 211",
-  "name": "Kürek ve Kano Sporları",
-  "nameEn": "Rowing and Canoe-Kayak Sports",
-  "language": "Türkçe/English",
-  "credits": {
-   "theory": 1,
-   "practice": 2,
-   "lab": 0,
-   "local": 2,
-   "ects": 2
-  },
-  "description": "",
-  "outcomes": null,
-  "textbooks": [
-   "-"
-  ],
-  "sourceUrl": "https://obs.itu.edu.tr/public/DersKatalog/DersKatalogBilgiBransDersKodu?bransKodu=DFH&dersNo=211"
- },
- "DFH 211E": {
-  "code": "DFH 211E",
-  "name": "Kürek ve Kano Sporları",
-  "nameEn": "Rowing and Canoe-Kayak Sports",
-  "language": "Türkçe/English",
-  "credits": {
-   "theory": 1,
-   "practice": 2,
-   "lab": 0,
-   "local": 2,
-   "ects": 2
-  },
-  "description": "",
-  "outcomes": null,
-  "textbooks": [
-   "-"
-  ],
-  "sourceUrl": "https://obs.itu.edu.tr/public/DersKatalog/DersKatalogBilgiBransDersKodu?bransKodu=DFH&dersNo=211"
- },
  "DFH 212": {
   "code": "DFH 212",
   "name": "Denizcilikte İnsan Kaynak.Yön.",
@@ -3773,63 +3735,6 @@
   ],
   "sourceUrl": "https://obs.itu.edu.tr/public/DersKatalog/DersKatalogBilgiBransDersKodu?bransKodu=DFH&dersNo=232"
  },
- "DFH 241E": {
-  "code": "DFH 241E",
-  "name": "Denizci Çevre Koruması",
-  "nameEn": "Marine Environment Protection",
-  "language": "English",
-  "credits": {
-   "theory": 2,
-   "practice": 0,
-   "lab": 0,
-   "local": 2,
-   "ects": 3
-  },
-  "description": "",
-  "outcomes": null,
-  "textbooks": [
-   "-"
-  ],
-  "sourceUrl": "https://obs.itu.edu.tr/public/DersKatalog/DersKatalogBilgiBransDersKodu?bransKodu=DFH&dersNo=241"
- },
- "DFH 242E": {
-  "code": "DFH 242E",
-  "name": "Genel İngilizce II",
-  "nameEn": "General English-II",
-  "language": "English",
-  "credits": {
-   "theory": 2,
-   "practice": 0,
-   "lab": 0,
-   "local": 2,
-   "ects": 2
-  },
-  "description": "",
-  "outcomes": null,
-  "textbooks": [
-   "-"
-  ],
-  "sourceUrl": "https://obs.itu.edu.tr/public/DersKatalog/DersKatalogBilgiBransDersKodu?bransKodu=DFH&dersNo=242"
- },
- "DFH 251E": {
-  "code": "DFH 251E",
-  "name": "Genel İngilizce I",
-  "nameEn": "General English I",
-  "language": "English",
-  "credits": {
-   "theory": 2,
-   "practice": 0,
-   "lab": 0,
-   "local": 2,
-   "ects": 2
-  },
-  "description": "",
-  "outcomes": null,
-  "textbooks": [
-   "-"
-  ],
-  "sourceUrl": "https://obs.itu.edu.tr/public/DersKatalog/DersKatalogBilgiBransDersKodu?bransKodu=DFH&dersNo=251"
- },
  "DFH 254E": {
   "code": "DFH 254E",
   "name": "Denizcilik Sözleşmesi",
@@ -3943,25 +3848,6 @@
    "International Labour Organization, Maritime Labour Conventions and Recommendations, 2013."
   ],
   "sourceUrl": "https://obs.itu.edu.tr/public/DersKatalog/DersKatalogBilgiBransDersKodu?bransKodu=DFH&dersNo=254"
- },
- "DFH 261": {
-  "code": "DFH 261",
-  "name": "Yelkencilik",
-  "nameEn": "Sailing",
-  "language": "Türkçe/English",
-  "credits": {
-   "theory": 1,
-   "practice": 2,
-   "lab": 0,
-   "local": 2,
-   "ects": 2
-  },
-  "description": "",
-  "outcomes": null,
-  "textbooks": [
-   "-"
-  ],
-  "sourceUrl": "https://obs.itu.edu.tr/public/DersKatalog/DersKatalogBilgiBransDersKodu?bransKodu=DFH&dersNo=261"
  },
  "DFH 278E": {
   "code": "DFH 278E",
@@ -4320,63 +4206,6 @@
   ],
   "sourceUrl": "https://obs.itu.edu.tr/public/DersKatalog/DersKatalogBilgiBransDersKodu?bransKodu=DFH&dersNo=292"
  },
- "DFH 321E": {
-  "code": "DFH 321E",
-  "name": "Denizcilikte Örgütsel Yönetim ve Davranış",
-  "nameEn": "Organizational Management and Behavior in Maritime",
-  "language": "Türkçe/English",
-  "credits": {
-   "theory": 2,
-   "practice": 0,
-   "lab": 0,
-   "local": 2,
-   "ects": 3
-  },
-  "description": "",
-  "outcomes": null,
-  "textbooks": [
-   "-"
-  ],
-  "sourceUrl": "https://obs.itu.edu.tr/public/DersKatalog/DersKatalogBilgiBransDersKodu?bransKodu=DFH&dersNo=321"
- },
- "DFH 331E": {
-  "code": "DFH 331E",
-  "name": "Uluslararası İlişkiler ve Denizcilik Politikaları",
-  "nameEn": "International Relations and Maritime Policies",
-  "language": "Türkçe/English",
-  "credits": {
-   "theory": 2,
-   "practice": 0,
-   "lab": 0,
-   "local": 2,
-   "ects": 3
-  },
-  "description": "",
-  "outcomes": null,
-  "textbooks": [
-   "-"
-  ],
-  "sourceUrl": "https://obs.itu.edu.tr/public/DersKatalog/DersKatalogBilgiBransDersKodu?bransKodu=DFH&dersNo=331"
- },
- "DFH 341E": {
-  "code": "DFH 341E",
-  "name": "Akışkanlar Mekaniği",
-  "nameEn": "Fluid Mechanics",
-  "language": "English",
-  "credits": {
-   "theory": 2,
-   "practice": 0,
-   "lab": 0,
-   "local": 2,
-   "ects": 3
-  },
-  "description": "",
-  "outcomes": null,
-  "textbooks": [
-   "-"
-  ],
-  "sourceUrl": "https://obs.itu.edu.tr/public/DersKatalog/DersKatalogBilgiBransDersKodu?bransKodu=DFH&dersNo=341"
- },
  "DFH 351E": {
   "code": "DFH 351E",
   "name": "Gemi İşletme Finansmanı",
@@ -4727,82 +4556,6 @@
   ],
   "sourceUrl": "https://obs.itu.edu.tr/public/DersKatalog/DersKatalogBilgiBransDersKodu?bransKodu=DFH&dersNo=361"
  },
- "DFH 401": {
-  "code": "DFH 401",
-  "name": "Araştırma Yöntemleri ve İstatistik",
-  "nameEn": "Research Method and Statistics",
-  "language": "Türkçe/English",
-  "credits": {
-   "theory": 2,
-   "practice": 1,
-   "lab": 0,
-   "local": 2.5,
-   "ects": 4
-  },
-  "description": "",
-  "outcomes": null,
-  "textbooks": [
-   "-"
-  ],
-  "sourceUrl": "https://obs.itu.edu.tr/public/DersKatalog/DersKatalogBilgiBransDersKodu?bransKodu=DFH&dersNo=401"
- },
- "DFH 401E": {
-  "code": "DFH 401E",
-  "name": "Araştırma Yöntemleri ve İstatistik",
-  "nameEn": "Research Method and Statistics",
-  "language": "Türkçe/English",
-  "credits": {
-   "theory": 2,
-   "practice": 1,
-   "lab": 0,
-   "local": 2.5,
-   "ects": 4
-  },
-  "description": "",
-  "outcomes": null,
-  "textbooks": [
-   "-"
-  ],
-  "sourceUrl": "https://obs.itu.edu.tr/public/DersKatalog/DersKatalogBilgiBransDersKodu?bransKodu=DFH&dersNo=401"
- },
- "DFH 402E": {
-  "code": "DFH 402E",
-  "name": "Denizcilikte Güvenlik ve Kalite Yönetim Sistemleri",
-  "nameEn": "Maritime Security and Quality Management Systems",
-  "language": "Türkçe/English",
-  "credits": {
-   "theory": 2,
-   "practice": 0,
-   "lab": 0,
-   "local": 2,
-   "ects": 3
-  },
-  "description": "",
-  "outcomes": null,
-  "textbooks": [
-   "-"
-  ],
-  "sourceUrl": "https://obs.itu.edu.tr/public/DersKatalog/DersKatalogBilgiBransDersKodu?bransKodu=DFH&dersNo=402"
- },
- "DFH 411E": {
-  "code": "DFH 411E",
-  "name": "Ticari Deniz İşletmeciliği",
-  "nameEn": "Commercial Ship Management",
-  "language": "Türkçe/English",
-  "credits": {
-   "theory": 2,
-   "practice": 0,
-   "lab": 0,
-   "local": 2,
-   "ects": 4
-  },
-  "description": "",
-  "outcomes": null,
-  "textbooks": [
-   "-"
-  ],
-  "sourceUrl": "https://obs.itu.edu.tr/public/DersKatalog/DersKatalogBilgiBransDersKodu?bransKodu=DFH&dersNo=411"
- },
  "DFH 412E": {
   "code": "DFH 412E",
   "name": "Denizde Emniyet",
@@ -4936,44 +4689,6 @@
   ],
   "sourceUrl": "https://obs.itu.edu.tr/public/DersKatalog/DersKatalogBilgiBransDersKodu?bransKodu=DFH&dersNo=414"
  },
- "DFH 421": {
-  "code": "DFH 421",
-  "name": "Gemiadamı Sağlığı ve İş Emniyeti",
-  "nameEn": "Seafarer's Health and Safety",
-  "language": "Türkçe/English",
-  "credits": {
-   "theory": 2,
-   "practice": 0,
-   "lab": 0,
-   "local": 2,
-   "ects": 3
-  },
-  "description": "",
-  "outcomes": null,
-  "textbooks": [
-   "-"
-  ],
-  "sourceUrl": "https://obs.itu.edu.tr/public/DersKatalog/DersKatalogBilgiBransDersKodu?bransKodu=DFH&dersNo=421"
- },
- "DFH 421E": {
-  "code": "DFH 421E",
-  "name": "Gemiadamı Sağlığı ve İş Emniyeti",
-  "nameEn": "Seafarer's Health and Safety",
-  "language": "Türkçe/English",
-  "credits": {
-   "theory": 2,
-   "practice": 0,
-   "lab": 0,
-   "local": 2,
-   "ects": 3
-  },
-  "description": "",
-  "outcomes": null,
-  "textbooks": [
-   "-"
-  ],
-  "sourceUrl": "https://obs.itu.edu.tr/public/DersKatalog/DersKatalogBilgiBransDersKodu?bransKodu=DFH&dersNo=421"
- },
  "DFH 422": {
   "code": "DFH 422",
   "name": "Deniz Kazaları&Emniyet Kültürü",
@@ -5090,82 +4805,6 @@
    "Grech, M.R., Horberry, T. and Koester, T., Human Factors in the Maritime Domain, CRC Press, 2008."
   ],
   "sourceUrl": "https://obs.itu.edu.tr/public/DersKatalog/DersKatalogBilgiBransDersKodu?bransKodu=DFH&dersNo=422"
- },
- "DFH 431": {
-  "code": "DFH 431",
-  "name": "Etkili İletişim",
-  "nameEn": "Effective Communication",
-  "language": "Türkçe/English",
-  "credits": {
-   "theory": 2,
-   "practice": 0,
-   "lab": 0,
-   "local": 2,
-   "ects": 3
-  },
-  "description": "",
-  "outcomes": null,
-  "textbooks": [
-   "-"
-  ],
-  "sourceUrl": "https://obs.itu.edu.tr/public/DersKatalog/DersKatalogBilgiBransDersKodu?bransKodu=DFH&dersNo=431"
- },
- "DFH 432": {
-  "code": "DFH 432",
-  "name": "Deniz Trafik Mühendisliğine Giriş",
-  "nameEn": "Introduction to Maritime Traffic Engineering",
-  "language": "Türkçe/English",
-  "credits": {
-   "theory": 2,
-   "practice": 0,
-   "lab": 0,
-   "local": 2,
-   "ects": 3
-  },
-  "description": "",
-  "outcomes": null,
-  "textbooks": [
-   "-"
-  ],
-  "sourceUrl": "https://obs.itu.edu.tr/public/DersKatalog/DersKatalogBilgiBransDersKodu?bransKodu=DFH&dersNo=432"
- },
- "DFH 441": {
-  "code": "DFH 441",
-  "name": "Denizcilikte Yönetimsel Davranış ve Performans",
-  "nameEn": "Managerial Behaviour and Performance in Maritime",
-  "language": "Türkçe/English",
-  "credits": {
-   "theory": 2,
-   "practice": 0,
-   "lab": 0,
-   "local": 2,
-   "ects": 3
-  },
-  "description": "",
-  "outcomes": null,
-  "textbooks": [
-   "-"
-  ],
-  "sourceUrl": "https://obs.itu.edu.tr/public/DersKatalog/DersKatalogBilgiBransDersKodu?bransKodu=DFH&dersNo=441"
- },
- "DFH 441E": {
-  "code": "DFH 441E",
-  "name": "Denizcilikte Yönetimsel Davranış ve Performans",
-  "nameEn": "Managerial Behaviour and Performance in Maritime",
-  "language": "Türkçe/English",
-  "credits": {
-   "theory": 2,
-   "practice": 0,
-   "lab": 0,
-   "local": 2,
-   "ects": 3
-  },
-  "description": "",
-  "outcomes": null,
-  "textbooks": [
-   "-"
-  ],
-  "sourceUrl": "https://obs.itu.edu.tr/public/DersKatalog/DersKatalogBilgiBransDersKodu?bransKodu=DFH&dersNo=441"
  },
  "DFH 452": {
   "code": "DFH 452",

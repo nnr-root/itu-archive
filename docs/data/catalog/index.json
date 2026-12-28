@@ -182,7 +182,7 @@
   },
   {
    "branch": "DFH",
-   "courses": 84
+   "courses": 65
   },
   {
    "branch": "DNK",
@@ -194,7 +194,7 @@
   },
   {
    "branch": "DUI",
-   "courses": 69
+   "courses": 49
   },
   {
    "branch": "DUM",
@@ -334,7 +334,7 @@
   },
   {
    "branch": "GMI",
-   "courses": 132
+   "courses": 121
   },
   {
    "branch": "GSB",
@@ -674,7 +674,7 @@
   },
   {
    "branch": "MTO",
-   "courses": 134
+   "courses": 133
   },
   {
    "branch": "MTR",
@@ -1005,7 +1005,7 @@
    "courses": 7
   }
  ],
- "generatedAt": "2026-12-21T13:33:46Z",
+ "generatedAt": "2026-12-28T14:52:45Z",
  "groups": 6082,
- "withContent": 7311
+ "withContent": 7260
 }

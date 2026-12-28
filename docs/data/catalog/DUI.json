@@ -718,25 +718,6 @@
   ],
   "sourceUrl": "https://obs.itu.edu.tr/public/DersKatalog/DersKatalogBilgiBransDersKodu?bransKodu=DUI&dersNo=202"
  },
- "DUI 206": {
-  "code": "DUI 206",
-  "name": "Astronomi",
-  "nameEn": "Astronomy",
-  "language": "Türkçe/English",
-  "credits": {
-   "theory": 2,
-   "practice": 1,
-   "lab": 0,
-   "local": 2.5,
-   "ects": 4
-  },
-  "description": "",
-  "outcomes": null,
-  "textbooks": [
-   "-"
-  ],
-  "sourceUrl": "https://obs.itu.edu.tr/public/DersKatalog/DersKatalogBilgiBransDersKodu?bransKodu=DUI&dersNo=206"
- },
  "DUI 208E": {
   "code": "DUI 208E",
   "name": "Yük/Gemiadamı Güvenliği",
@@ -853,28 +834,9 @@
   ],
   "sourceUrl": "https://obs.itu.edu.tr/public/DersKatalog/DersKatalogBilgiBransDersKodu?bransKodu=DUI&dersNo=208"
  },
- "DUI 211E": {
-  "code": "DUI 211E",
-  "name": "Gemi İnşaatı ve Stabilite",
-  "nameEn": "Ship Construction and Stability",
-  "language": "Türkçe/English",
-  "credits": {
-   "theory": 2,
-   "practice": 2,
-   "lab": 0,
-   "local": 3,
-   "ects": 3
-  },
-  "description": "",
-  "outcomes": null,
-  "textbooks": [
-   "-"
-  ],
-  "sourceUrl": "https://obs.itu.edu.tr/public/DersKatalog/DersKatalogBilgiBransDersKodu?bransKodu=DUI&dersNo=211"
- },
  "DUI 212E": {
   "code": "DUI 212E",
-  "name": "Yük İşlem. ve Elleçlenmesi I",
+  "name": "Yük İşlemleri ve Elleçlenmesi I",
   "nameEn": "Cargo Handling and Stowage I",
   "language": "Türkçe/English",
   "credits": {
@@ -1803,44 +1765,6 @@
   ],
   "sourceUrl": "https://obs.itu.edu.tr/public/DersKatalog/DersKatalogBilgiBransDersKodu?bransKodu=DUI&dersNo=232"
  },
- "DUI 241": {
-  "code": "DUI 241",
-  "name": "Deniz Eğitimi I",
-  "nameEn": "Onboard Training I",
-  "language": "Türkçe/English",
-  "credits": {
-   "theory": 0,
-   "practice": 0,
-   "lab": 0,
-   "local": 0,
-   "ects": 5
-  },
-  "description": "",
-  "outcomes": null,
-  "textbooks": [
-   "-"
-  ],
-  "sourceUrl": "https://obs.itu.edu.tr/public/DersKatalog/DersKatalogBilgiBransDersKodu?bransKodu=DUI&dersNo=241"
- },
- "DUI 241E": {
-  "code": "DUI 241E",
-  "name": "Deniz Eğitimi I",
-  "nameEn": "Onboard Training I",
-  "language": "Türkçe/English",
-  "credits": {
-   "theory": 0,
-   "practice": 0,
-   "lab": 0,
-   "local": 0,
-   "ects": 5
-  },
-  "description": "",
-  "outcomes": null,
-  "textbooks": [
-   "-"
-  ],
-  "sourceUrl": "https://obs.itu.edu.tr/public/DersKatalog/DersKatalogBilgiBransDersKodu?bransKodu=DUI&dersNo=241"
- },
  "DUI 251": {
   "code": "DUI 251",
   "name": "Meteoroloji",
@@ -2070,44 +1994,6 @@
    "Öney, S. ve Yılmaz. A., Denizcilik Meteorolojisi, Görsel Sanatlar Matbaacılık, 2000."
   ],
   "sourceUrl": "https://obs.itu.edu.tr/public/DersKatalog/DersKatalogBilgiBransDersKodu?bransKodu=DUI&dersNo=251"
- },
- "DUI 301E": {
-  "code": "DUI 301E",
-  "name": "E-Seyir Sistemleri",
-  "nameEn": "E-Navigation Systems",
-  "language": "Türkçe/English",
-  "credits": {
-   "theory": 2,
-   "practice": 1,
-   "lab": 0,
-   "local": 2.5,
-   "ects": 4
-  },
-  "description": "",
-  "outcomes": null,
-  "textbooks": [
-   "-"
-  ],
-  "sourceUrl": "https://obs.itu.edu.tr/public/DersKatalog/DersKatalogBilgiBransDersKodu?bransKodu=DUI&dersNo=301"
- },
- "DUI 302E": {
-  "code": "DUI 302E",
-  "name": "Deniz Eğitimi III",
-  "nameEn": "Onboard Training III",
-  "language": "English",
-  "credits": {
-   "theory": 0,
-   "practice": 0,
-   "lab": 0,
-   "local": 15,
-   "ects": 30
-  },
-  "description": "",
-  "outcomes": null,
-  "textbooks": [
-   "-"
-  ],
-  "sourceUrl": "https://obs.itu.edu.tr/public/DersKatalog/DersKatalogBilgiBransDersKodu?bransKodu=DUI&dersNo=302"
  },
  "DUI 305E": {
   "code": "DUI 305E",
@@ -2677,44 +2563,6 @@
   ],
   "sourceUrl": "https://obs.itu.edu.tr/public/DersKatalog/DersKatalogBilgiBransDersKodu?bransKodu=DUI&dersNo=321"
  },
- "DUI 331": {
-  "code": "DUI 331",
-  "name": "Vardiya Standartları II",
-  "nameEn": "Watchkeeping II",
-  "language": "Türkçe/English",
-  "credits": {
-   "theory": 2,
-   "practice": 0,
-   "lab": 0,
-   "local": 2,
-   "ects": 3
-  },
-  "description": "",
-  "outcomes": null,
-  "textbooks": [
-   "-"
-  ],
-  "sourceUrl": "https://obs.itu.edu.tr/public/DersKatalog/DersKatalogBilgiBransDersKodu?bransKodu=DUI&dersNo=331"
- },
- "DUI 331E": {
-  "code": "DUI 331E",
-  "name": "Vardiya Standartları II",
-  "nameEn": "Watchkeeping II",
-  "language": "Türkçe/English",
-  "credits": {
-   "theory": 2,
-   "practice": 0,
-   "lab": 0,
-   "local": 2,
-   "ects": 3
-  },
-  "description": "",
-  "outcomes": null,
-  "textbooks": [
-   "-"
-  ],
-  "sourceUrl": "https://obs.itu.edu.tr/public/DersKatalog/DersKatalogBilgiBransDersKodu?bransKodu=DUI&dersNo=331"
- },
  "DUI 341E": {
   "code": "DUI 341E",
   "name": "Maritime Practical Studies",
@@ -2829,44 +2677,6 @@
    "Buchan, Alastair, Passage planning practical companion, Wiley Nautical, 2008."
   ],
   "sourceUrl": "https://obs.itu.edu.tr/public/DersKatalog/DersKatalogBilgiBransDersKodu?bransKodu=DUI&dersNo=341"
- },
- "DUI 351": {
-  "code": "DUI 351",
-  "name": "Deniz Eğitimi II",
-  "nameEn": "Onboard Training II",
-  "language": "Türkçe/English",
-  "credits": {
-   "theory": 0,
-   "practice": 0,
-   "lab": 0,
-   "local": 0,
-   "ects": 5
-  },
-  "description": "",
-  "outcomes": null,
-  "textbooks": [
-   "-"
-  ],
-  "sourceUrl": "https://obs.itu.edu.tr/public/DersKatalog/DersKatalogBilgiBransDersKodu?bransKodu=DUI&dersNo=351"
- },
- "DUI 351E": {
-  "code": "DUI 351E",
-  "name": "Deniz Eğitimi II",
-  "nameEn": "Onboard Training II",
-  "language": "Türkçe/English",
-  "credits": {
-   "theory": 0,
-   "practice": 0,
-   "lab": 0,
-   "local": 0,
-   "ects": 5
-  },
-  "description": "",
-  "outcomes": null,
-  "textbooks": [
-   "-"
-  ],
-  "sourceUrl": "https://obs.itu.edu.tr/public/DersKatalog/DersKatalogBilgiBransDersKodu?bransKodu=DUI&dersNo=351"
  },
  "DUI 361E": {
   "code": "DUI 361E",
@@ -4247,158 +4057,6 @@
   ],
   "sourceUrl": "https://obs.itu.edu.tr/public/DersKatalog/DersKatalogBilgiBransDersKodu?bransKodu=DUI&dersNo=407"
  },
- "DUI 411": {
-  "code": "DUI 411",
-  "name": "Yük İşlemleri ve Elleçlenmesi II",
-  "nameEn": "Cargo Handling Stowage II",
-  "language": "Türkçe/English",
-  "credits": {
-   "theory": 2,
-   "practice": 1,
-   "lab": 0,
-   "local": 2.5,
-   "ects": 4
-  },
-  "description": "",
-  "outcomes": null,
-  "textbooks": [
-   "-"
-  ],
-  "sourceUrl": "https://obs.itu.edu.tr/public/DersKatalog/DersKatalogBilgiBransDersKodu?bransKodu=DUI&dersNo=411"
- },
- "DUI 411E": {
-  "code": "DUI 411E",
-  "name": "Yük İşlemleri ve Elleçlenmesi II",
-  "nameEn": "Cargo Handling Stowage II",
-  "language": "Türkçe/English",
-  "credits": {
-   "theory": 2,
-   "practice": 1,
-   "lab": 0,
-   "local": 2.5,
-   "ects": 4
-  },
-  "description": "",
-  "outcomes": null,
-  "textbooks": [
-   "-"
-  ],
-  "sourceUrl": "https://obs.itu.edu.tr/public/DersKatalog/DersKatalogBilgiBransDersKodu?bransKodu=DUI&dersNo=411"
- },
- "DUI 431": {
-  "code": "DUI 431",
-  "name": "Gemi Makinaları",
-  "nameEn": "Marine Engines",
-  "language": "Türkçe/English",
-  "credits": {
-   "theory": 2,
-   "practice": 0,
-   "lab": 0,
-   "local": 2,
-   "ects": 3
-  },
-  "description": "",
-  "outcomes": null,
-  "textbooks": [
-   "-"
-  ],
-  "sourceUrl": "https://obs.itu.edu.tr/public/DersKatalog/DersKatalogBilgiBransDersKodu?bransKodu=DUI&dersNo=431"
- },
- "DUI 431E": {
-  "code": "DUI 431E",
-  "name": "Gemi Makinaları",
-  "nameEn": "Marine Engines",
-  "language": "Türkçe/English",
-  "credits": {
-   "theory": 2,
-   "practice": 0,
-   "lab": 0,
-   "local": 2,
-   "ects": 3
-  },
-  "description": "",
-  "outcomes": null,
-  "textbooks": [
-   "-"
-  ],
-  "sourceUrl": "https://obs.itu.edu.tr/public/DersKatalog/DersKatalogBilgiBransDersKodu?bransKodu=DUI&dersNo=431"
- },
- "DUI 432": {
-  "code": "DUI 432",
-  "name": "Gemi Yönetimi ve Liderlik",
-  "nameEn": "Ship Management and Leadership",
-  "language": "Türkçe/English",
-  "credits": {
-   "theory": 2,
-   "practice": 1,
-   "lab": 0,
-   "local": 2.5,
-   "ects": 4
-  },
-  "description": "",
-  "outcomes": null,
-  "textbooks": [
-   "-"
-  ],
-  "sourceUrl": "https://obs.itu.edu.tr/public/DersKatalog/DersKatalogBilgiBransDersKodu?bransKodu=DUI&dersNo=432"
- },
- "DUI 432E": {
-  "code": "DUI 432E",
-  "name": "Gemi Yönetimi ve Liderlik",
-  "nameEn": "Ship Management and Leadership",
-  "language": "Türkçe/English",
-  "credits": {
-   "theory": 2,
-   "practice": 1,
-   "lab": 0,
-   "local": 2.5,
-   "ects": 4
-  },
-  "description": "",
-  "outcomes": null,
-  "textbooks": [
-   "-"
-  ],
-  "sourceUrl": "https://obs.itu.edu.tr/public/DersKatalog/DersKatalogBilgiBransDersKodu?bransKodu=DUI&dersNo=432"
- },
- "DUI 442": {
-  "code": "DUI 442",
-  "name": "Meteoroloji ve Oşinografi",
-  "nameEn": "Meteorology and Oceanography",
-  "language": "Türkçe/English",
-  "credits": {
-   "theory": 1,
-   "practice": 1,
-   "lab": 0,
-   "local": 1.5,
-   "ects": 2
-  },
-  "description": "",
-  "outcomes": null,
-  "textbooks": [
-   "-"
-  ],
-  "sourceUrl": "https://obs.itu.edu.tr/public/DersKatalog/DersKatalogBilgiBransDersKodu?bransKodu=DUI&dersNo=442"
- },
- "DUI 442E": {
-  "code": "DUI 442E",
-  "name": "Meteoroloji ve Oşinografi",
-  "nameEn": "Meteorology and Oceanography",
-  "language": "Türkçe/English",
-  "credits": {
-   "theory": 1,
-   "practice": 1,
-   "lab": 0,
-   "local": 1.5,
-   "ects": 2
-  },
-  "description": "",
-  "outcomes": null,
-  "textbooks": [
-   "-"
-  ],
-  "sourceUrl": "https://obs.itu.edu.tr/public/DersKatalog/DersKatalogBilgiBransDersKodu?bransKodu=DUI&dersNo=442"
- },
  "DUI 451E": {
   "code": "DUI 451E",
   "name": "Yük Elleçlenmesi Simulatorü",
@@ -5537,43 +5195,5 @@
    "-"
   ],
   "sourceUrl": "https://obs.itu.edu.tr/public/DersKatalog/DersKatalogBilgiBransDersKodu?bransKodu=DUI&dersNo=4902"
- },
- "DUI 492": {
-  "code": "DUI 492",
-  "name": "Bitirme Çalışması",
-  "nameEn": "Graduation Project",
-  "language": "Türkçe/English",
-  "credits": {
-   "theory": 0,
-   "practice": 6,
-   "lab": 0,
-   "local": 3,
-   "ects": 8
-  },
-  "description": "",
-  "outcomes": null,
-  "textbooks": [
-   "-"
-  ],
-  "sourceUrl": "https://obs.itu.edu.tr/public/DersKatalog/DersKatalogBilgiBransDersKodu?bransKodu=DUI&dersNo=492"
- },
- "DUI 492E": {
-  "code": "DUI 492E",
-  "name": "Bitirme Çalışması",
-  "nameEn": "Graduation Project",
-  "language": "Türkçe/English",
-  "credits": {
-   "theory": 0,
-   "practice": 6,
-   "lab": 0,
-   "local": 3,
-   "ects": 8
-  },
-  "description": "",
-  "outcomes": null,
-  "textbooks": [
-   "-"
-  ],
-  "sourceUrl": "https://obs.itu.edu.tr/public/DersKatalog/DersKatalogBilgiBransDersKodu?bransKodu=DUI&dersNo=492"
  }
 }

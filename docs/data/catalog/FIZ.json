@@ -1296,9 +1296,107 @@
    "ects": 6
   },
   "description": "Kütleçekimi, Periyodik hareketler, Serbest titreşimler, Zorlamalı titreşimler ve rezonans olayı, Duran ve ilerleyen dalgalar, Akışkanlar mekaniği, Ses. Sıcaklık ve ısı aktarımı, Termodinamiğin birinci yasası, Gazların kinetik kuramı, Termodinamiğin ikinci yasası. Gravitation, Periodic motions, Free oscillations, Forced oscillations and resonance, Standing and propagating waves, Fluid mechanics, Sound, Temperature and heat transfer, First law of thermodynamics, Second law of thermodynamics.",
-  "outcomes": null,
+  "outcomes": [
+   "Sürekli cisimlerin kütle çekim alanını tanımlayabilme ve bu problemlerin çözümünde Gauss Yasasını kullanabilme",
+   "Newton’ın Evrensel Kütle Çekim yasasını ve Kepler’in gezegensel hareket yasalarını kullanarak problem çözebilme",
+   "Salınım yapan basit sistemlerin genlik, frekans, periyot gibi temel fiziksel niceliklerini tanımlayabilme",
+   "Dalga denklemini tanımlama ve dalga hareketinin evrensel yapısını çeşitli fiziksel sistemlerde uygulama",
+   "Akışkanların akış dinamiklerini anlama ve akışkan problemlerini Süreklilik ve Bernoulli denklemleri ile çözebilme",
+   "Sesin farklı ortamlardaki hareketini anlama ve frekanstaki değişimi Doppler etkisi ile tanımlama",
+   "Sıcaklık ve ısı kavramlarını ayırt edebilme ve ısı transferi problemlerini çözebilme",
+   "Gazların Kinetik Teorisini anlama ve gazların temel fiziksel özelliklerini tanımlama",
+   "Çeşitli termodinamik çevrimleri, termodinamik yasaları ile analiz edebilme ve değerlendirebilme"
+  ],
+  "weeklyTopics": [
+   "Hafta 1 · Newton’ un Kütle Çekim Yasası, sürekli cisimlerin kütle çekim alanı",
+   "Hafta 2 · Kütle çekim için Gauss Yasası, Kepler’in gezegensel hareket yasaları, gezegen ve uydu hareketi",
+   "Hafta 3 · Salınımlar, sönümlü salınımlar",
+   "Hafta 4 · Zoruna salınımlar ve rezonans",
+   "Hafta 5 · Dalgalar",
+   "Hafta 6 · Katı ve akışkanlar",
+   "Hafta 7 · Bernoulli Denklemi, Süreklilik Denklemi",
+   "Hafta 8 · Ses, duran ses dalgaları ve normal modlar",
+   "Hafta 9 · Doppler Etkisi",
+   "Hafta 10 · Sıcaklık, ısı aktarımı",
+   "Hafta 11 · Termodinamiğin birinci yasası",
+   "Hafta 12 · Gazların kinetik kuramı",
+   "Hafta 13 · Termodinamiğin ikinci yasası",
+   "Hafta 14 · Termodinamik çevrimler"
+  ],
+  "weeklyPlan": [
+   {
+    "week": 1,
+    "topic": "Newton’ un Kütle Çekim Yasası, sürekli cisimlerin kütle çekim alanı",
+    "outcomes": "1-2"
+   },
+   {
+    "week": 2,
+    "topic": "Kütle çekim için Gauss Yasası, Kepler’in gezegensel hareket yasaları, gezegen ve uydu hareketi",
+    "outcomes": "1-2"
+   },
+   {
+    "week": 3,
+    "topic": "Salınımlar, sönümlü salınımlar",
+    "outcomes": "3"
+   },
+   {
+    "week": 4,
+    "topic": "Zoruna salınımlar ve rezonans",
+    "outcomes": "3"
+   },
+   {
+    "week": 5,
+    "topic": "Dalgalar",
+    "outcomes": "4"
+   },
+   {
+    "week": 6,
+    "topic": "Katı ve akışkanlar",
+    "outcomes": "5"
+   },
+   {
+    "week": 7,
+    "topic": "Bernoulli Denklemi, Süreklilik Denklemi",
+    "outcomes": "5"
+   },
+   {
+    "week": 8,
+    "topic": "Ses, duran ses dalgaları ve normal modlar",
+    "outcomes": "6"
+   },
+   {
+    "week": 9,
+    "topic": "Doppler Etkisi",
+    "outcomes": "6"
+   },
+   {
+    "week": 10,
+    "topic": "Sıcaklık, ısı aktarımı",
+    "outcomes": "7"
+   },
+   {
+    "week": 11,
+    "topic": "Termodinamiğin birinci yasası",
+    "outcomes": "7-9"
+   },
+   {
+    "week": 12,
+    "topic": "Gazların kinetik kuramı",
+    "outcomes": "8"
+   },
+   {
+    "week": 13,
+    "topic": "Termodinamiğin ikinci yasası",
+    "outcomes": "9"
+   },
+   {
+    "week": 14,
+    "topic": "Termodinamik çevrimler",
+    "outcomes": "9"
+   }
+  ],
   "textbooks": [
-   "-"
+   "ÜNİVERSİTE FİZİĞİ Cilt 1, HD Young ve RA Freedman (Çev.: H Ünlü vd.), 12. Baskı, Pearson/Addison Wesley ."
   ],
   "sourceUrl": "https://obs.itu.edu.tr/public/DersKatalog/DersKatalogBilgiBransDersKodu?bransKodu=FIZ&dersNo=114"
  },
@@ -1315,9 +1413,107 @@
    "ects": 6
   },
   "description": "Kütleçekimi, Periyodik hareketler, Serbest titreşimler, Zorlamalı titreşimler ve rezonans olayı, Duran ve ilerleyen dalgalar, Akışkanlar mekaniği, Ses. Sıcaklık ve ısı aktarımı, Termodinamiğin birinci yasası, Gazların kinetik kuramı, Termodinamiğin ikinci yasası. Gravitation, Periodic motions, Free oscillations, Forced oscillations and resonance, Standing and propagating waves, Fluid mechanics, Sound, Temperature and heat transfer, First law of thermodynamics, Second law of thermodynamics.",
-  "outcomes": null,
+  "outcomes": [
+   "Sürekli cisimlerin kütle çekim alanını tanımlayabilme ve bu problemlerin çözümünde Gauss Yasasını kullanabilme",
+   "Newton’ın Evrensel Kütle Çekim yasasını ve Kepler’in gezegensel hareket yasalarını kullanarak problem çözebilme",
+   "Salınım yapan basit sistemlerin genlik, frekans, periyot gibi temel fiziksel niceliklerini tanımlayabilme",
+   "Dalga denklemini tanımlama ve dalga hareketinin evrensel yapısını çeşitli fiziksel sistemlerde uygulama",
+   "Akışkanların akış dinamiklerini anlama ve akışkan problemlerini Süreklilik ve Bernoulli denklemleri ile çözebilme",
+   "Sesin farklı ortamlardaki hareketini anlama ve frekanstaki değişimi Doppler etkisi ile tanımlama",
+   "Sıcaklık ve ısı kavramlarını ayırt edebilme ve ısı transferi problemlerini çözebilme",
+   "Gazların Kinetik Teorisini anlama ve gazların temel fiziksel özelliklerini tanımlama",
+   "Çeşitli termodinamik çevrimleri, termodinamik yasaları ile analiz edebilme ve değerlendirebilme"
+  ],
+  "weeklyTopics": [
+   "Hafta 1 · Newton’ un Kütle Çekim Yasası, sürekli cisimlerin kütle çekim alanı",
+   "Hafta 2 · Kütle çekim için Gauss Yasası, Kepler’in gezegensel hareket yasaları, gezegen ve uydu hareketi",
+   "Hafta 3 · Salınımlar, sönümlü salınımlar",
+   "Hafta 4 · Zoruna salınımlar ve rezonans",
+   "Hafta 5 · Dalgalar",
+   "Hafta 6 · Katı ve akışkanlar",
+   "Hafta 7 · Bernoulli Denklemi, Süreklilik Denklemi",
+   "Hafta 8 · Ses, duran ses dalgaları ve normal modlar",
+   "Hafta 9 · Doppler Etkisi",
+   "Hafta 10 · Sıcaklık, ısı aktarımı",
+   "Hafta 11 · Termodinamiğin birinci yasası",
+   "Hafta 12 · Gazların kinetik kuramı",
+   "Hafta 13 · Termodinamiğin ikinci yasası",
+   "Hafta 14 · Termodinamik çevrimler"
+  ],
+  "weeklyPlan": [
+   {
+    "week": 1,
+    "topic": "Newton’ un Kütle Çekim Yasası, sürekli cisimlerin kütle çekim alanı",
+    "outcomes": "1-2"
+   },
+   {
+    "week": 2,
+    "topic": "Kütle çekim için Gauss Yasası, Kepler’in gezegensel hareket yasaları, gezegen ve uydu hareketi",
+    "outcomes": "1-2"
+   },
+   {
+    "week": 3,
+    "topic": "Salınımlar, sönümlü salınımlar",
+    "outcomes": "3"
+   },
+   {
+    "week": 4,
+    "topic": "Zoruna salınımlar ve rezonans",
+    "outcomes": "3"
+   },
+   {
+    "week": 5,
+    "topic": "Dalgalar",
+    "outcomes": "4"
+   },
+   {
+    "week": 6,
+    "topic": "Katı ve akışkanlar",
+    "outcomes": "5"
+   },
+   {
+    "week": 7,
+    "topic": "Bernoulli Denklemi, Süreklilik Denklemi",
+    "outcomes": "5"
+   },
+   {
+    "week": 8,
+    "topic": "Ses, duran ses dalgaları ve normal modlar",
+    "outcomes": "6"
+   },
+   {
+    "week": 9,
+    "topic": "Doppler Etkisi",
+    "outcomes": "6"
+   },
+   {
+    "week": 10,
+    "topic": "Sıcaklık, ısı aktarımı",
+    "outcomes": "7"
+   },
+   {
+    "week": 11,
+    "topic": "Termodinamiğin birinci yasası",
+    "outcomes": "7-9"
+   },
+   {
+    "week": 12,
+    "topic": "Gazların kinetik kuramı",
+    "outcomes": "8"
+   },
+   {
+    "week": 13,
+    "topic": "Termodinamiğin ikinci yasası",
+    "outcomes": "9"
+   },
+   {
+    "week": 14,
+    "topic": "Termodinamik çevrimler",
+    "outcomes": "9"
+   }
+  ],
   "textbooks": [
-   "-"
+   "ÜNİVERSİTE FİZİĞİ Cilt 1, HD Young ve RA Freedman (Çev.: H Ünlü vd.), 12. Baskı, Pearson/Addison Wesley ."
   ],
   "sourceUrl": "https://obs.itu.edu.tr/public/DersKatalog/DersKatalogBilgiBransDersKodu?bransKodu=FIZ&dersNo=114"
  },
@@ -1334,9 +1530,107 @@
    "ects": 6
   },
   "description": "Kütleçekimi, Periyodik hareketler, Serbest titreşimler, Zorlamalı titreşimler ve rezonans olayı, Duran ve ilerleyen dalgalar, Akışkanlar mekaniği, Ses. Sıcaklık ve ısı aktarımı, Termodinamiğin birinci yasası, Gazların kinetik kuramı, Termodinamiğin ikinci yasası. Gravitation, Periodic motions, Free oscillations, Forced oscillations and resonance, Standing and propagating waves, Fluid mechanics, Sound, Temperature and heat transfer, First law of thermodynamics, Second law of thermodynamics.",
-  "outcomes": null,
+  "outcomes": [
+   "Sürekli cisimlerin kütle çekim alanını tanımlayabilme ve bu problemlerin çözümünde Gauss Yasasını kullanabilme",
+   "Newton’ın Evrensel Kütle Çekim yasasını ve Kepler’in gezegensel hareket yasalarını kullanarak problem çözebilme",
+   "Salınım yapan basit sistemlerin genlik, frekans, periyot gibi temel fiziksel niceliklerini tanımlayabilme",
+   "Dalga denklemini tanımlama ve dalga hareketinin evrensel yapısını çeşitli fiziksel sistemlerde uygulama",
+   "Akışkanların akış dinamiklerini anlama ve akışkan problemlerini Süreklilik ve Bernoulli denklemleri ile çözebilme",
+   "Sesin farklı ortamlardaki hareketini anlama ve frekanstaki değişimi Doppler etkisi ile tanımlama",
+   "Sıcaklık ve ısı kavramlarını ayırt edebilme ve ısı transferi problemlerini çözebilme",
+   "Gazların Kinetik Teorisini anlama ve gazların temel fiziksel özelliklerini tanımlama",
+   "Çeşitli termodinamik çevrimleri, termodinamik yasaları ile analiz edebilme ve değerlendirebilme"
+  ],
+  "weeklyTopics": [
+   "Hafta 1 · Newton’ un Kütle Çekim Yasası, sürekli cisimlerin kütle çekim alanı",
+   "Hafta 2 · Kütle çekim için Gauss Yasası, Kepler’in gezegensel hareket yasaları, gezegen ve uydu hareketi",
+   "Hafta 3 · Salınımlar, sönümlü salınımlar",
+   "Hafta 4 · Zoruna salınımlar ve rezonans",
+   "Hafta 5 · Dalgalar",
+   "Hafta 6 · Katı ve akışkanlar",
+   "Hafta 7 · Bernoulli Denklemi, Süreklilik Denklemi",
+   "Hafta 8 · Ses, duran ses dalgaları ve normal modlar",
+   "Hafta 9 · Doppler Etkisi",
+   "Hafta 10 · Sıcaklık, ısı aktarımı",
+   "Hafta 11 · Termodinamiğin birinci yasası",
+   "Hafta 12 · Gazların kinetik kuramı",
+   "Hafta 13 · Termodinamiğin ikinci yasası",
+   "Hafta 14 · Termodinamik çevrimler"
+  ],
+  "weeklyPlan": [
+   {
+    "week": 1,
+    "topic": "Newton’ un Kütle Çekim Yasası, sürekli cisimlerin kütle çekim alanı",
+    "outcomes": "1-2"
+   },
+   {
+    "week": 2,
+    "topic": "Kütle çekim için Gauss Yasası, Kepler’in gezegensel hareket yasaları, gezegen ve uydu hareketi",
+    "outcomes": "1-2"
+   },
+   {
+    "week": 3,
+    "topic": "Salınımlar, sönümlü salınımlar",
+    "outcomes": "3"
+   },
+   {
+    "week": 4,
+    "topic": "Zoruna salınımlar ve rezonans",
+    "outcomes": "3"
+   },
+   {
+    "week": 5,
+    "topic": "Dalgalar",
+    "outcomes": "4"
+   },
+   {
+    "week": 6,
+    "topic": "Katı ve akışkanlar",
+    "outcomes": "5"
+   },
+   {
+    "week": 7,
+    "topic": "Bernoulli Denklemi, Süreklilik Denklemi",
+    "outcomes": "5"
+   },
+   {
+    "week": 8,
+    "topic": "Ses, duran ses dalgaları ve normal modlar",
+    "outcomes": "6"
+   },
+   {
+    "week": 9,
+    "topic": "Doppler Etkisi",
+    "outcomes": "6"
+   },
+   {
+    "week": 10,
+    "topic": "Sıcaklık, ısı aktarımı",
+    "outcomes": "7"
+   },
+   {
+    "week": 11,
+    "topic": "Termodinamiğin birinci yasası",
+    "outcomes": "7-9"
+   },
+   {
+    "week": 12,
+    "topic": "Gazların kinetik kuramı",
+    "outcomes": "8"
+   },
+   {
+    "week": 13,
+    "topic": "Termodinamiğin ikinci yasası",
+    "outcomes": "9"
+   },
+   {
+    "week": 14,
+    "topic": "Termodinamik çevrimler",
+    "outcomes": "9"
+   }
+  ],
   "textbooks": [
-   "-"
+   "ÜNİVERSİTE FİZİĞİ Cilt 1, HD Young ve RA Freedman (Çev.: H Ünlü vd.), 12. Baskı, Pearson/Addison Wesley ."
   ],
   "sourceUrl": "https://obs.itu.edu.tr/public/DersKatalog/DersKatalogBilgiBransDersKodu?bransKodu=FIZ&dersNo=114"
  },
@@ -11998,10 +12292,104 @@
    "local": 3,
    "ects": 12.5
   },
-  "description": "",
-  "outcomes": null,
+  "description": "Fizik mühendisliği lisans öğrencileri için temel araştırma ve inceleme yöntemleri. Mevcut bilgi, beceri ve birikimin fizik mühendisliği problemlerine uygulanması. Elde edilen sonuçların dönemsel raporlar hâline getirilmesi ve etkili sunum teknikleri. Fundamental research and investigation methods for undergraduate students in Physics Engineering. Application of existing knowledge, skills, and experience to physics engineering problems. Preparation of periodic reports based on obtained results and effective presentation techniques.",
+  "outcomes": [
+   "Seçilen araştırma konusu kapsamında bağımsız çalışma yürütebilir.",
+   "Araştırma sürecinde elde edilen verileri analiz eder ve yorumlar.",
+   "Bilimsel ve etik kurallar çerçevesinde kapsamlı bir teknik rapor hazırlar.",
+   "Akademik yazım ve hesaplama yazılımlarını etkin biçimde kullanır.",
+   "Araştırma sonuçlarını sözlü ve görsel sunum teknikleriyle etkili biçimde sunar."
+  ],
+  "weeklyTopics": [
+   "Hafta 1 · Çalışma konusunun gözden geçirilmesi ve dönem planının oluşturulması",
+   "Hafta 2 · Araştırma yöntemlerinin ve çalışma takviminin belirlenmesi",
+   "Hafta 3 · Uygulama, deneysel çalışma veya analiz süreçlerinin başlatılması",
+   "Hafta 4 · Araştırma ve uygulama çalışmalarının yürütülmesi",
+   "Hafta 5 · Veri toplama ve ön değerlendirme çalışmaları",
+   "Hafta 6 · Ara sonuçların değerlendirilmesi ve danışman toplantıları",
+   "Hafta 7 · Çalışmaların geliştirilmesi ve eksiklerin giderilmesi",
+   "Hafta 8 · Araştırma sonuçlarının analiz edilmesi",
+   "Hafta 9 · Teknik rapor yazımına giriş ve rapor formatının oluşturulması",
+   "Hafta 10 · Bulguların raporlanması ve görsel materyallerin hazırlanması",
+   "Hafta 11 · Final raporu hazırlık çalışmaları",
+   "Hafta 12 · Sunum hazırlıkları ve teknik sunum yöntemleri",
+   "Hafta 13 · Final sunumu prova çalışmaları ve geri bildirimler",
+   "Hafta 14 · Dönem sonu sunumları ve genel değerlendirme"
+  ],
+  "weeklyPlan": [
+   {
+    "week": 1,
+    "topic": "Çalışma konusunun gözden geçirilmesi ve dönem planının oluşturulması",
+    "outcomes": "1"
+   },
+   {
+    "week": 2,
+    "topic": "Araştırma yöntemlerinin ve çalışma takviminin belirlenmesi",
+    "outcomes": "1"
+   },
+   {
+    "week": 3,
+    "topic": "Uygulama, deneysel çalışma veya analiz süreçlerinin başlatılması",
+    "outcomes": "1-2"
+   },
+   {
+    "week": 4,
+    "topic": "Araştırma ve uygulama çalışmalarının yürütülmesi",
+    "outcomes": "1-2"
+   },
+   {
+    "week": 5,
+    "topic": "Veri toplama ve ön değerlendirme çalışmaları",
+    "outcomes": "2"
+   },
+   {
+    "week": 6,
+    "topic": "Ara sonuçların değerlendirilmesi ve danışman toplantıları",
+    "outcomes": "2-5"
+   },
+   {
+    "week": 7,
+    "topic": "Çalışmaların geliştirilmesi ve eksiklerin giderilmesi",
+    "outcomes": "1-2"
+   },
+   {
+    "week": 8,
+    "topic": "Araştırma sonuçlarının analiz edilmesi",
+    "outcomes": "2"
+   },
+   {
+    "week": 9,
+    "topic": "Teknik rapor yazımına giriş ve rapor formatının oluşturulması",
+    "outcomes": "3-4"
+   },
+   {
+    "week": 10,
+    "topic": "Bulguların raporlanması ve görsel materyallerin hazırlanması",
+    "outcomes": "3-4"
+   },
+   {
+    "week": 11,
+    "topic": "Final raporu hazırlık çalışmaları",
+    "outcomes": "3-4"
+   },
+   {
+    "week": 12,
+    "topic": "Sunum hazırlıkları ve teknik sunum yöntemleri",
+    "outcomes": "5"
+   },
+   {
+    "week": 13,
+    "topic": "Final sunumu prova çalışmaları ve geri bildirimler",
+    "outcomes": "5"
+   },
+   {
+    "week": 14,
+    "topic": "Dönem sonu sunumları ve genel değerlendirme",
+    "outcomes": "3-5"
+   }
+  ],
   "textbooks": [
-   "-"
+   "Wayne C. Booth, Gregory G. Colomb, Joseph M. Williams, The Craft of Research, University of Chicago Press, 4th Edition, 2016."
   ],
   "sourceUrl": "https://obs.itu.edu.tr/public/DersKatalog/DersKatalogBilgiBransDersKodu?bransKodu=FIZ&dersNo=492"
  },
@@ -12017,10 +12405,104 @@
    "local": 3,
    "ects": 12.5
   },
-  "description": "",
-  "outcomes": null,
+  "description": "Fizik mühendisliği lisans öğrencileri için temel araştırma ve inceleme yöntemleri. Mevcut bilgi, beceri ve birikimin fizik mühendisliği problemlerine uygulanması. Elde edilen sonuçların dönemsel raporlar hâline getirilmesi ve etkili sunum teknikleri. Fundamental research and investigation methods for undergraduate students in Physics Engineering. Application of existing knowledge, skills, and experience to physics engineering problems. Preparation of periodic reports based on obtained results and effective presentation techniques.",
+  "outcomes": [
+   "Seçilen araştırma konusu kapsamında bağımsız çalışma yürütebilir.",
+   "Araştırma sürecinde elde edilen verileri analiz eder ve yorumlar.",
+   "Bilimsel ve etik kurallar çerçevesinde kapsamlı bir teknik rapor hazırlar.",
+   "Akademik yazım ve hesaplama yazılımlarını etkin biçimde kullanır.",
+   "Araştırma sonuçlarını sözlü ve görsel sunum teknikleriyle etkili biçimde sunar."
+  ],
+  "weeklyTopics": [
+   "Hafta 1 · Çalışma konusunun gözden geçirilmesi ve dönem planının oluşturulması",
+   "Hafta 2 · Araştırma yöntemlerinin ve çalışma takviminin belirlenmesi",
+   "Hafta 3 · Uygulama, deneysel çalışma veya analiz süreçlerinin başlatılması",
+   "Hafta 4 · Araştırma ve uygulama çalışmalarının yürütülmesi",
+   "Hafta 5 · Veri toplama ve ön değerlendirme çalışmaları",
+   "Hafta 6 · Ara sonuçların değerlendirilmesi ve danışman toplantıları",
+   "Hafta 7 · Çalışmaların geliştirilmesi ve eksiklerin giderilmesi",
+   "Hafta 8 · Araştırma sonuçlarının analiz edilmesi",
+   "Hafta 9 · Teknik rapor yazımına giriş ve rapor formatının oluşturulması",
+   "Hafta 10 · Bulguların raporlanması ve görsel materyallerin hazırlanması",
+   "Hafta 11 · Final raporu hazırlık çalışmaları",
+   "Hafta 12 · Sunum hazırlıkları ve teknik sunum yöntemleri",
+   "Hafta 13 · Final sunumu prova çalışmaları ve geri bildirimler",
+   "Hafta 14 · Dönem sonu sunumları ve genel değerlendirme"
+  ],
+  "weeklyPlan": [
+   {
+    "week": 1,
+    "topic": "Çalışma konusunun gözden geçirilmesi ve dönem planının oluşturulması",
+    "outcomes": "1"
+   },
+   {
+    "week": 2,
+    "topic": "Araştırma yöntemlerinin ve çalışma takviminin belirlenmesi",
+    "outcomes": "1"
+   },
+   {
+    "week": 3,
+    "topic": "Uygulama, deneysel çalışma veya analiz süreçlerinin başlatılması",
+    "outcomes": "1-2"
+   },
+   {
+    "week": 4,
+    "topic": "Araştırma ve uygulama çalışmalarının yürütülmesi",
+    "outcomes": "1-2"
+   },
+   {
+    "week": 5,
+    "topic": "Veri toplama ve ön değerlendirme çalışmaları",
+    "outcomes": "2"
+   },
+   {
+    "week": 6,
+    "topic": "Ara sonuçların değerlendirilmesi ve danışman toplantıları",
+    "outcomes": "2-5"
+   },
+   {
+    "week": 7,
+    "topic": "Çalışmaların geliştirilmesi ve eksiklerin giderilmesi",
+    "outcomes": "1-2"
+   },
+   {
+    "week": 8,
+    "topic": "Araştırma sonuçlarının analiz edilmesi",
+    "outcomes": "2"
+   },
+   {
+    "week": 9,
+    "topic": "Teknik rapor yazımına giriş ve rapor formatının oluşturulması",
+    "outcomes": "3-4"
+   },
+   {
+    "week": 10,
+    "topic": "Bulguların raporlanması ve görsel materyallerin hazırlanması",
+    "outcomes": "3-4"
+   },
+   {
+    "week": 11,
+    "topic": "Final raporu hazırlık çalışmaları",
+    "outcomes": "3-4"
+   },
+   {
+    "week": 12,
+    "topic": "Sunum hazırlıkları ve teknik sunum yöntemleri",
+    "outcomes": "5"
+   },
+   {
+    "week": 13,
+    "topic": "Final sunumu prova çalışmaları ve geri bildirimler",
+    "outcomes": "5"
+   },
+   {
+    "week": 14,
+    "topic": "Dönem sonu sunumları ve genel değerlendirme",
+    "outcomes": "3-5"
+   }
+  ],
   "textbooks": [
-   "-"
+   "Wayne C. Booth, Gregory G. Colomb, Joseph M. Williams, The Craft of Research, University of Chicago Press, 4th Edition, 2016."
   ],
   "sourceUrl": "https://obs.itu.edu.tr/public/DersKatalog/DersKatalogBilgiBransDersKodu?bransKodu=FIZ&dersNo=492"
  },

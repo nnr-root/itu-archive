@@ -3502,17 +3502,17 @@
  },
  "MTO 315E": {
   "code": "MTO 315E",
-  "name": "Air Pollution Fundamentals",
-  "nameEn": "Air Pollution Fundamentals",
+  "name": "Hava Kirliliği Temel İlkeleri",
+  "nameEn": "Bölüm / Program : - / - Department / Program : - / - Dersin Dili (Course Language) : Türkçe/English",
   "language": "Türkçe/English",
   "credits": {
    "theory": 3,
    "practice": 0,
    "lab": 0,
    "local": 3,
-   "ects": 5
+   "ects": 0
   },
-  "description": "Bu dersin kapsamı hava kirliliği kaynaklarına giriş, atmosferdeki gaz ve partikül kirleticilerin yerel ve küresel ölçeklerde taşınması, atmosferik süreçlerle kirleticilerin dönüşümü, havadaki kirleticilerin çevre üzerindeki etkileri, hava kirliliği kaynaklarının kontrolü ve yasal zorunlulukları içermektedir. Hava kirliliği ile ilgili modellerin tanıtımı, ozon tabakasının incelmesi ve küresel ısınma gibi güncel konular üzerinde durulmaktadır. An introduction to the sources of air pollution, transport of gaseous and particulate pollutants in the atmosphere on local and global scales, transformations of pollutants by atmospheric processes, impact of airborne pollutants on the environment, control of sources of air pollution, and legislative mandates. Introduction to meteorological concepts and computer transport models, and current issues such as ozone depletion and global warming are also discussed.",
+  "description": "",
   "outcomes": [
    "Dönem sonunda öğrenciler; 1. Hava kirliliği ve atmosferik çevre kalitesi ile ilgili temel hususları anlayabilir, 2. Hava kirliliğine neden olan kaynakları tanımlayabilir, 3. Hava kirliliğine ilişkin yönleri anlar, yorumlar ve açıklar; ayrıca tahmin eder, değerlendirir ve sonuçlandırır, 4. Kirletici konsantrasyonunun istatistiksel analizini yapar ve limit değerlerle karşılaştırır, 5. Farklı hava kirliliği türlerini ve azaltma kontrol araçlarını değerlendirir, 6. Matematiksel model yaklaşımlarını kullanır, 7. Ölçüme dayalı yazım ve raporları yapar."
   ],
@@ -5078,9 +5078,9 @@
    "practice": 0,
    "lab": 0,
    "local": 3,
-   "ects": 5
+   "ects": 0
   },
-  "description": "Bu derste yukarı atmosferi oluşturan tabakaların,Stratosfer, Mesosfer, Termosfer, Iyonosfer, ve Manyetosfer tabakalarının genel fiziksel ve dinamik yapısını, değişkenliklerini, ve bu tabakalar arasındaki etkileşimi, teori, mevcut basit modelleri ve uydu ve/veya yer tabanlı ölçüm verileri ile incelenmektedir. Ayrıca Güneş, Güneş’in atmosferik tabakalarının özelikleri ve güneş aktiviteleri, Güneş aktivitelerinin (güneş alevleri CMEs) yukarı atmosfer üzerine etkileri, Uzay havası ve yukarı atmosfere olan etkileri, Güneş-Kozmik Işın-İklim etkileşimi çalışılmaktadır. Yukarı atmosferik değişkenliğin meteoroloji ve uzay mühendislikleri açısından pratik uygulamaları verilmektedir. In this class, the general physical and dynamical structure of the upper atmospheric layers, namely, Stratosphere, Mesosphere, Thermosphere, Ionosphere and Magnetosphere, are studied using theory, available simple models and satellite and/or ground based data. In addition, the Sun, atmospheric layers of the Sun and solar activity, interaction between solar flares and CMEs and upper atmosphere, space weather concept and its effects on upper atmosphere, Sun-Cosmic Ray-Climate interaction are studied. Practical implications of upper atmospheric variability towards meteorological and space engineering are given.",
+  "description": "",
   "outcomes": [
    "Güneşin enerjisinin ve ilgili parametrelerin hesaplar. Atmosferin veya herhangi bir cismin radyatif denge sıcaklığını hesaplar, parametrelerin etkilerini inceler. Elektromanyetik(EM) spektrumun yorumlar. EM radyasyon kanunlarının radyatif işlemlerde kullanabilir.",
    "Meteorolojik parametrelerin yukarı atmosferik bölgelerdeki dağılımını belirler. Aşağı ve yukarı atmosfer arasındaki fiziksel ve dinamik işlemler arasındaki farklılıkları ortaya koyabilir. Ölçek yüksekliği kavramını farklı yukarı atmosfer şartları için uygular.",
@@ -5829,7 +5829,7 @@
    "local": 3,
    "ects": 5.5
   },
-  "description": "Subuharının termodinamik özellikleri. Clausius-Clapeyron eşitliğinin suyun hal değişimi için yorumlanması. Psychrometric diyagramın kullanılması. Bergeron-Findeisen-Wegener yağış oluşum teorisi. Yayılma ve yoğunlaşma ile yağmur damlasının büyümesi. Eğrilik ve çözelti etkisi. Raoult kanunu, Kelvin ve Köhler eğrisi. Atmosferik yoğuşma çekirdeği, Collision-Coalesence teorisi. Yağış tipi. Bulut ve sis sınıflaması. Bulut tahmini. Yapay bulut tohumlama ve hava modifikasyonu. Review of thermodynamics of water vapor. Clausius-Clapeyron equations for liquid to vapor, ice to vapor and ice to liquid water phase changes. Bergeron-Findeisen-Wegener theory of precipitation. Usage of the psychrometric chart. Droplet growth by diffusion-condensation. Solution and droplet curvature effects on saturated water vapor pressure. Raoult's law, Kelvin and Köhler curves. Atmospheric condensation nuclei, Collision-Coalesence theory of precipitation formation. Precipitation types. Cloud and fog classifications. Cloud forecasting. Artificial cloud seeding and weather modification.",
+  "description": "",
   "outcomes": [
    "Atmosferik gazlara uygulanan ideal ve Dalton gas kanunu tanımlayabilmek ve formule edebilmek.",
    "Termodinamigin 1. Kanunudaki her terimi tanımlayabilmek, hissedilir ve gizli ısıdaki değişime gore analiz edebilmek.",
@@ -6215,7 +6215,7 @@
    "local": 3,
    "ects": 5
   },
-  "description": "Giriş, Model kavramı, Fiziksel modeller, Matematiksel modeller, Eulearian ve Lagrangian yaklaşımlar, Gaussian Model, PGT kararlılık sınıflandırmaları, Hüzme yüksekliği, Basit kutu modeli, Dağılım ve tahmin modelleri, Model sonuçlarının doğrulanması, istatistik metrikler. Introduction, Model concept, Physical models, Mathematical Models, Eulearian and Lagrangian Frames, Gaussian model, PGT stability classification, Plume height, Simple box model, Distribution and forecast model, Model evaluations, statistical metrics.",
+  "description": "Dersin Amacı (Course Objectives)",
   "outcomes": [
    "Model konseptini belirlemek.",
    "ğrenciler hava kirliliğinin kaynağı ve havuzuna aşina olacaklardır.",
@@ -7674,123 +7674,6 @@
   ],
   "sourceUrl": "https://obs.itu.edu.tr/public/DersKatalog/DersKatalogBilgiBransDersKodu?bransKodu=MTO&dersNo=408"
  },
- "MTO 411E": {
-  "code": "MTO 411E",
-  "name": "Mikrometeoroloji",
-  "nameEn": "Micrometeorology",
-  "language": "Türkçe/English",
-  "credits": {
-   "theory": 3,
-   "practice": 0,
-   "lab": 0,
-   "local": 3,
-   "ects": 9
-  },
-  "description": "Bu ders, mikrometeorolojiyi kapsamlı olarak açıklamasının yanısıra, temel fizik teorilerini, mekanizmaları, ölçüm prosedürlerini ve yöntemleri ile mikrometeorolojik işlemlerin etkileşimli ve mezo ve büyük ölçekli atmosferik hareketi nasıl etkilediğine dair genel durumu ortaya koyar. Atmosferik sınır tabakası, atmosferik sınır tabakasında türbülansın önemi ve etkileri belirlenir. Yüzey enerji bütçesi, radyasyon dengesi, toprak sıcaklığı, ısı transferi, dinamik stabilite gibi temel kavramlar incelenir. Yakın-nötr sınır tabakası gözönüne alınır. Benzerlik hipotezi ile momentum ve ısı akılarını belirleme yöntemleri incelenir. This course gives a comprehensive explanation of micrometeorology, its basic theories of physics, mechanisms, measurement procedures and methods, and how micrometeorological processes interact and affect the meso- and large-scale atmospheric motion. Atmospheric boundary layer, the importance of turbulence in the atmospheric boundary layer, and its effects are determined. Surface energy budget, radiation balance, soil temperature, heat transfer, dynamic stability are studied. Near-neutral boundary is examined. Similarity hypothesis are learned. The methods for determining momentum and heat fluxes are studied.",
-  "outcomes": [
-   "Apply relevant wind, temperature, and humidity profiles in surface boundary layer",
-   "perform calculations applicable to problems of micrometeorology",
-   "describe fundamental turbulent processes in the atmospheric boundary layer over a diurnal cycle",
-   "apply the basics of atmospheric stability using Richardson number and Monin-Obukhov similarity hypothesis in surface layer",
-   "perform calculations using several engineering problems such as wind-energy calculations",
-   "perform calculations in air pollution dispersion problems",
-   "equipped to tackle more specialized subject in atmospheric boundary layer science. They will get an idea of typical values of important quantities in the ABL",
-   "Improve their skills in scientific thinking, problem solving and use of mathematics to analyze physical systems."
-  ],
-  "weeklyTopics": [
-   "Hafta 1 · giriş",
-   "Hafta 2 · tanımlar",
-   "Hafta 3 · atmosferik sınır tabakanın yapısı",
-   "Hafta 4 · radyasyon ve radyatif transfer",
-   "Hafta 5 · türbülansın temelleri",
-   "Hafta 6 · nötr sınır tabaka",
-   "Hafta 7 · Ara sınav 1",
-   "Hafta 8 · konvektif sınır tabakalar, profiller",
-   "Hafta 9 · gece sınır tabaka",
-   "Hafta 10 · istatistik",
-   "Hafta 11 · tansör notasyonu",
-   "Hafta 12 · Ara sınav 2",
-   "Hafta 13 · Homojen yüzeyler üzerinde laminer akım",
-   "Hafta 14 · Homojen yüzeyler üzerinde türbülanslı akım"
-  ],
-  "weeklyPlan": [
-   {
-    "week": 1,
-    "topic": "giriş",
-    "outcomes": "1"
-   },
-   {
-    "week": 2,
-    "topic": "tanımlar",
-    "outcomes": "1"
-   },
-   {
-    "week": 3,
-    "topic": "atmosferik sınır tabakanın yapısı",
-    "outcomes": "1-2-4"
-   },
-   {
-    "week": 4,
-    "topic": "radyasyon ve radyatif transfer",
-    "outcomes": "3"
-   },
-   {
-    "week": 5,
-    "topic": "türbülansın temelleri",
-    "outcomes": "5"
-   },
-   {
-    "week": 6,
-    "topic": "nötr sınır tabaka",
-    "outcomes": "6"
-   },
-   {
-    "week": 7,
-    "topic": "Ara sınav 1",
-    "outcomes": "1-2-3-4-5-6"
-   },
-   {
-    "week": 8,
-    "topic": "konvektif sınır tabakalar, profiller",
-    "outcomes": "7"
-   },
-   {
-    "week": 9,
-    "topic": "gece sınır tabaka",
-    "outcomes": "1"
-   },
-   {
-    "week": 10,
-    "topic": "istatistik",
-    "outcomes": "2"
-   },
-   {
-    "week": 11,
-    "topic": "tansör notasyonu",
-    "outcomes": "8"
-   },
-   {
-    "week": 12,
-    "topic": "Ara sınav 2",
-    "outcomes": "1-2-3-4-5-6-7-8"
-   },
-   {
-    "week": 13,
-    "topic": "Homojen yüzeyler üzerinde laminer akım",
-    "outcomes": "1-5"
-   },
-   {
-    "week": 14,
-    "topic": "Homojen yüzeyler üzerinde türbülanslı akım",
-    "outcomes": "1-5"
-   }
-  ],
-  "textbooks": [
-   "An Introduction to Boundary Layer Meteorology, R. Stull, McGraw Hill, 1989,",
-   "Introduction to Micrometeorology, S.P Arya, Academic Press, 2005,"
-  ],
-  "sourceUrl": "https://obs.itu.edu.tr/public/DersKatalog/DersKatalogBilgiBransDersKodu?bransKodu=MTO&dersNo=411"
- },
  "MTO 418E": {
   "code": "MTO 418E",
   "name": "Meteorolojide Uzaktan Algılama",
@@ -8013,9 +7896,9 @@
    "practice": 0,
    "lab": 0,
    "local": 3,
-   "ects": 5
+   "ects": 0
   },
-  "description": "İklim sistemi, küresel enerji dengesi, radyasyon dengesi, yüzeyin enerji dengesi, ortalama zonal dolaşım, atmosfer genel dolaşımı, hidrolojik çevrim, okyanus genel dolaşımı, iklim duyarlılığı, yer sistem modelleri, bölgesel iklim modeli ve uygulamaları, iklim değişimi projeksiyonları. Climate systems, global energy balance, radiation balance, surface energy balance, mean zonal circulation, hydrological cycle, ocean general circulation, climate sensitivity, earth system models, regional climate models and introduction to RegCM, climate change projections.",
+  "description": "",
   "outcomes": [
    "İklim sistemi ve bileşenleri arasındaki ilişkiyi kavramak.",
    "Radiatif denge modeli ile küresel ortalama sıcaklığı hesaplayabilmek, Radiatif ve radiatif olmayan akıları kullanarak enerji dengesini irdeleyebilmek",
@@ -8750,17 +8633,17 @@
  },
  "MTO 448E": {
   "code": "MTO 448E",
-  "name": "Air Pollution Control",
-  "nameEn": "Air Pollution Control",
+  "name": "Hava Kirliliğinin Kontrolu",
+  "nameEn": "Bölüm / Program : - / - Department / Program : - / - Dersin Dili (Course Language) : Türkçe/English",
   "language": "Türkçe/English",
   "credits": {
    "theory": 3,
    "practice": 0,
    "lab": 0,
    "local": 3,
-   "ects": 6
+   "ects": 0
   },
-  "description": "Hava Kirliliğine Giriş, Hava Kirliliği ve Meteoroloji, Kontrol Mekanizmaları, Süreç Tasarımı, Hava Kirliliğinin Yönetimi, İç Mekan Hava Kalitesi ve Kontrol Introduction to Air Pollution, Air Pollution and Meteorology, Control Mechanisms, Process Design, Management of Air Pollution, Indoor Air Quality and Control",
+  "description": "",
   "outcomes": [
    "Hava kirliliği ve Kontrol teorisinin anlaşılması",
    "Çökelti odaları. laminer ve turbulanslı akış, ekanomik boyutun ortaya konması",
