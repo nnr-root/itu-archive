@@ -1,7 +1,7 @@
 {
- "IYB 501E": {
-  "code": "IYB 501E",
-  "name": "Building Information Modeling",
+ "IYB 502E": {
+  "code": "IYB 502E",
+  "name": "Computer Aided Plan.&Sche.",
   "terms": [
    "2026-2027-guz"
   ],
@@ -10,56 +10,56 @@
     "2026-2027-guz",
     "Esin Ergen Pehlevan",
     25,
-    15,
-    "Çarşamba"
+    2,
+    "Perşembe"
    ]
   ]
  },
- "IYB 505E": {
-  "code": "IYB 505E",
-  "name": "Strategic Management in Const.",
+ "IYB 506E": {
+  "code": "IYB 506E",
+  "name": "Manag.of Susta.Const.Proj.",
   "terms": [
    "2026-2027-guz"
   ],
   "rows": [
    [
     "2026-2027-guz",
-    "Gaye Karaçay Aydın",
+    "Deniz Artan",
     25,
-    12,
-    "Cumartesi"
+    2,
+    "Pazartesi"
    ]
   ]
  },
- "IYB 551E": {
-  "code": "IYB 551E",
-  "name": "Managerial&Engineering Economi",
+ "IYB 522E": {
+  "code": "IYB 522E",
+  "name": "Contract Administration",
   "terms": [
    "2026-2027-guz"
   ],
   "rows": [
    [
     "2026-2027-guz",
-    "Esra Baş",
+    "Deniz Artan",
     25,
-    15,
-    "Cumartesi"
-   ]
-  ]
- },
- "IYB 557E": {
-  "code": "IYB 557E",
-  "name": "Construction Project Managemen",
-  "terms": [
-   "2026-2027-guz"
-  ],
-  "rows": [
-   [
-    "2026-2027-guz",
-    "Esin Ergen Pehlevan , Deniz Artan",
-    25,
-    15,
+    2,
     "Salı"
+   ]
+  ]
+ },
+ "IYB 560E": {
+  "code": "IYB 560E",
+  "name": "Exe.&Group Dec.Mak.in the C.Se",
+  "terms": [
+   "2026-2027-guz"
+  ],
+  "rows": [
+   [
+    "2026-2027-guz",
+    "Yusuf İlker Topcu",
+    25,
+    2,
+    "Çarşamba"
    ]
   ]
  }

@@ -1,7 +1,55 @@
 {
- "CTT 501E": {
-  "code": "CTT 501E",
-  "name": "Facade Systems",
+ "CTT 506": {
+  "code": "CTT 506",
+  "name": "Cephe Ses Yalıtımı:Tas.&Perfo.",
+  "terms": [
+   "2026-2027-guz"
+  ],
+  "rows": [
+   [
+    "2026-2027-guz",
+    "Tarık Serhat Bozkurt",
+    25,
+    4,
+    "Perşembe"
+   ]
+  ]
+ },
+ "CTT 507": {
+  "code": "CTT 507",
+  "name": "İklim&Enerji Etkin Cephe Tasa.",
+  "terms": [
+   "2026-2027-guz"
+  ],
+  "rows": [
+   [
+    "2026-2027-guz",
+    "Gül Koçlar Oral",
+    25,
+    4,
+    "Çarşamba"
+   ]
+  ]
+ },
+ "CTT 510": {
+  "code": "CTT 510",
+  "name": "Yapı Fiz.Açı.Yan.Güv.&Cep.Yan.",
+  "terms": [
+   "2026-2027-guz"
+  ],
+  "rows": [
+   [
+    "2026-2027-guz",
+    "Seden Acun Özgünler",
+    25,
+    4,
+    "Cumartesi"
+   ]
+  ]
+ },
+ "CTT 512": {
+  "code": "CTT 512",
+  "name": "Cephe.Su Geç.&Gü Iş.:Tas.&Per.",
   "terms": [
    "2026-2027-guz"
   ],
@@ -10,56 +58,8 @@
     "2026-2027-guz",
     "Ayşe Nil Türkeri",
     25,
-    12,
+    4,
     "Pazartesi"
-   ]
-  ]
- },
- "CTT 502E": {
-  "code": "CTT 502E",
-  "name": "Structural Des.of Facade Sys.",
-  "terms": [
-   "2026-2027-guz"
-  ],
-  "rows": [
-   [
-    "2026-2027-guz",
-    "Barlas Özden Çağlayan",
-    25,
-    11,
-    "Salı"
-   ]
-  ]
- },
- "CTT 503E": {
-  "code": "CTT 503E",
-  "name": "Opaque&Transp.Facade Mater.",
-  "terms": [
-   "2026-2027-guz"
-  ],
-  "rows": [
-   [
-    "2026-2027-guz",
-    "Hülya Kuş",
-    25,
-    12,
-    "Perşembe"
-   ]
-  ]
- },
- "CTT 505": {
-  "code": "CTT 505",
-  "name": "Cephe Tasarımı",
-  "terms": [
-   "2026-2027-guz"
-  ],
-  "rows": [
-   [
-    "2026-2027-guz",
-    "Ozan Önder Özener",
-    25,
-    12,
-    "Cumartesi"
    ]
   ]
  }

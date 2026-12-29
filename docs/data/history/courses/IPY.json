@@ -1,71 +1,7 @@
 {
- "IPY 501": {
-  "code": "IPY 501",
-  "name": "İnşaat Projeleri Yönetim.Giriş",
-  "terms": [
-   "2026-2027-guz"
-  ],
-  "rows": [
-   [
-    "2026-2027-guz",
-    "Hakan Yaman",
-    30,
-    13,
-    "Çarşamba"
-   ]
-  ]
- },
- "IPY 506": {
-  "code": "IPY 506",
-  "name": "İnşaat Proj.İhale Süreci&Söz.",
-  "terms": [
-   "2026-2027-guz"
-  ],
-  "rows": [
-   [
-    "2026-2027-guz",
-    "Fatma Pınar Çakmak",
-    30,
-    12,
-    "Salı"
-   ]
-  ]
- },
- "IPY 512": {
-  "code": "IPY 512",
-  "name": "Şantiye Yönetimi",
-  "terms": [
-   "2026-2027-guz"
-  ],
-  "rows": [
-   [
-    "2026-2027-guz",
-    "Gürkan Emre Gürcanlı",
-    30,
-    10,
-    "Pazartesi"
-   ]
-  ]
- },
- "IPY 513": {
-  "code": "IPY 513",
-  "name": "İnşaat İşletmesi Hukuku",
-  "terms": [
-   "2026-2027-guz"
-  ],
-  "rows": [
-   [
-    "2026-2027-guz",
-    "Özgür Öztürk , Ulaş Baysal",
-    30,
-    7,
-    "Cuma"
-   ]
-  ]
- },
- "IPY 517": {
-  "code": "IPY 517",
-  "name": "İnşaat Proje.İçin Yön.&Organ.",
+ "IPY 502": {
+  "code": "IPY 502",
+  "name": "İnşaat Proje.Maliyet Yönet.",
   "terms": [
    "2026-2027-guz"
   ],
@@ -74,7 +10,71 @@
     "2026-2027-guz",
     "Elçin Filiz Taş",
     30,
-    12,
+    8,
+    "Salı"
+   ]
+  ]
+ },
+ "IPY 504": {
+  "code": "IPY 504",
+  "name": "İnşaat Projele. İş Güvenliği",
+  "terms": [
+   "2026-2027-guz"
+  ],
+  "rows": [
+   [
+    "2026-2027-guz",
+    "Gürkan Emre Gürcanlı",
+    30,
+    7,
+    "Pazartesi"
+   ]
+  ]
+ },
+ "IPY 505": {
+  "code": "IPY 505",
+  "name": "İnşaat Projeler.Plan.&Program.",
+  "terms": [
+   "2026-2027-guz"
+  ],
+  "rows": [
+   [
+    "2026-2027-guz",
+    "Hakan Yaman",
+    30,
+    8,
+    "Çarşamba"
+   ]
+  ]
+ },
+ "IPY 518": {
+  "code": "IPY 518",
+  "name": "Bina Enformasyonu Modellemesi",
+  "terms": [
+   "2026-2027-guz"
+  ],
+  "rows": [
+   [
+    "2026-2027-guz",
+    "Ozan Önder Özener",
+    30,
+    7,
+    "Cuma"
+   ]
+  ]
+ },
+ "IPY 533": {
+  "code": "IPY 533",
+  "name": "Yeşil Binalarda Proje Yönetimi",
+  "terms": [
+   "2026-2027-guz"
+  ],
+  "rows": [
+   [
+    "2026-2027-guz",
+    "Fatih Yazıcıoğlu",
+    30,
+    7,
     "Perşembe"
    ]
   ]

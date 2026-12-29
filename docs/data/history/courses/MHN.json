@@ -1,81 +1,97 @@
 {
- "MHN 500E": {
-  "code": "MHN 500E",
-  "name": "Principles of Eng.Management",
+ "MHN 506": {
+  "code": "MHN 506",
+  "name": "Üretim Yönetimi",
   "terms": [
    "2026-2027-guz"
   ],
   "rows": [
    [
     "2026-2027-guz",
-    "Fethi Çalışır",
+    "Şule Itır Satoğlu",
     40,
-    18,
-    "Cuma"
-   ]
-  ]
- },
- "MHN 501E": {
-  "code": "MHN 501E",
-  "name": "Statistical Methods in Eng.",
-  "terms": [
-   "2026-2027-guz"
-  ],
-  "rows": [
-   [
-    "2026-2027-guz",
-    "Erkan Işıklı",
-    40,
-    18,
-    "Çarşamba"
-   ]
-  ]
- },
- "MHN 502E": {
-  "code": "MHN 502E",
-  "name": "Operations Research",
-  "terms": [
-   "2026-2027-guz"
-  ],
-  "rows": [
-   [
-    "2026-2027-guz",
-    "Yusuf İlker Topcu",
-    40,
-    18,
+    14,
     "Salı"
    ]
   ]
  },
- "MHN 505": {
-  "code": "MHN 505",
-  "name": "Yönetim ve Organizasyon",
+ "MHN 507E": {
+  "code": "MHN 507E",
+  "name": "Engineering Economics",
   "terms": [
    "2026-2027-guz"
   ],
   "rows": [
    [
     "2026-2027-guz",
-    "Çiğdem Kadaifçi Yanmaz",
+    "Cengiz Kahraman",
     40,
-    19,
+    14,
+    "Perşembe"
+   ]
+  ]
+ },
+ "MHN 514": {
+  "code": "MHN 514",
+  "name": "Ergonomi",
+  "terms": [
+   "2026-2027-guz"
+  ],
+  "rows": [
+   [
+    "2026-2027-guz",
+    "Ayşe Elvan Bayraktaroğlu",
+    40,
+    3,
+    "Cuma"
+   ]
+  ]
+ },
+ "MHN 516E": {
+  "code": "MHN 516E",
+  "name": "Quality Management",
+  "terms": [
+   "2026-2027-guz"
+  ],
+  "rows": [
+   [
+    "2026-2027-guz",
+    "Şeyda Serdar Asan",
+    40,
+    5,
+    "Çarşamba"
+   ]
+  ]
+ },
+ "MHN 517": {
+  "code": "MHN 517",
+  "name": "Yönetim Bilişim Sistemleri",
+  "terms": [
+   "2026-2027-guz"
+  ],
+  "rows": [
+   [
+    "2026-2027-guz",
+    "Ufuk Cebeci",
+    40,
+    9,
     "Pazartesi"
    ]
   ]
  },
- "MHN 515": {
-  "code": "MHN 515",
-  "name": "İnsan Kaynak.&Perform.Yön.",
+ "MHN 519E": {
+  "code": "MHN 519E",
+  "name": "Strategic Management",
   "terms": [
    "2026-2027-guz"
   ],
   "rows": [
    [
     "2026-2027-guz",
-    "Cemil Ceylan",
+    "Gaye Karaçay Aydın",
     40,
-    8,
-    "Perşembe"
+    14,
+    "Cumartesi"
    ]
   ]
  }

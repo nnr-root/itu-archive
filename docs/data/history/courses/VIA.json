@@ -1,173 +1,81 @@
 {
- "VIA 501E": {
-  "code": "VIA 501E",
-  "name": "Advances in Data Science",
+ "VIA 502E": {
+  "code": "VIA 502E",
+  "name": "Data Mining for Business",
   "terms": [
    "2026-2027-guz"
   ],
   "rows": [
    [
     "2026-2027-guz",
-    "Sefer Baday",
+    "Ömer Faruk Beyca",
     40,
-    30,
-    "Çarşamba"
-   ]
-  ]
- },
- "VIA 503E": {
-  "code": "VIA 503E",
-  "name": "Applied Statistics",
-  "terms": [
-   "2026-2027-guz"
-  ],
-  "rows": [
-   [
-    "2026-2027-guz",
-    "Burhaneddin Sandıkçı",
-    40,
-    30,
-    "Salı"
-   ]
-  ]
- },
- "VIA 505E": {
-  "code": "VIA 505E",
-  "name": "Database Management&Big Data",
-  "terms": [
-   "2026-2027-guz"
-  ],
-  "rows": [
-   [
-    "2026-2027-guz",
-    "Mehmet Ali Ergün",
-    40,
-    30,
-    "Perşembe"
-   ]
-  ]
- },
- "VIA 506E": {
-  "code": "VIA 506E",
-  "name": "Optimization&Decision Modell.",
-  "terms": [
-   "2026-2027-guz"
-  ],
-  "rows": [
-   [
-    "2026-2027-guz",
-    "Özgür Kabak",
-    0,
-    14,
-    "Salı"
-   ]
-  ]
- },
- "VIA 507E": {
-  "code": "VIA 507E",
-  "name": "Business Analytics for Manager",
-  "terms": [
-   "2026-2027-guz"
-  ],
-  "rows": [
-   [
-    "2026-2027-guz",
-    "Mehmet Yasin Ulukuş",
-    40,
-    30,
+    18,
     "Pazartesi"
    ]
   ]
  },
- "VIA 509E": {
-  "code": "VIA 509E",
-  "name": "Machine Learningwith Big Data",
+ "VIA 504E": {
+  "code": "VIA 504E",
+  "name": "Big Data Technologies&Appli.",
   "terms": [
    "2026-2027-guz"
   ],
   "rows": [
    [
     "2026-2027-guz",
-    "Süha Tuna",
-    0,
-    14,
+    "Muammer Altan Çakır",
+    40,
+    18,
     "Çarşamba"
    ]
   ]
  },
- "VIA 511E": {
-  "code": "VIA 511E",
-  "name": "Time Series and Forecasting",
+ "VIA 508E": {
+  "code": "VIA 508E",
+  "name": "Data Visualization and Commun.",
   "terms": [
    "2026-2027-guz"
   ],
   "rows": [
    [
     "2026-2027-guz",
-    "Bülent Güloğlu",
-    0,
+    "Sefer Baday",
+    40,
+    6,
+    "Cuma"
+   ]
+  ]
+ },
+ "VIA 523E": {
+  "code": "VIA 523E",
+  "name": "Financial and RiskAnalytics",
+  "terms": [
+   "2026-2027-guz"
+  ],
+  "rows": [
+   [
+    "2026-2027-guz",
+    "Cumhur Enis Ekinci",
+    40,
     14,
     "Perşembe"
    ]
   ]
  },
- "VIA 529E": {
-  "code": "VIA 529E",
-  "name": "Reinforce.Lear.for Busi.App.",
+ "VIA 528E": {
+  "code": "VIA 528E",
+  "name": "Deep Learning for Business App",
   "terms": [
    "2026-2027-guz"
   ],
   "rows": [
-   [
-    "2026-2027-guz",
-    "Mehmet Ali Ergün",
-    0,
-    14,
-    "Cuma"
-   ]
-  ]
- },
- "VIA 599": {
-  "code": "VIA 599",
-  "name": "Proje",
-  "terms": [
-   "2026-2027-guz"
-  ],
-  "rows": [
-   [
-    "2026-2027-guz",
-    "Mehmet Ali Ergün",
-    10,
-    2,
-    ""
-   ],
-   [
-    "2026-2027-guz",
-    "Süha Tuna",
-    10,
-    7,
-    ""
-   ],
-   [
-    "2026-2027-guz",
-    "Mehmet Yasin Ulukuş",
-    10,
-    3,
-    ""
-   ],
    [
     "2026-2027-guz",
     "Mehmet Güray Güler",
-    10,
-    1,
-    ""
-   ],
-   [
-    "2026-2027-guz",
-    "Sefer Baday",
-    10,
-    1,
-    ""
+    40,
+    18,
+    "Salı"
    ]
   ]
  }

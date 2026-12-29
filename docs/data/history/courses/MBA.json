@@ -1,99 +1,7 @@
 {
- "MBA 511E": {
-  "code": "MBA 511E",
-  "name": "Marketing Management",
-  "terms": [
-   "2026-2027-guz"
-  ],
-  "rows": [
-   [
-    "2026-2027-guz",
-    "Huriye Şebnem Burnaz , Elif Karaosmanoğlu",
-    35,
-    25,
-    "Çarşamba"
-   ],
-   [
-    "2026-2027-guz",
-    "Huriye Şebnem Burnaz , Elif Karaosmanoğlu",
-    35,
-    19,
-    "Cumartesi"
-   ]
-  ]
- },
- "MBA 513E": {
-  "code": "MBA 513E",
-  "name": "Business Economics",
-  "terms": [
-   "2026-2027-guz"
-  ],
-  "rows": [
-   [
-    "2026-2027-guz",
-    "İbrahim Öner Günçavdı , Ayşe Aylin Bayar",
-    35,
-    25,
-    "Cumartesi"
-   ],
-   [
-    "2026-2027-guz",
-    "İbrahim Öner Günçavdı , Ayşe Aylin Bayar",
-    35,
-    19,
-    "Cumartesi"
-   ]
-  ]
- },
- "MBA 515E": {
-  "code": "MBA 515E",
-  "name": "Financial Accounting",
-  "terms": [
-   "2026-2027-guz"
-  ],
-  "rows": [
-   [
-    "2026-2027-guz",
-    "Oktay Taş",
-    35,
-    25,
-    "Salı"
-   ],
-   [
-    "2026-2027-guz",
-    "Oktay Taş",
-    35,
-    19,
-    "Pazartesi"
-   ]
-  ]
- },
- "MBA 517E": {
-  "code": "MBA 517E",
-  "name": "Management Statistics",
-  "terms": [
-   "2026-2027-guz"
-  ],
-  "rows": [
-   [
-    "2026-2027-guz",
-    "Raziye Selim",
-    35,
-    25,
-    "Pazartesi"
-   ],
-   [
-    "2026-2027-guz",
-    "Tolga Kaya",
-    35,
-    19,
-    "Çarşamba"
-   ]
-  ]
- },
- "MBA 519E": {
-  "code": "MBA 519E",
-  "name": "Management&Organizations",
+ "MBA 510E": {
+  "code": "MBA 510E",
+  "name": "Strategic Management",
   "terms": [
    "2026-2027-guz"
   ],
@@ -102,15 +10,84 @@
     "2026-2027-guz",
     "Mehmet Erçek",
     35,
-    25,
+    12,
     "Cumartesi"
    ],
    [
     "2026-2027-guz",
     "Mehmet Erçek",
     35,
-    19,
+    15,
+    "Cumartesi"
+   ]
+  ]
+ },
+ "MBA 512E": {
+  "code": "MBA 512E",
+  "name": "Production&Operation Managem.",
+  "terms": [
+   "2026-2027-guz"
+  ],
+  "rows": [
+   [
+    "2026-2027-guz",
+    "Osman Taylan",
+    35,
+    15,
+    "Pazartesi"
+   ],
+   [
+    "2026-2027-guz",
+    "Hür Bersam Sidal",
+    35,
+    12,
     "Salı"
+   ]
+  ]
+ },
+ "MBA 514E": {
+  "code": "MBA 514E",
+  "name": "Business Law",
+  "terms": [
+   "2026-2027-guz"
+  ],
+  "rows": [
+   [
+    "2026-2027-guz",
+    "Çiçek Ersoy Kekevi , Özgür Öztürk",
+    35,
+    12,
+    "Pazartesi"
+   ],
+   [
+    "2026-2027-guz",
+    "Çiçek Ersoy Kekevi , Özgür Öztürk",
+    35,
+    15,
+    "Salı"
+   ]
+  ]
+ },
+ "MBA 518E": {
+  "code": "MBA 518E",
+  "name": "Corporate Finance",
+  "terms": [
+   "2026-2027-guz"
+  ],
+  "rows": [
+   [
+    "2026-2027-guz",
+    "Ahmet Göncü",
+    35,
+    15,
+    "Cumartesi"
+   ],
+   [
+    "2026-2027-guz",
+    "Ahmet Göncü",
+    35,
+    12,
+    "Cumartesi"
    ]
   ]
  }

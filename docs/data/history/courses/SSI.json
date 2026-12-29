@@ -1,65 +1,81 @@
 {
- "SSI 501": {
-  "code": "SSI 501",
-  "name": "Etik (Uyum) ve Uluslararası İlişkiler",
+ "SSI 505": {
+  "code": "SSI 505",
+  "name": "Proje Yönetimi",
   "terms": [
    "2026-2027-guz"
   ],
   "rows": [
    [
     "2026-2027-guz",
-    "Ulaş Baysal",
-    20,
-    5,
-    "Cumartesi"
-   ]
-  ]
- },
- "SSI 503": {
-  "code": "SSI 503",
-  "name": "Savunma Ekonomisi",
-  "terms": [
-   "2026-2027-guz"
-  ],
-  "rows": [
-   [
-    "2026-2027-guz",
-    "Derya Gültekin",
-    20,
-    5,
+    "Hür Bersam Sidal",
+    10,
+    3,
     "Çarşamba"
    ]
   ]
  },
- "SSI 504": {
-  "code": "SSI 504",
-  "name": "Yönetim ve Organizasyon",
+ "SSI 506": {
+  "code": "SSI 506",
+  "name": "Teknoloji ve İnovasyon Yönetimi",
   "terms": [
    "2026-2027-guz"
   ],
   "rows": [
    [
     "2026-2027-guz",
-    "Gaye Karaçay Aydın",
-    20,
-    5,
+    "Nihan Yıldırım",
+    10,
+    3,
+    "Pazartesi"
+   ]
+  ]
+ },
+ "SSI 507": {
+  "code": "SSI 507",
+  "name": "Üretim ve İşlemler Yönetimi",
+  "terms": [
+   "2026-2027-guz"
+  ],
+  "rows": [
+   [
+    "2026-2027-guz",
+    "Osman Taylan",
+    10,
+    3,
     "Cumartesi"
    ]
   ]
  },
- "SSI 521": {
-  "code": "SSI 521",
-  "name": "Finansal Muhasebe",
+ "SSI 516": {
+  "code": "SSI 516",
+  "name": "Stratejik Yönetim",
   "terms": [
    "2026-2027-guz"
   ],
   "rows": [
    [
     "2026-2027-guz",
-    "Beyza Mina Ordu Akkaya",
-    20,
-    5,
-    "Perşembe"
+    "Cemil Ceylan",
+    10,
+    3,
+    "Salı"
+   ]
+  ]
+ },
+ "SSI 519": {
+  "code": "SSI 519",
+  "name": "Savunma Sanayiinde Güncel Konular (Seminer)",
+  "terms": [
+   "2026-2027-guz"
+  ],
+  "rows": [
+   [
+    "2026-2027-guz",
+    "Ayşe Aylin Bayar",
+    10,
+    3,
+    "Cumartesi"
    ]
   ]
  }

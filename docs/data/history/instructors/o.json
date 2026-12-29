@@ -636,20 +636,6 @@
     45
    ],
    [
-    "2026-2027-guz",
-    "MBA 515E",
-    "Financial Accounting",
-    35,
-    25
-   ],
-   [
-    "2026-2027-guz",
-    "MBA 515E",
-    "Financial Accounting",
-    35,
-    19
-   ],
-   [
     "2025-2026-bahar",
     "BUS 202E",
     "Money \u0026 Banking",
@@ -8353,6 +8339,20 @@
     20
    ],
    [
+    "2026-2027-guz",
+    "MBA 512E",
+    "Production\u0026Operation Managem.",
+    35,
+    15
+   ],
+   [
+    "2026-2027-guz",
+    "SSI 507",
+    "Üretim ve İşlemler Yönetimi",
+    10,
+    3
+   ],
+   [
     "2025-2026-bahar",
     "BIL 113E",
     "Intr.to Sci\u0026 Eng.Comp.(MATLAB)",
@@ -9694,10 +9694,10 @@
   "rows": [
    [
     "2026-2027-guz",
-    "CTT 505",
-    "Cephe Tasarımı",
-    25,
-    12
+    "IPY 518",
+    "Bina Enformasyonu Modellemesi",
+    30,
+    7
    ],
    [
     "2026-2027-guz",
@@ -13419,13 +13419,6 @@
   "rows": [
    [
     "2026-2027-guz",
-    "HGP 509",
-    "Tekstil\u0026Hazır Giyim Üret.\u0026Yön.",
-    35,
-    15
-   ],
-   [
-    "2026-2027-guz",
     "TEK 401E",
     "Design of Woven Fabrics",
     44,
@@ -14208,6 +14201,13 @@
     "Signal and Image Analytics",
     40,
     11
+   ],
+   [
+    "2026-2027-guz",
+    "VIA 502E",
+    "Data Mining for Business",
+    40,
+    18
    ],
    [
     "2025-2026-bahar",
@@ -18137,7 +18137,7 @@
     "YSB DRT",
     "Tez Çalışması",
     200,
-    17
+    16
    ],
    [
     "2026-2027-guz",
@@ -24649,13 +24649,6 @@
     25
    ],
    [
-    "2026-2027-guz",
-    "VIA 506E",
-    "Optimization\u0026Decision Modell.",
-    0,
-    14
-   ],
-   [
     "2025-2026-bahar",
     "END 331",
     "Yöneylem Araştırması I",
@@ -25681,13 +25674,6 @@
    ],
    [
     "2026-2027-guz",
-    "IPY 513",
-    "İnşaat İşletmesi Hukuku",
-    30,
-    7
-   ],
-   [
-    "2026-2027-guz",
     "ISL 364E",
     "Business Law",
     80,
@@ -25711,15 +25697,8 @@
     "2026-2027-guz",
     "ITY 522",
     "Teknoloji ve Hukuk",
-    70,
-    39
-   ],
-   [
-    "2026-2027-guz",
-    "ITY 522",
-    "Teknoloji ve Hukuk",
-    35,
-    10
+    0,
+    0
    ],
    [
     "2026-2027-guz",
@@ -25727,6 +25706,20 @@
     "Protecting and Commercializing Research Results",
     20,
     12
+   ],
+   [
+    "2026-2027-guz",
+    "MBA 514E",
+    "Business Law",
+    35,
+    12
+   ],
+   [
+    "2026-2027-guz",
+    "MBA 514E",
+    "Business Law",
+    35,
+    15
    ],
    [
     "2025-2026-bahar",

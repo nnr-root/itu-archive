@@ -1,4 +1,20 @@
 {
+ "DUY 504": {
+  "code": "DUY 504",
+  "name": "Denizcilik Ticari İşletmecil.",
+  "terms": [
+   "2026-2027-guz"
+  ],
+  "rows": [
+   [
+    "2026-2027-guz",
+    "Burak Zincir",
+    20,
+    6,
+    "Pazartesi"
+   ]
+  ]
+ },
  "DUY 505": {
   "code": "DUY 505",
   "name": "Denizcil.Örgüts.Davra.& Lider.",
@@ -8,16 +24,32 @@
   "rows": [
    [
     "2026-2027-guz",
-    "-",
-    0,
-    0,
-    ""
+    "Leyla Tavacıoğlu",
+    20,
+    6,
+    "Çarşamba"
    ]
   ]
  },
- "DUY 513": {
-  "code": "DUY 513",
-  "name": "Denizcilik Çevre Yönetimi",
+ "DUY 506": {
+  "code": "DUY 506",
+  "name": "Denizcilikte Risk Yönetimi",
+  "terms": [
+   "2026-2027-guz"
+  ],
+  "rows": [
+   [
+    "2026-2027-guz",
+    "Elif Bal Beşikçi",
+    20,
+    6,
+    "Perşembe"
+   ]
+  ]
+ },
+ "DUY 510": {
+  "code": "DUY 510",
+  "name": "Gemilerde Enerji Yönetimi",
   "terms": [
    "2026-2027-guz"
   ],
@@ -25,57 +57,9 @@
    [
     "2026-2027-guz",
     "Yasin Arslanoğlu",
-    10,
-    10,
-    "Perşembe"
-   ]
-  ]
- },
- "DUY 517": {
-  "code": "DUY 517",
-  "name": "Liman ve Terminal Yönetimi",
-  "terms": [
-   "2026-2027-guz"
-  ],
-  "rows": [
-   [
-    "2026-2027-guz",
-    "Tanzer Satır",
-    15,
-    10,
+    20,
+    6,
     "Salı"
-   ]
-  ]
- },
- "DUY 523": {
-  "code": "DUY 523",
-  "name": "Denizcilikte Kalite Yönetimi",
-  "terms": [
-   "2026-2027-guz"
-  ],
-  "rows": [
-   [
-    "2026-2027-guz",
-    "Metin Çelik",
-    10,
-    10,
-    "Çarşamba"
-   ]
-  ]
- },
- "DUY 527": {
-  "code": "DUY 527",
-  "name": "Teknik Gemi İşletmeciliği",
-  "terms": [
-   "2026-2027-guz"
-  ],
-  "rows": [
-   [
-    "2026-2027-guz",
-    "Emre Akyüz",
-    10,
-    9,
-    "Pazartesi"
    ]
   ]
  }

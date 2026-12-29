@@ -1,64 +1,10 @@
 [
  {
-  "crn": "13368",
-  "code": "DCZ 508",
+  "crn": "22991",
+  "code": "DCZ 507",
   "branch": "DCZ",
   "level": "LUI",
-  "name": "Denizci.Kalite Sist.&Stan.",
-  "method": "Fiziksel (Yüz yüze)",
-  "instructor": "Metin Çelik",
-  "buildings": [
-   "DZB"
-  ],
-  "days": [
-   "Pazartesi"
-  ],
-  "times": [
-   "17:30/20:29"
-  ],
-  "rooms": [
-   "--"
-  ],
-  "capacity": 10,
-  "enrolled": 9,
-  "reserved": "-",
-  "programs": [],
-  "prereq": "-",
-  "classReq": "-"
- },
- {
-  "crn": "13370",
-  "code": "DCZ 520",
-  "branch": "DCZ",
-  "level": "LUI",
-  "name": "Denizci.Çalışma.Uyg.Proje Yön.",
-  "method": "Fiziksel (Yüz yüze)",
-  "instructor": "Kadir Çiçek",
-  "buildings": [
-   "DZB"
-  ],
-  "days": [
-   "Çarşamba"
-  ],
-  "times": [
-   "17:30/20:29"
-  ],
-  "rooms": [
-   "--"
-  ],
-  "capacity": 10,
-  "enrolled": 9,
-  "reserved": "-",
-  "programs": [],
-  "prereq": "-",
-  "classReq": "-"
- },
- {
-  "crn": "13372",
-  "code": "DCZ 521",
-  "branch": "DCZ",
-  "level": "LUI",
-  "name": "Denizcil.Stra.İnsan Kayn.Yön.",
+  "name": "Denizcilikte İnsan Faktörü",
   "method": "Fiziksel (Yüz yüze)",
   "instructor": "Leyla Tavacıoğlu",
   "buildings": [
@@ -73,26 +19,26 @@
   "rooms": [
    "--"
   ],
-  "capacity": 10,
-  "enrolled": 9,
+  "capacity": 15,
+  "enrolled": 2,
   "reserved": "-",
   "programs": [],
   "prereq": "-",
   "classReq": "-"
  },
  {
-  "crn": "13374",
-  "code": "DCZ 506",
+  "crn": "22992",
+  "code": "DCZ 519",
   "branch": "DCZ",
   "level": "LUI",
-  "name": "Denizci.Sektör.Kariyer Plan.",
+  "name": "Bilim ve Denizcilik Tarihi",
   "method": "Fiziksel (Yüz yüze)",
-  "instructor": "Bayram Barış Kızılsaç",
+  "instructor": "Tuncay Zorlu",
   "buildings": [
-   "DZB"
+   "FEB"
   ],
   "days": [
-   "Pazartesi"
+   "Salı"
   ],
   "times": [
    "20:30/23:29"
@@ -100,19 +46,46 @@
   "rooms": [
    "--"
   ],
-  "capacity": 10,
-  "enrolled": 9,
+  "capacity": 15,
+  "enrolled": 2,
   "reserved": "-",
   "programs": [],
   "prereq": "-",
   "classReq": "-"
  },
  {
-  "crn": "13396",
-  "code": "DCZ 523",
+  "crn": "22993",
+  "code": "DCZ 504",
   "branch": "DCZ",
   "level": "LUI",
-  "name": "Denizcilik Sektörü ve Sürdürülebilir Kalkınma Politikaları",
+  "name": "Liman Emniyeti ve Güvenliği",
+  "method": "Fiziksel (Yüz yüze)",
+  "instructor": "Serdar Kum",
+  "buildings": [
+   "DZB"
+  ],
+  "days": [
+   "Pazartesi"
+  ],
+  "times": [
+   "17:30/20:29"
+  ],
+  "rooms": [
+   "--"
+  ],
+  "capacity": 15,
+  "enrolled": 0,
+  "reserved": "-",
+  "programs": [],
+  "prereq": "-",
+  "classReq": "-"
+ },
+ {
+  "crn": "22994",
+  "code": "DCZ 502",
+  "branch": "DCZ",
+  "level": "LUI",
+  "name": "Denizel Enerji Güvenliği",
   "method": "Fiziksel (Yüz yüze)",
   "instructor": "Arda Özkan",
   "buildings": [
@@ -127,8 +100,56 @@
   "rooms": [
    "--"
   ],
-  "capacity": 10,
-  "enrolled": 10,
+  "capacity": 15,
+  "enrolled": 2,
+  "reserved": "-",
+  "programs": [],
+  "prereq": "-",
+  "classReq": "-"
+ },
+ {
+  "crn": "22995",
+  "code": "DCZ 511",
+  "branch": "DCZ",
+  "level": "LUI",
+  "name": "Denizcilik Çalışma.Araş.Yön.",
+  "method": "Fiziksel (Yüz yüze)",
+  "instructor": "Bayram Barış Kızılsaç",
+  "buildings": [
+   "DZB"
+  ],
+  "days": [
+   "Pazartesi"
+  ],
+  "times": [
+   "20:30/23:29"
+  ],
+  "rooms": [
+   "--"
+  ],
+  "capacity": 15,
+  "enrolled": 2,
+  "reserved": "-",
+  "programs": [],
+  "prereq": "-",
+  "classReq": "-"
+ },
+ {
+  "crn": "22996",
+  "code": "DCZ 515",
+  "branch": "DCZ",
+  "level": "LUI",
+  "name": "Liman Politikaları",
+  "method": "Fiziksel (Yüz yüze)",
+  "instructor": "-",
+  "buildings": [],
+  "days": [],
+  "times": [
+   "-/-"
+  ],
+  "rooms": [],
+  "capacity": 15,
+  "enrolled": 2,
   "reserved": "-",
   "programs": [],
   "prereq": "-",

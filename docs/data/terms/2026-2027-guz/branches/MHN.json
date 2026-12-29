@@ -1,95 +1,14 @@
 [
  {
-  "crn": "15075",
-  "code": "MHN 500E",
+  "crn": "20404",
+  "code": "MHN 507E",
   "branch": "MHN",
   "level": "LUI",
-  "name": "Principles of Eng.Management",
+  "name": "Engineering Economics",
   "method": "Fiziksel (Yüz yüze)",
-  "instructor": "Fethi Çalışır",
+  "instructor": "Cengiz Kahraman",
   "buildings": [
-   "MED"
-  ],
-  "days": [
-   "Cuma"
-  ],
-  "times": [
-   "19:00/21:59"
-  ],
-  "rooms": [
-   "B37"
-  ],
-  "capacity": 40,
-  "enrolled": 18,
-  "reserved": "-",
-  "programs": [],
-  "prereq": "-",
-  "classReq": "-"
- },
- {
-  "crn": "15076",
-  "code": "MHN 501E",
-  "branch": "MHN",
-  "level": "LUI",
-  "name": "Statistical Methods in Eng.",
-  "method": "Fiziksel (Yüz yüze)",
-  "instructor": "Erkan Işıklı",
-  "buildings": [
-   "ISB"
-  ],
-  "days": [
-   "Çarşamba"
-  ],
-  "times": [
-   "19:00/21:59"
-  ],
-  "rooms": [
-   "210"
-  ],
-  "capacity": 40,
-  "enrolled": 18,
-  "reserved": "-",
-  "programs": [],
-  "prereq": "-",
-  "classReq": "-"
- },
- {
-  "crn": "15077",
-  "code": "MHN 502E",
-  "branch": "MHN",
-  "level": "LUI",
-  "name": "Operations Research",
-  "method": "Fiziksel (Yüz yüze)",
-  "instructor": "Yusuf İlker Topcu",
-  "buildings": [
-   "ISB"
-  ],
-  "days": [
-   "Salı"
-  ],
-  "times": [
-   "19:00/21:59"
-  ],
-  "rooms": [
-   "210"
-  ],
-  "capacity": 40,
-  "enrolled": 18,
-  "reserved": "-",
-  "programs": [],
-  "prereq": "-",
-  "classReq": "-"
- },
- {
-  "crn": "15079",
-  "code": "MHN 515",
-  "branch": "MHN",
-  "level": "LUI",
-  "name": "İnsan Kaynak.&Perform.Yön.",
-  "method": "Fiziksel (Yüz yüze)",
-  "instructor": "Cemil Ceylan",
-  "buildings": [
-   "ISB"
+   "undeclared"
   ],
   "days": [
    "Perşembe"
@@ -98,25 +17,106 @@
    "19:00/21:59"
   ],
   "rooms": [
-   "210"
+   "--"
   ],
   "capacity": 40,
-  "enrolled": 8,
+  "enrolled": 14,
   "reserved": "-",
   "programs": [],
   "prereq": "-",
   "classReq": "-"
  },
  {
-  "crn": "15531",
-  "code": "MHN 505",
+  "crn": "20405",
+  "code": "MHN 506",
   "branch": "MHN",
   "level": "LUI",
-  "name": "Yönetim ve Organizasyon",
+  "name": "Üretim Yönetimi",
   "method": "Fiziksel (Yüz yüze)",
-  "instructor": "Çiğdem Kadaifçi Yanmaz",
+  "instructor": "Şule Itır Satoğlu",
   "buildings": [
-   "ISB"
+   "undeclared"
+  ],
+  "days": [
+   "Salı"
+  ],
+  "times": [
+   "19:00/21:59"
+  ],
+  "rooms": [
+   "--"
+  ],
+  "capacity": 40,
+  "enrolled": 14,
+  "reserved": "-",
+  "programs": [],
+  "prereq": "-",
+  "classReq": "-"
+ },
+ {
+  "crn": "20406",
+  "code": "MHN 519E",
+  "branch": "MHN",
+  "level": "LUI",
+  "name": "Strategic Management",
+  "method": "Fiziksel (Yüz yüze)",
+  "instructor": "Gaye Karaçay Aydın",
+  "buildings": [
+   "undeclared"
+  ],
+  "days": [
+   "Cumartesi"
+  ],
+  "times": [
+   "10:00/12:59"
+  ],
+  "rooms": [
+   "--"
+  ],
+  "capacity": 40,
+  "enrolled": 14,
+  "reserved": "-",
+  "programs": [],
+  "prereq": "-",
+  "classReq": "-"
+ },
+ {
+  "crn": "20407",
+  "code": "MHN 516E",
+  "branch": "MHN",
+  "level": "LUI",
+  "name": "Quality Management",
+  "method": "Fiziksel (Yüz yüze)",
+  "instructor": "Şeyda Serdar Asan",
+  "buildings": [
+   "undeclared"
+  ],
+  "days": [
+   "Çarşamba"
+  ],
+  "times": [
+   "19:00/21:59"
+  ],
+  "rooms": [
+   "--"
+  ],
+  "capacity": 40,
+  "enrolled": 5,
+  "reserved": "-",
+  "programs": [],
+  "prereq": "-",
+  "classReq": "-"
+ },
+ {
+  "crn": "20408",
+  "code": "MHN 517",
+  "branch": "MHN",
+  "level": "LUI",
+  "name": "Yönetim Bilişim Sistemleri",
+  "method": "Fiziksel (Yüz yüze)",
+  "instructor": "Ufuk Cebeci",
+  "buildings": [
+   "undeclared"
   ],
   "days": [
    "Pazartesi"
@@ -125,10 +125,37 @@
    "19:00/21:59"
   ],
   "rooms": [
-   "210"
+   "--"
   ],
   "capacity": 40,
-  "enrolled": 19,
+  "enrolled": 9,
+  "reserved": "-",
+  "programs": [],
+  "prereq": "-",
+  "classReq": "-"
+ },
+ {
+  "crn": "20409",
+  "code": "MHN 514",
+  "branch": "MHN",
+  "level": "LUI",
+  "name": "Ergonomi",
+  "method": "Fiziksel (Yüz yüze)",
+  "instructor": "Ayşe Elvan Bayraktaroğlu",
+  "buildings": [
+   "undeclared"
+  ],
+  "days": [
+   "Cuma"
+  ],
+  "times": [
+   "19:00/21:59"
+  ],
+  "rooms": [
+   "--"
+  ],
+  "capacity": 40,
+  "enrolled": 3,
   "reserved": "-",
   "programs": [],
   "prereq": "-",

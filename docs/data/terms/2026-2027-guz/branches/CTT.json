@@ -1,14 +1,68 @@
 [
  {
-  "crn": "13938",
-  "code": "CTT 501E",
+  "crn": "21210",
+  "code": "CTT 507",
   "branch": "CTT",
   "level": "LUI",
-  "name": "Facade Systems",
+  "name": "İklim&Enerji Etkin Cephe Tasa.",
+  "method": "Fiziksel (Yüz yüze)",
+  "instructor": "Gül Koçlar Oral",
+  "buildings": [
+   "undeclared"
+  ],
+  "days": [
+   "Çarşamba"
+  ],
+  "times": [
+   "18:30/21:29"
+  ],
+  "rooms": [
+   "--"
+  ],
+  "capacity": 25,
+  "enrolled": 4,
+  "reserved": "-",
+  "programs": [],
+  "prereq": "-",
+  "classReq": "-"
+ },
+ {
+  "crn": "21211",
+  "code": "CTT 510",
+  "branch": "CTT",
+  "level": "LUI",
+  "name": "Yapı Fiz.Açı.Yan.Güv.&Cep.Yan.",
+  "method": "Fiziksel (Yüz yüze)",
+  "instructor": "Seden Acun Özgünler",
+  "buildings": [
+   "undeclared"
+  ],
+  "days": [
+   "Cumartesi"
+  ],
+  "times": [
+   "10:00/12:59"
+  ],
+  "rooms": [
+   "--"
+  ],
+  "capacity": 25,
+  "enrolled": 4,
+  "reserved": "-",
+  "programs": [],
+  "prereq": "-",
+  "classReq": "-"
+ },
+ {
+  "crn": "21212",
+  "code": "CTT 512",
+  "branch": "CTT",
+  "level": "LUI",
+  "name": "Cephe.Su Geç.&Gü Iş.:Tas.&Per.",
   "method": "Fiziksel (Yüz yüze)",
   "instructor": "Ayşe Nil Türkeri",
   "buildings": [
-   "MMB"
+   "undeclared"
   ],
   "days": [
    "Pazartesi"
@@ -17,52 +71,25 @@
    "18:30/21:29"
   ],
   "rooms": [
-   "216"
+   "--"
   ],
   "capacity": 25,
-  "enrolled": 12,
+  "enrolled": 4,
   "reserved": "-",
   "programs": [],
   "prereq": "-",
   "classReq": "-"
  },
  {
-  "crn": "13939",
-  "code": "CTT 502E",
+  "crn": "21213",
+  "code": "CTT 506",
   "branch": "CTT",
   "level": "LUI",
-  "name": "Structural Des.of Facade Sys.",
+  "name": "Cephe Ses Yalıtımı:Tas.&Perfo.",
   "method": "Fiziksel (Yüz yüze)",
-  "instructor": "Barlas Özden Çağlayan",
+  "instructor": "Tarık Serhat Bozkurt",
   "buildings": [
-   "MMB"
-  ],
-  "days": [
-   "Salı"
-  ],
-  "times": [
-   "18:30/21:29"
-  ],
-  "rooms": [
-   "216"
-  ],
-  "capacity": 25,
-  "enrolled": 11,
-  "reserved": "-",
-  "programs": [],
-  "prereq": "-",
-  "classReq": "-"
- },
- {
-  "crn": "13940",
-  "code": "CTT 503E",
-  "branch": "CTT",
-  "level": "LUI",
-  "name": "Opaque&Transp.Facade Mater.",
-  "method": "Fiziksel (Yüz yüze)",
-  "instructor": "Hülya Kuş",
-  "buildings": [
-   "MMB"
+   "undeclared"
   ],
   "days": [
    "Perşembe"
@@ -71,37 +98,10 @@
    "18:30/21:29"
   ],
   "rooms": [
-   "216"
+   "--"
   ],
   "capacity": 25,
-  "enrolled": 12,
-  "reserved": "-",
-  "programs": [],
-  "prereq": "-",
-  "classReq": "-"
- },
- {
-  "crn": "13941",
-  "code": "CTT 505",
-  "branch": "CTT",
-  "level": "LUI",
-  "name": "Cephe Tasarımı",
-  "method": "Fiziksel (Yüz yüze)",
-  "instructor": "Ozan Önder Özener",
-  "buildings": [
-   "MMB"
-  ],
-  "days": [
-   "Cumartesi"
-  ],
-  "times": [
-   "09:30/12:29"
-  ],
-  "rooms": [
-   "216"
-  ],
-  "capacity": 25,
-  "enrolled": 12,
+  "enrolled": 4,
   "reserved": "-",
   "programs": [],
   "prereq": "-",

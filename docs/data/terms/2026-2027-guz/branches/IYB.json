@@ -1,12 +1,39 @@
 [
  {
-  "crn": "13362",
-  "code": "IYB 557E",
+  "crn": "23104",
+  "code": "IYB 506E",
   "branch": "IYB",
   "level": "LUI",
-  "name": "Construction Project Managemen",
+  "name": "Manag.of Susta.Const.Proj.",
   "method": "Fiziksel (Yüz yüze)",
-  "instructor": "Esin Ergen Pehlevan , Deniz Artan",
+  "instructor": "Deniz Artan",
+  "buildings": [
+   "BEB"
+  ],
+  "days": [
+   "Pazartesi"
+  ],
+  "times": [
+   "18:30/21:29"
+  ],
+  "rooms": [
+   "201"
+  ],
+  "capacity": 25,
+  "enrolled": 2,
+  "reserved": "-",
+  "programs": [],
+  "prereq": "-",
+  "classReq": "-"
+ },
+ {
+  "crn": "23109",
+  "code": "IYB 522E",
+  "branch": "IYB",
+  "level": "LUI",
+  "name": "Contract Administration",
+  "method": "Fiziksel (Yüz yüze)",
+  "instructor": "Deniz Artan",
   "buildings": [
    "BEB"
   ],
@@ -14,26 +41,26 @@
    "Salı"
   ],
   "times": [
-   "19:00/21:59"
+   "18:30/21:29"
   ],
   "rooms": [
    "201"
   ],
   "capacity": 25,
-  "enrolled": 15,
+  "enrolled": 2,
   "reserved": "-",
   "programs": [],
   "prereq": "-",
   "classReq": "-"
  },
  {
-  "crn": "13363",
-  "code": "IYB 501E",
+  "crn": "23115",
+  "code": "IYB 560E",
   "branch": "IYB",
   "level": "LUI",
-  "name": "Building Information Modeling",
+  "name": "Exe.&Group Dec.Mak.in the C.Se",
   "method": "Fiziksel (Yüz yüze)",
-  "instructor": "Esin Ergen Pehlevan",
+  "instructor": "Yusuf İlker Topcu",
   "buildings": [
    "BEB"
   ],
@@ -41,67 +68,40 @@
    "Çarşamba"
   ],
   "times": [
-   "19:00/21:59"
+   "18:30/21:29"
   ],
   "rooms": [
    "201"
   ],
   "capacity": 25,
-  "enrolled": 15,
+  "enrolled": 2,
   "reserved": "-",
   "programs": [],
   "prereq": "-",
   "classReq": "-"
  },
  {
-  "crn": "13364",
-  "code": "IYB 551E",
+  "crn": "23119",
+  "code": "IYB 502E",
   "branch": "IYB",
   "level": "LUI",
-  "name": "Managerial&Engineering Economi",
+  "name": "Computer Aided Plan.&Sche.",
   "method": "Fiziksel (Yüz yüze)",
-  "instructor": "Esra Baş",
+  "instructor": "Esin Ergen Pehlevan",
   "buildings": [
    "BEB"
   ],
   "days": [
-   "Cumartesi"
+   "Perşembe"
   ],
   "times": [
-   "09:00/11:59"
+   "18:30/21:29"
   ],
   "rooms": [
    "201"
   ],
   "capacity": 25,
-  "enrolled": 15,
-  "reserved": "-",
-  "programs": [],
-  "prereq": "-",
-  "classReq": "-"
- },
- {
-  "crn": "13365",
-  "code": "IYB 505E",
-  "branch": "IYB",
-  "level": "LUI",
-  "name": "Strategic Management in Const.",
-  "method": "Fiziksel (Yüz yüze)",
-  "instructor": "Gaye Karaçay Aydın",
-  "buildings": [
-   "BEB"
-  ],
-  "days": [
-   "Cumartesi"
-  ],
-  "times": [
-   "14:30/17:29"
-  ],
-  "rooms": [
-   "201"
-  ],
-  "capacity": 25,
-  "enrolled": 12,
+  "enrolled": 2,
   "reserved": "-",
   "programs": [],
   "prereq": "-",

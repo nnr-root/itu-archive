@@ -1,10 +1,10 @@
 [
  {
-  "crn": "13962",
-  "code": "IPY 512",
+  "crn": "22838",
+  "code": "IPY 504",
   "branch": "IPY",
   "level": "LUI",
-  "name": "Şantiye Yönetimi",
+  "name": "İnşaat Projele. İş Güvenliği",
   "method": "Fiziksel (Yüz yüze)",
   "instructor": "Gürkan Emre Gürcanlı",
   "buildings": [
@@ -17,23 +17,23 @@
    "18:30/21:29"
   ],
   "rooms": [
-   "215"
+   "--"
   ],
   "capacity": 30,
-  "enrolled": 10,
+  "enrolled": 7,
   "reserved": "-",
   "programs": [],
   "prereq": "-",
   "classReq": "-"
  },
  {
-  "crn": "13963",
-  "code": "IPY 506",
+  "crn": "22875",
+  "code": "IPY 502",
   "branch": "IPY",
   "level": "LUI",
-  "name": "İnşaat Proj.İhale Süreci&Söz.",
+  "name": "İnşaat Proje.Maliyet Yönet.",
   "method": "Fiziksel (Yüz yüze)",
-  "instructor": "Fatma Pınar Çakmak",
+  "instructor": "Elçin Filiz Taş",
   "buildings": [
    "MMB"
   ],
@@ -44,21 +44,21 @@
    "18:30/21:29"
   ],
   "rooms": [
-   "107"
+   "--"
   ],
   "capacity": 30,
-  "enrolled": 12,
+  "enrolled": 8,
   "reserved": "-",
   "programs": [],
   "prereq": "-",
   "classReq": "-"
  },
  {
-  "crn": "13964",
-  "code": "IPY 501",
+  "crn": "22877",
+  "code": "IPY 505",
   "branch": "IPY",
   "level": "LUI",
-  "name": "İnşaat Projeleri Yönetim.Giriş",
+  "name": "İnşaat Projeler.Plan.&Program.",
   "method": "Fiziksel (Yüz yüze)",
   "instructor": "Hakan Yaman",
   "buildings": [
@@ -71,23 +71,23 @@
    "18:30/21:29"
   ],
   "rooms": [
-   "107"
+   "--"
   ],
   "capacity": 30,
-  "enrolled": 13,
+  "enrolled": 8,
   "reserved": "-",
   "programs": [],
   "prereq": "-",
   "classReq": "-"
  },
  {
-  "crn": "13974",
-  "code": "IPY 517",
+  "crn": "22880",
+  "code": "IPY 533",
   "branch": "IPY",
   "level": "LUI",
-  "name": "İnşaat Proje.İçin Yön.&Organ.",
+  "name": "Yeşil Binalarda Proje Yönetimi",
   "method": "Fiziksel (Yüz yüze)",
-  "instructor": "Elçin Filiz Taş",
+  "instructor": "Fatih Yazıcıoğlu",
   "buildings": [
    "MMB"
   ],
@@ -98,23 +98,23 @@
    "18:30/21:29"
   ],
   "rooms": [
-   "107"
+   "--"
   ],
   "capacity": 30,
-  "enrolled": 12,
+  "enrolled": 7,
   "reserved": "-",
   "programs": [],
   "prereq": "-",
   "classReq": "-"
  },
  {
-  "crn": "13975",
-  "code": "IPY 513",
+  "crn": "22882",
+  "code": "IPY 518",
   "branch": "IPY",
   "level": "LUI",
-  "name": "İnşaat İşletmesi Hukuku",
+  "name": "Bina Enformasyonu Modellemesi",
   "method": "Fiziksel (Yüz yüze)",
-  "instructor": "Özgür Öztürk , Ulaş Baysal",
+  "instructor": "Ozan Önder Özener",
   "buildings": [
    "MMB"
   ],
@@ -125,7 +125,7 @@
    "18:30/21:29"
   ],
   "rooms": [
-   "107"
+   "--"
   ],
   "capacity": 30,
   "enrolled": 7,

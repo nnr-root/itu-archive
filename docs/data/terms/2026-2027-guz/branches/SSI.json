@@ -1,66 +1,66 @@
 [
  {
-  "crn": "15526",
-  "code": "SSI 503",
+  "crn": "23494",
+  "code": "SSI 506",
   "branch": "SSI",
   "level": "LUI",
-  "name": "Savunma Ekonomisi",
+  "name": "Teknoloji ve İnovasyon Yönetimi",
   "method": "Fiziksel (Yüz yüze)",
-  "instructor": "Derya Gültekin",
+  "instructor": "Nihan Yıldırım",
   "buildings": [
    "ISB"
   ],
   "days": [
-   "Çarşamba"
+   "Pazartesi"
   ],
   "times": [
    "19:00/21:59"
   ],
   "rooms": [
-   "203"
+   "--"
   ],
-  "capacity": 20,
-  "enrolled": 5,
+  "capacity": 10,
+  "enrolled": 3,
   "reserved": "-",
   "programs": [],
   "prereq": "-",
   "classReq": "-"
  },
  {
-  "crn": "15527",
-  "code": "SSI 521",
+  "crn": "23495",
+  "code": "SSI 516",
   "branch": "SSI",
   "level": "LUI",
-  "name": "Finansal Muhasebe",
+  "name": "Stratejik Yönetim",
   "method": "Fiziksel (Yüz yüze)",
-  "instructor": "Beyza Mina Ordu Akkaya",
+  "instructor": "Cemil Ceylan",
   "buildings": [
    "ISB"
   ],
   "days": [
-   "Perşembe"
+   "Salı"
   ],
   "times": [
    "19:00/21:59"
   ],
   "rooms": [
-   "208"
+   "--"
   ],
-  "capacity": 20,
-  "enrolled": 5,
+  "capacity": 10,
+  "enrolled": 3,
   "reserved": "-",
   "programs": [],
   "prereq": "-",
   "classReq": "-"
  },
  {
-  "crn": "15528",
-  "code": "SSI 504",
+  "crn": "23496",
+  "code": "SSI 507",
   "branch": "SSI",
   "level": "LUI",
-  "name": "Yönetim ve Organizasyon",
+  "name": "Üretim ve İşlemler Yönetimi",
   "method": "Fiziksel (Yüz yüze)",
-  "instructor": "Gaye Karaçay Aydın",
+  "instructor": "Osman Taylan",
   "buildings": [
    "ISB"
   ],
@@ -71,23 +71,50 @@
    "09:00/11:59"
   ],
   "rooms": [
-   "210"
+   "--"
   ],
-  "capacity": 20,
-  "enrolled": 5,
+  "capacity": 10,
+  "enrolled": 3,
   "reserved": "-",
   "programs": [],
   "prereq": "-",
   "classReq": "-"
  },
  {
-  "crn": "15529",
-  "code": "SSI 501",
+  "crn": "23497",
+  "code": "SSI 505",
   "branch": "SSI",
   "level": "LUI",
-  "name": "Etik (Uyum) ve Uluslararası İlişkiler",
+  "name": "Proje Yönetimi",
   "method": "Fiziksel (Yüz yüze)",
-  "instructor": "Ulaş Baysal",
+  "instructor": "Hür Bersam Sidal",
+  "buildings": [
+   "ISB"
+  ],
+  "days": [
+   "Çarşamba"
+  ],
+  "times": [
+   "19:00/21:59"
+  ],
+  "rooms": [
+   "--"
+  ],
+  "capacity": 10,
+  "enrolled": 3,
+  "reserved": "-",
+  "programs": [],
+  "prereq": "-",
+  "classReq": "-"
+ },
+ {
+  "crn": "23498",
+  "code": "SSI 519",
+  "branch": "SSI",
+  "level": "LUI",
+  "name": "Savunma Sanayiinde Güncel Konular (Seminer)",
+  "method": "Fiziksel (Yüz yüze)",
+  "instructor": "Ayşe Aylin Bayar",
   "buildings": [
    "ISB"
   ],
@@ -95,13 +122,13 @@
    "Cumartesi"
   ],
   "times": [
-   "13:00/15:59"
+   "13:30/16:29"
   ],
   "rooms": [
-   "210"
+   "--"
   ],
-  "capacity": 20,
-  "enrolled": 5,
+  "capacity": 10,
+  "enrolled": 3,
   "reserved": "-",
   "programs": [],
   "prereq": "-",

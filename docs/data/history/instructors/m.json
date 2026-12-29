@@ -1397,10 +1397,17 @@
    ],
    [
     "2026-2027-guz",
-    "ISG 503",
-    "İş Hukuku",
+    "ISG 507",
+    "Ulusal İş Sağlığı ve Güvenliği Mevzuatı",
     20,
-    7
+    3
+   ],
+   [
+    "2026-2027-guz",
+    "ISG 509",
+    "İşletme Hukuku",
+    20,
+    3
    ],
    [
     "2025-2026-yaz",
@@ -4229,27 +4236,6 @@
     "Data Visualization",
     60,
     38
-   ],
-   [
-    "2026-2027-guz",
-    "VIA 505E",
-    "Database Management\u0026Big Data",
-    40,
-    30
-   ],
-   [
-    "2026-2027-guz",
-    "VIA 529E",
-    "Reinforce.Lear.for Busi.App.",
-    0,
-    14
-   ],
-   [
-    "2026-2027-guz",
-    "VIA 599",
-    "Proje",
-    10,
-    2
    ],
    [
     "2025-2026-bahar",
@@ -8533,17 +8519,17 @@
    ],
    [
     "2026-2027-guz",
-    "MBA 519E",
-    "Management\u0026Organizations",
+    "MBA 510E",
+    "Strategic Management",
     35,
-    25
+    12
    ],
    [
     "2026-2027-guz",
-    "MBA 519E",
-    "Management\u0026Organizations",
+    "MBA 510E",
+    "Strategic Management",
     35,
-    19
+    15
    ],
    [
     "2025-2026-bahar",
@@ -9661,10 +9647,10 @@
    ],
    [
     "2026-2027-guz",
-    "VIA 599",
-    "Proje",
-    10,
-    1
+    "VIA 528E",
+    "Deep Learning for Business App",
+    40,
+    18
    ],
    [
     "2025-2026-bahar",
@@ -15831,20 +15817,6 @@
     7
    ],
    [
-    "2026-2027-guz",
-    "VIA 507E",
-    "Business Analytics for Manager",
-    40,
-    30
-   ],
-   [
-    "2026-2027-guz",
-    "VIA 599",
-    "Proje",
-    10,
-    3
-   ],
-   [
     "2025-2026-bahar",
     "SED 305",
     "Intr. to Stochastic Modell.",
@@ -16434,20 +16406,6 @@
     "Energy Market Management",
     32,
     32
-   ],
-   [
-    "2026-2027-guz",
-    "HGP 505",
-    "İşletme İktisadı",
-    35,
-    15
-   ],
-   [
-    "2026-2027-guz",
-    "ITY 513",
-    "İşletme Ekonomisi",
-    0,
-    29
    ],
    [
     "2023-2024-guz",
@@ -29408,20 +29366,6 @@
   "rows": [
    [
     "2026-2027-guz",
-    "DCZ 508",
-    "Denizci.Kalite Sist.\u0026Stan.",
-    10,
-    9
-   ],
-   [
-    "2026-2027-guz",
-    "DUY 523",
-    "Denizcilikte Kalite Yönetimi",
-    10,
-    10
-   ],
-   [
-    "2026-2027-guz",
     "DZC 504",
     "Denizcilik.Kalite Sist.\u0026Stan.",
     20,
@@ -32825,6 +32769,13 @@
     19
    ],
    [
+    "2026-2027-guz",
+    "VIA 504E",
+    "Big Data Technologies\u0026Appli.",
+    40,
+    18
+   ],
+   [
     "2025-2026-bahar",
     "END 439E",
     "Neural Network Mod.in Ind.Sys.",
@@ -35958,6 +35909,13 @@
     "Depo Tasarımı ve Yönetimi",
     20,
     6
+   ],
+   [
+    "2026-2027-guz",
+    "ITY 542",
+    "Satınalma Yönetimi",
+    35,
+    21
    ],
    [
     "2025-2026-bahar",
@@ -44733,6 +44691,13 @@
     "Appli.Stati.\u0026Data Anal.in Ene.",
     25,
     24
+   ],
+   [
+    "2026-2027-guz",
+    "ITY 531",
+    "Yapay Zekâ ve Bilgi Yönetimi",
+    65,
+    48
    ],
    [
     "2026-2027-guz",
@@ -54559,7 +54524,7 @@
     "ELE YLT",
     "Tez Çalışması",
     200,
-    104
+    103
    ],
    [
     "2026-2027-guz",

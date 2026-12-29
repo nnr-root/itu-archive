@@ -1,11 +1,11 @@
 {
  "term": "2026-2027 Güz Dönemi",
  "slug": "2026-2027-guz",
- "scrapedAt": "2026-12-29T03:03:44Z",
+ "scrapedAt": "2026-12-29T09:28:23Z",
  "source": "itu-archive",
  "live": true,
- "sections": 5072,
- "courses": 3581,
+ "sections": 5065,
+ "courses": 3579,
  "branches": [
   {
    "code": "AAR",
@@ -294,7 +294,7 @@
    "levels": [
     "LUI"
    ],
-   "sections": 5
+   "sections": 6
   },
   {
    "code": "DEN",
@@ -350,7 +350,7 @@
    "levels": [
     "LUI"
    ],
-   "sections": 5
+   "sections": 4
   },
   {
    "code": "DZC",
@@ -765,7 +765,7 @@
    "levels": [
     "LUI"
    ],
-   "sections": 13
+   "sections": 15
   },
   {
    "code": "IYB",
@@ -932,7 +932,7 @@
    "levels": [
     "LUI"
    ],
-   "sections": 10
+   "sections": 8
   },
   {
    "code": "MBG",
@@ -1003,7 +1003,7 @@
    "levels": [
     "LUI"
    ],
-   "sections": 5
+   "sections": 6
   },
   {
    "code": "MHY",
@@ -1317,13 +1317,6 @@
    "sections": 2
   },
   {
-   "code": "ROT",
-   "levels": [
-    "LUI"
-   ],
-   "sections": 1
-  },
-  {
    "code": "RSM",
    "levels": [
     "LU"
@@ -1434,7 +1427,7 @@
    "levels": [
     "LUI"
    ],
-   "sections": 4
+   "sections": 5
   },
   {
    "code": "STA",
@@ -1611,7 +1604,7 @@
    "levels": [
     "LUI"
    ],
-   "sections": 13
+   "sections": 5
   },
   {
    "code": "YAB",
@@ -1678,11 +1671,11 @@
   }
  ],
  "stats": {
-  "sections": 5072,
-  "courses": 3581,
-  "branches": 235,
-  "instructors": 1964,
-  "capacity": 250083,
-  "enrolled": 140301
+  "sections": 5065,
+  "courses": 3579,
+  "branches": 234,
+  "instructors": 1960,
+  "capacity": 250027,
+  "enrolled": 139683
  }
 }

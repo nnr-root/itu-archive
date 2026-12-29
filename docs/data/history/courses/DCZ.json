@@ -1,71 +1,7 @@
 {
- "DCZ 506": {
-  "code": "DCZ 506",
-  "name": "Denizci.Sektör.Kariyer Plan.",
-  "terms": [
-   "2026-2027-guz"
-  ],
-  "rows": [
-   [
-    "2026-2027-guz",
-    "Bayram Barış Kızılsaç",
-    10,
-    9,
-    "Pazartesi"
-   ]
-  ]
- },
- "DCZ 508": {
-  "code": "DCZ 508",
-  "name": "Denizci.Kalite Sist.&Stan.",
-  "terms": [
-   "2026-2027-guz"
-  ],
-  "rows": [
-   [
-    "2026-2027-guz",
-    "Metin Çelik",
-    10,
-    9,
-    "Pazartesi"
-   ]
-  ]
- },
- "DCZ 520": {
-  "code": "DCZ 520",
-  "name": "Denizci.Çalışma.Uyg.Proje Yön.",
-  "terms": [
-   "2026-2027-guz"
-  ],
-  "rows": [
-   [
-    "2026-2027-guz",
-    "Kadir Çiçek",
-    10,
-    9,
-    "Çarşamba"
-   ]
-  ]
- },
- "DCZ 521": {
-  "code": "DCZ 521",
-  "name": "Denizcil.Stra.İnsan Kayn.Yön.",
-  "terms": [
-   "2026-2027-guz"
-  ],
-  "rows": [
-   [
-    "2026-2027-guz",
-    "Leyla Tavacıoğlu",
-    10,
-    9,
-    "Salı"
-   ]
-  ]
- },
- "DCZ 523": {
-  "code": "DCZ 523",
-  "name": "Denizcilik Sektörü ve Sürdürülebilir Kalkınma Politikaları",
+ "DCZ 502": {
+  "code": "DCZ 502",
+  "name": "Denizel Enerji Güvenliği",
   "terms": [
    "2026-2027-guz"
   ],
@@ -73,9 +9,89 @@
    [
     "2026-2027-guz",
     "Arda Özkan",
-    10,
-    10,
+    15,
+    2,
     "Çarşamba"
+   ]
+  ]
+ },
+ "DCZ 504": {
+  "code": "DCZ 504",
+  "name": "Liman Emniyeti ve Güvenliği",
+  "terms": [
+   "2026-2027-guz"
+  ],
+  "rows": [
+   [
+    "2026-2027-guz",
+    "Serdar Kum",
+    15,
+    0,
+    "Pazartesi"
+   ]
+  ]
+ },
+ "DCZ 507": {
+  "code": "DCZ 507",
+  "name": "Denizcilikte İnsan Faktörü",
+  "terms": [
+   "2026-2027-guz"
+  ],
+  "rows": [
+   [
+    "2026-2027-guz",
+    "Leyla Tavacıoğlu",
+    15,
+    2,
+    "Salı"
+   ]
+  ]
+ },
+ "DCZ 511": {
+  "code": "DCZ 511",
+  "name": "Denizcilik Çalışma.Araş.Yön.",
+  "terms": [
+   "2026-2027-guz"
+  ],
+  "rows": [
+   [
+    "2026-2027-guz",
+    "Bayram Barış Kızılsaç",
+    15,
+    2,
+    "Pazartesi"
+   ]
+  ]
+ },
+ "DCZ 515": {
+  "code": "DCZ 515",
+  "name": "Liman Politikaları",
+  "terms": [
+   "2026-2027-guz"
+  ],
+  "rows": [
+   [
+    "2026-2027-guz",
+    "-",
+    15,
+    2,
+    ""
+   ]
+  ]
+ },
+ "DCZ 519": {
+  "code": "DCZ 519",
+  "name": "Bilim ve Denizcilik Tarihi",
+  "terms": [
+   "2026-2027-guz"
+  ],
+  "rows": [
+   [
+    "2026-2027-guz",
+    "Tuncay Zorlu",
+    15,
+    2,
+    "Salı"
    ]
   ]
  }

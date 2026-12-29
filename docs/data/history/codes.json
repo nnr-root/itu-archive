@@ -7332,26 +7332,26 @@
   1
  ],
  [
-  "CTT 501E",
-  "Facade Systems",
+  "CTT 506",
+  "Cephe Ses Yalıtımı:Tas.&Perfo.",
   "CTT",
   1
  ],
  [
-  "CTT 502E",
-  "Structural Des.of Facade Sys.",
+  "CTT 507",
+  "İklim&Enerji Etkin Cephe Tasa.",
   "CTT",
   1
  ],
  [
-  "CTT 503E",
-  "Opaque&Transp.Facade Mater.",
+  "CTT 510",
+  "Yapı Fiz.Açı.Yan.Güv.&Cep.Yan.",
   "CTT",
   1
  ],
  [
-  "CTT 505",
-  "Cephe Tasarımı",
+  "CTT 512",
+  "Cephe.Su Geç.&Gü Iş.:Tas.&Per.",
   "CTT",
   1
  ],
@@ -7380,32 +7380,38 @@
   4
  ],
  [
-  "DCZ 506",
-  "Denizci.Sektör.Kariyer Plan.",
+  "DCZ 502",
+  "Denizel Enerji Güvenliği",
   "DCZ",
   1
  ],
  [
-  "DCZ 508",
-  "Denizci.Kalite Sist.&Stan.",
+  "DCZ 504",
+  "Liman Emniyeti ve Güvenliği",
   "DCZ",
   1
  ],
  [
-  "DCZ 520",
-  "Denizci.Çalışma.Uyg.Proje Yön.",
+  "DCZ 507",
+  "Denizcilikte İnsan Faktörü",
   "DCZ",
   1
  ],
  [
-  "DCZ 521",
-  "Denizcil.Stra.İnsan Kayn.Yön.",
+  "DCZ 511",
+  "Denizcilik Çalışma.Araş.Yön.",
   "DCZ",
   1
  ],
  [
-  "DCZ 523",
-  "Denizcilik Sektörü ve Sürdürülebilir Kalkınma Politikaları",
+  "DCZ 515",
+  "Liman Politikaları",
+  "DCZ",
+  1
+ ],
+ [
+  "DCZ 519",
+  "Bilim ve Denizcilik Tarihi",
   "DCZ",
   1
  ],
@@ -9174,32 +9180,26 @@
   1
  ],
  [
+  "DUY 504",
+  "Denizcilik Ticari İşletmecil.",
+  "DUY",
+  1
+ ],
+ [
   "DUY 505",
   "Denizcil.Örgüts.Davra.& Lider.",
   "DUY",
   1
  ],
  [
-  "DUY 513",
-  "Denizcilik Çevre Yönetimi",
+  "DUY 506",
+  "Denizcilikte Risk Yönetimi",
   "DUY",
   1
  ],
  [
-  "DUY 517",
-  "Liman ve Terminal Yönetimi",
-  "DUY",
-  1
- ],
- [
-  "DUY 523",
-  "Denizcilikte Kalite Yönetimi",
-  "DUY",
-  1
- ],
- [
-  "DUY 527",
-  "Teknik Gemi İşletmeciliği",
+  "DUY 510",
+  "Gemilerde Enerji Yönetimi",
   "DUY",
   1
  ],
@@ -17790,32 +17790,32 @@
   1
  ],
  [
-  "HGP 501",
-  "Araştırma Metotları",
+  "HGP 502",
+  "Teks.&Haz.Giy.End.Ted.Zin.Tem.",
   "HGP",
   1
  ],
  [
-  "HGP 505",
-  "İşletme İktisadı",
+  "HGP 504",
+  "Moda ve Hazır Giy.Per.Sat.Alma",
   "HGP",
   1
  ],
  [
-  "HGP 507",
-  "Moda Yönetimi",
+  "HGP 512",
+  "Moda ve Hazır Giy.Pera.Paz.",
   "HGP",
   1
  ],
  [
-  "HGP 509",
-  "Tekstil&Hazır Giyim Üret.&Yön.",
+  "HGP 514",
+  "Moda ve Hazır Giy.Tüke.Davra.",
   "HGP",
   1
  ],
  [
-  "HGP 521",
-  "Hazır Giyim Ticareti",
+  "HGP 516",
+  "Moda ve Estetik",
   "HGP",
   1
  ],
@@ -20544,32 +20544,32 @@
   3
  ],
  [
-  "IPY 501",
-  "İnşaat Projeleri Yönetim.Giriş",
+  "IPY 502",
+  "İnşaat Proje.Maliyet Yönet.",
   "IPY",
   1
  ],
  [
-  "IPY 506",
-  "İnşaat Proj.İhale Süreci&Söz.",
+  "IPY 504",
+  "İnşaat Projele. İş Güvenliği",
   "IPY",
   1
  ],
  [
-  "IPY 512",
-  "Şantiye Yönetimi",
+  "IPY 505",
+  "İnşaat Projeler.Plan.&Program.",
   "IPY",
   1
  ],
  [
-  "IPY 513",
-  "İnşaat İşletmesi Hukuku",
+  "IPY 518",
+  "Bina Enformasyonu Modellemesi",
   "IPY",
   1
  ],
  [
-  "IPY 517",
-  "İnşaat Proje.İçin Yön.&Organ.",
+  "IPY 533",
+  "Yeşil Binalarda Proje Yönetimi",
   "IPY",
   1
  ],
@@ -20688,26 +20688,26 @@
   8
  ],
  [
-  "ISG 501",
-  "İş Sağlığı ve Güvenliğine Giriş",
+  "ISG 504",
+  "İnsan Faktörleri Mühendisliği",
   "ISG",
   1
  ],
  [
-  "ISG 503",
-  "İş Hukuku",
+  "ISG 507",
+  "Ulusal İş Sağlığı ve Güvenliği Mevzuatı",
   "ISG",
   1
  ],
  [
-  "ISG 506",
-  "Uygulamalı Olasılık&İstatistik",
+  "ISG 509",
+  "İşletme Hukuku",
   "ISG",
   1
  ],
  [
-  "ISG 512",
-  "İmalatta İş Güvenliği",
+  "ISG 511",
+  "Yangından Korunma ve Afet Yönetimi",
   "ISG",
   1
  ],
@@ -21696,38 +21696,14 @@
   1
  ],
  [
-  "ITY 510",
-  "Yönetim ve Organizasyon",
-  "ITY",
-  1
- ],
- [
-  "ITY 513",
-  "İşletme Ekonomisi",
-  "ITY",
-  1
- ],
- [
-  "ITY 516",
-  "Yönetim Bilişim Sistemleri",
-  "ITY",
-  1
- ],
- [
-  "ITY 521",
-  "Teknoloji, Yenilik&Ar-Ge Yön.",
+  "ITY 518",
+  "Tedârik Zinciri Yönetimi",
   "ITY",
   1
  ],
  [
   "ITY 522",
   "Teknoloji ve Hukuk",
-  "ITY",
-  1
- ],
- [
-  "ITY 523",
-  "Finansal Yönetim",
   "ITY",
   1
  ],
@@ -21744,32 +21720,68 @@
   1
  ],
  [
+  "ITY 529",
+  "İşletme&Teknol.Yön.Karar Ver.",
+  "ITY",
+  1
+ ],
+ [
   "ITY 530",
   "Proje Yönetimi",
   "ITY",
   1
  ],
  [
-  "IYB 501E",
-  "Building Information Modeling",
+  "ITY 531",
+  "Yapay Zekâ ve Bilgi Yönetimi",
+  "ITY",
+  1
+ ],
+ [
+  "ITY 536",
+  "E-Ticaret Teknolojileri&Uyg.",
+  "ITY",
+  1
+ ],
+ [
+  "ITY 542",
+  "Satınalma Yönetimi",
+  "ITY",
+  1
+ ],
+ [
+  "ITY 544",
+  "Endüstri 4.0&Ekleme.İmal.Tek.",
+  "ITY",
+  1
+ ],
+ [
+  "ITY 548",
+  "Tekno.Yön.Girişim.&İş Plan.",
+  "ITY",
+  1
+ ],
+ [
+  "IYB 502E",
+  "Computer Aided Plan.&Sche.",
   "IYB",
   1
  ],
  [
-  "IYB 505E",
-  "Strategic Management in Const.",
+  "IYB 506E",
+  "Manag.of Susta.Const.Proj.",
   "IYB",
   1
  ],
  [
-  "IYB 551E",
-  "Managerial&Engineering Economi",
+  "IYB 522E",
+  "Contract Administration",
   "IYB",
   1
  ],
  [
-  "IYB 557E",
-  "Construction Project Managemen",
+  "IYB 560E",
+  "Exe.&Group Dec.Mak.in the C.Se",
   "IYB",
   1
  ],
@@ -29256,32 +29268,26 @@
   1
  ],
  [
-  "MBA 511E",
-  "Marketing Management",
+  "MBA 510E",
+  "Strategic Management",
   "MBA",
   1
  ],
  [
-  "MBA 513E",
-  "Business Economics",
+  "MBA 512E",
+  "Production&Operation Managem.",
   "MBA",
   1
  ],
  [
-  "MBA 515E",
-  "Financial Accounting",
+  "MBA 514E",
+  "Business Law",
   "MBA",
   1
  ],
  [
-  "MBA 517E",
-  "Management Statistics",
-  "MBA",
-  1
- ],
- [
-  "MBA 519E",
-  "Management&Organizations",
+  "MBA 518E",
+  "Corporate Finance",
   "MBA",
   1
  ],
@@ -30396,32 +30402,38 @@
   1
  ],
  [
-  "MHN 500E",
-  "Principles of Eng.Management",
+  "MHN 506",
+  "Üretim Yönetimi",
   "MHN",
   1
  ],
  [
-  "MHN 501E",
-  "Statistical Methods in Eng.",
+  "MHN 507E",
+  "Engineering Economics",
   "MHN",
   1
  ],
  [
-  "MHN 502E",
-  "Operations Research",
+  "MHN 514",
+  "Ergonomi",
   "MHN",
   1
  ],
  [
-  "MHN 505",
-  "Yönetim ve Organizasyon",
+  "MHN 516E",
+  "Quality Management",
   "MHN",
   1
  ],
  [
-  "MHN 515",
-  "İnsan Kaynak.&Perform.Yön.",
+  "MHN 517",
+  "Yönetim Bilişim Sistemleri",
+  "MHN",
+  1
+ ],
+ [
+  "MHN 519E",
+  "Strategic Management",
   "MHN",
   1
  ],
@@ -38814,12 +38826,6 @@
   1
  ],
  [
-  "ROT 507E",
-  "Structural Dynamics",
-  "ROT",
-  1
- ],
- [
   "RSM 503",
   "Raylı Sistemlerin Mühendisliği",
   "RSM",
@@ -41604,26 +41610,32 @@
   1
  ],
  [
-  "SSI 501",
-  "Etik (Uyum) ve Uluslararası İlişkiler",
+  "SSI 505",
+  "Proje Yönetimi",
   "SSI",
   1
  ],
  [
-  "SSI 503",
-  "Savunma Ekonomisi",
+  "SSI 506",
+  "Teknoloji ve İnovasyon Yönetimi",
   "SSI",
   1
  ],
  [
-  "SSI 504",
-  "Yönetim ve Organizasyon",
+  "SSI 507",
+  "Üretim ve İşlemler Yönetimi",
   "SSI",
   1
  ],
  [
-  "SSI 521",
-  "Finansal Muhasebe",
+  "SSI 516",
+  "Stratejik Yönetim",
+  "SSI",
+  1
+ ],
+ [
+  "SSI 519",
+  "Savunma Sanayiinde Güncel Konular (Seminer)",
   "SSI",
   1
  ],
@@ -45060,56 +45072,32 @@
   1
  ],
  [
-  "VIA 501E",
-  "Advances in Data Science",
+  "VIA 502E",
+  "Data Mining for Business",
   "VIA",
   1
  ],
  [
-  "VIA 503E",
-  "Applied Statistics",
+  "VIA 504E",
+  "Big Data Technologies&Appli.",
   "VIA",
   1
  ],
  [
-  "VIA 505E",
-  "Database Management&Big Data",
+  "VIA 508E",
+  "Data Visualization and Commun.",
   "VIA",
   1
  ],
  [
-  "VIA 506E",
-  "Optimization&Decision Modell.",
+  "VIA 523E",
+  "Financial and RiskAnalytics",
   "VIA",
   1
  ],
  [
-  "VIA 507E",
-  "Business Analytics for Manager",
-  "VIA",
-  1
- ],
- [
-  "VIA 509E",
-  "Machine Learningwith Big Data",
-  "VIA",
-  1
- ],
- [
-  "VIA 511E",
-  "Time Series and Forecasting",
-  "VIA",
-  1
- ],
- [
-  "VIA 529E",
-  "Reinforce.Lear.for Busi.App.",
-  "VIA",
-  1
- ],
- [
-  "VIA 599",
-  "Proje",
+  "VIA 528E",
+  "Deep Learning for Business App",
   "VIA",
   1
  ],
