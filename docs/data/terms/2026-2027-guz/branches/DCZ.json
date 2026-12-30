@@ -101,7 +101,7 @@
    "--"
   ],
   "capacity": 15,
-  "enrolled": 5,
+  "enrolled": 6,
   "reserved": "-",
   "programs": [],
   "prereq": "-",
@@ -141,13 +141,19 @@
   "level": "LUI",
   "name": "Liman Politikaları",
   "method": "Fiziksel (Yüz yüze)",
-  "instructor": "-",
-  "buildings": [],
-  "days": [],
-  "times": [
-   "-/-"
+  "instructor": "Fırat Bolat",
+  "buildings": [
+   "DZB"
   ],
-  "rooms": [],
+  "days": [
+   "Çarşamba"
+  ],
+  "times": [
+   "17:30/20:29"
+  ],
+  "rooms": [
+   "--"
+  ],
   "capacity": 15,
   "enrolled": 5,
   "reserved": "-",
