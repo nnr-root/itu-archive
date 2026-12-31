@@ -1,11 +1,11 @@
 {
  "term": "2026-2027 Güz Dönemi",
  "slug": "2026-2027-guz",
- "scrapedAt": "2026-12-31T01:08:22Z",
+ "scrapedAt": "2026-12-31T09:21:15Z",
  "source": "itu-archive",
  "live": true,
- "sections": 5065,
- "courses": 3579,
+ "sections": 5066,
+ "courses": 3580,
  "branches": [
   {
    "code": "AAR",
@@ -301,7 +301,7 @@
    "levels": [
     "LS"
    ],
-   "sections": 40
+   "sections": 41
   },
   {
    "code": "DEP",
@@ -1671,11 +1671,11 @@
   }
  ],
  "stats": {
-  "sections": 5065,
-  "courses": 3579,
+  "sections": 5066,
+  "courses": 3580,
   "branches": 234,
   "instructors": 1960,
   "capacity": 250027,
-  "enrolled": 139950
+  "enrolled": 139971
  }
 }
