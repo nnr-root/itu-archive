@@ -1,32 +1,5 @@
 [
  {
-  "crn": "13145",
-  "code": "BPL 503",
-  "branch": "BPL",
-  "level": "LU",
-  "name": "Metropoliten Yönetimler",
-  "method": "Fiziksel (Yüz yüze)",
-  "instructor": "Numan Kılınç",
-  "buildings": [
-   "MMB"
-  ],
-  "days": [
-   "Çarşamba"
-  ],
-  "times": [
-   "13:30/16:29"
-  ],
-  "rooms": [
-   "311"
-  ],
-  "capacity": 15,
-  "enrolled": 2,
-  "reserved": "-",
-  "programs": [],
-  "prereq": "-",
-  "classReq": "-"
- },
- {
   "crn": "13146",
   "code": "BPL 513",
   "branch": "BPL",
