@@ -4,8 +4,8 @@
  "faculty": "Lisansüstü Eğitim Enstitüsü",
  "level": "YL",
  "planLabel": "Müzik Teorisi ve Kompozisyon Yüksek Lisans Programı",
- "totalCredits": "24,00",
- "totalEcts": "97,50",
+ "totalCredits": "21,00",
+ "totalEcts": "90,00",
  "totalEctsComputed": true,
  "semesters": [
   {
@@ -52,8 +52,8 @@
         "name": "Yeni Akımlar ve Müzik"
        },
        {
-        "code": "TKY 526E",
-        "name": "Tonal Harmony and Analysis"
+        "code": "TKY 526",
+        "name": "Tonal Armoni ve Analiz"
        }
       ]
      }
@@ -80,8 +80,8 @@
         "name": "Yeni Akımlar ve Müzik"
        },
        {
-        "code": "TKY 526E",
-        "name": "Tonal Harmony and Analysis"
+        "code": "TKY 526",
+        "name": "Tonal Armoni ve Analiz"
        }
       ]
      }
@@ -108,36 +108,8 @@
         "name": "Yeni Akımlar ve Müzik"
        },
        {
-        "code": "TKY 526E",
-        "name": "Tonal Harmony and Analysis"
-       }
-      ]
-     }
-    },
-    {
-     "elective": {
-      "title": "Zorunlu Seçmeli Ders IV",
-      "groupId": "9772",
-      "credits": "3",
-      "ects": [
-       7.5
-      ],
-      "options": [
-       {
-        "code": "MZJ 501",
-        "name": "Karşılaştır. Müzik Teorileri"
-       },
-       {
-        "code": "MZJ 503E",
-        "name": "Music, Culture, Creativity"
-       },
-       {
-        "code": "TKY 501",
-        "name": "Yeni Akımlar ve Müzik"
-       },
-       {
-        "code": "TKY 526E",
-        "name": "Tonal Harmony and Analysis"
+        "code": "TKY 526",
+        "name": "Tonal Armoni ve Analiz"
        }
       ]
      }

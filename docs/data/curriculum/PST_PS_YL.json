@@ -5,7 +5,7 @@
  "level": "YL",
  "planLabel": "Polimer Bilim ve Teknolojisi (%100 İngilizce) Yüksek Lisans Programı",
  "totalCredits": "21,00",
- "totalEcts": "97,50",
+ "totalEcts": "90,00",
  "totalEctsComputed": true,
  "semesters": [
   {
@@ -94,46 +94,6 @@
      "elective": {
       "title": "Zorunlu Seçmeli Ders II",
       "groupId": "9787",
-      "credits": "3",
-      "ects": [
-       7.5
-      ],
-      "options": [
-       {
-        "code": "PST 511E",
-        "name": "Fun. of Polymer Chemistry"
-       },
-       {
-        "code": "PST 530E",
-        "name": "Polymer Characterization"
-       },
-       {
-        "code": "PST 514E",
-        "name": "Physical Chemistry of Macrom."
-       },
-       {
-        "code": "PST 522E",
-        "name": "Synthesis and Character.of Mac"
-       },
-       {
-        "code": "PST 532E",
-        "name": "Mechanical Properties of Poly."
-       },
-       {
-        "code": "PST 505E",
-        "name": "Polymer Synthesis"
-       },
-       {
-        "code": "EBT 501E",
-        "name": "Engineering Mathematics"
-       }
-      ]
-     }
-    },
-    {
-     "elective": {
-      "title": "Zorunlu Seçmeli Ders III",
-      "groupId": "9788",
       "credits": "3",
       "ects": [
        7.5

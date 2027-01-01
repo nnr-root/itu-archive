@@ -4,8 +4,8 @@
  "faculty": "Lisansüstü Eğitim Enstitüsü",
  "level": "YL",
  "planLabel": "Bilim ve Teknoloji Tarihi Yüksek Lisans Programı 2026-2027 / Güz Dönemi Öncesi",
- "totalCredits": "24,00",
- "totalEcts": "97,50",
+ "totalCredits": "21,00",
+ "totalEcts": "90,00",
  "totalEctsComputed": true,
  "semesters": [
   {
@@ -40,7 +40,7 @@
       ],
       "options": [
        {
-        "code": "BVT 502E",
+        "code": "BVT 502",
         "name": "Historiogr.for History of Sci."
        },
        {
@@ -68,7 +68,7 @@
       ],
       "options": [
        {
-        "code": "BVT 502E",
+        "code": "BVT 502",
         "name": "Historiogr.for History of Sci."
        },
        {
@@ -96,35 +96,7 @@
       ],
       "options": [
        {
-        "code": "BVT 502E",
-        "name": "Historiogr.for History of Sci."
-       },
-       {
-        "code": "BVT 508E",
-        "name": "Scien.&Tec.during the Ind.Rev."
-       },
-       {
-        "code": "BVT 514",
-        "name": "Teknolojinin Gelişim Tarihi"
-       },
-       {
-        "code": "BVT 511",
-        "name": "Tarihte Mühendislik"
-       }
-      ]
-     }
-    },
-    {
-     "elective": {
-      "title": "Zorunlu Seçmeli Ders IV",
-      "groupId": "9317",
-      "credits": "3",
-      "ects": [
-       7.5
-      ],
-      "options": [
-       {
-        "code": "BVT 502E",
+        "code": "BVT 502",
         "name": "Historiogr.for History of Sci."
        },
        {

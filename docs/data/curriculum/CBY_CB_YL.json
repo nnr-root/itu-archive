@@ -4,8 +4,8 @@
  "faculty": "Lisansüstü Eğitim Enstitüsü",
  "level": "YL",
  "planLabel": "Çevre Bilimleri Mühendisliği ve Yönetimi Yüksek Lisans Programı 2025-2026 Güz Dönemi Sonrası",
- "totalCredits": "24,00",
- "totalEcts": "127,50",
+ "totalCredits": "21,00",
+ "totalEcts": "120,00",
  "totalEctsComputed": true,
  "semesters": [
   {
@@ -30,11 +30,11 @@
       ],
       "options": [
        {
-        "code": "CBM 596E",
-        "name": "Scien.Rese., Ethic&Seminar"
+        "code": "CBM 596",
+        "name": "Bilimsel Araş.,Etik ve Seminer"
        },
        {
-        "code": "ENB 596E",
+        "code": "ENB 596",
         "name": "Scien.Rese., Ethic&Seminar"
        }
       ]
@@ -62,8 +62,8 @@
         "name": "Çevresel Sistem.Matem.Ana."
        },
        {
-        "code": "UMT 501E",
-        "name": "Engineering Mathematics"
+        "code": "UMT 501",
+        "name": "Mühendislik Matematiği"
        },
        {
         "code": "CHZ 511",
@@ -78,8 +78,8 @@
         "name": "Mühendislik Matematiği"
        },
        {
-        "code": "UUM 535E",
-        "name": "Engineering Mathematics"
+        "code": "UUM 535",
+        "name": "Mühendislik Matematiği"
        },
        {
         "code": "DUM 501E",
@@ -98,11 +98,11 @@
         "name": "Engineering Mathematics"
        },
        {
-        "code": "MOT 501E",
-        "name": "Engineering Mathematics"
+        "code": "MOT 501",
+        "name": "Mühendislik Matematiği"
        },
        {
-        "code": "MIA 501E",
+        "code": "MIA 501",
         "name": "Engineering Mathematics"
        },
        {
@@ -134,8 +134,8 @@
       ],
       "options": [
        {
-        "code": "CBM 501E",
-        "name": "Physicoch. Proc. and Treatment"
+        "code": "CBM 501",
+        "name": "Fizikokimyasal Proses.&Arıtma"
        },
        {
         "code": "CBM 505E",
@@ -143,7 +143,7 @@
        },
        {
         "code": "CBM 539",
-        "name": "Hava Kirlenmesi"
+        "name": "Air Pollution"
        },
        {
         "code": "CBM 546E",
@@ -182,8 +182,8 @@
       ],
       "options": [
        {
-        "code": "CBM 501E",
-        "name": "Physicoch. Proc. and Treatment"
+        "code": "CBM 501",
+        "name": "Fizikokimyasal Proses.&Arıtma"
        },
        {
         "code": "CBM 505E",
@@ -191,55 +191,7 @@
        },
        {
         "code": "CBM 539",
-        "name": "Hava Kirlenmesi"
-       },
-       {
-        "code": "CBM 546E",
-        "name": "Integrated Watershed Manag."
-       },
-       {
-        "code": "CBM 502E",
-        "name": "S.Analy.for Exp.Design&Data PR"
-       },
-       {
-        "code": "CBM 503E",
-        "name": "Fate&Trans.of Poll.in the Env."
-       },
-       {
-        "code": "CBM 506E",
-        "name": "Solid Waste Recyc.&Trea.Tec."
-       },
-       {
-        "code": "CBM 543",
-        "name": "Su Kimyası"
-       },
-       {
-        "code": "CBM 544E",
-        "name": "Waste Min.Recycl.&Clean Techn."
-       }
-      ]
-     }
-    },
-    {
-     "elective": {
-      "title": "Zorunlu Seçmeli Ders III",
-      "groupId": "12850",
-      "credits": "3",
-      "ects": [
-       7.5
-      ],
-      "options": [
-       {
-        "code": "CBM 501E",
-        "name": "Physicoch. Proc. and Treatment"
-       },
-       {
-        "code": "CBM 505E",
-        "name": "Advanc.in Biolo.Proce.&Treat."
-       },
-       {
-        "code": "CBM 539",
-        "name": "Hava Kirlenmesi"
+        "name": "Air Pollution"
        },
        {
         "code": "CBM 546E",
@@ -278,8 +230,8 @@
       ],
       "options": [
        {
-        "code": "CBM 501E",
-        "name": "Physicoch. Proc. and Treatment"
+        "code": "CBM 501",
+        "name": "Fizikokimyasal Proses.&Arıtma"
        },
        {
         "code": "CBM 507",
@@ -358,8 +310,8 @@
         "name": "Chem.Tre.of Ind.Was:Lab&Prac."
        },
        {
-        "code": "CBM 535E",
-        "name": "Special Topics in Environmental Sciences and Engineering Program"
+        "code": "CBM 535",
+        "name": "Çevre Bil.&Müh.Özel Konu."
        },
        {
         "code": "CBM 542E",
@@ -379,7 +331,7 @@
        },
        {
         "code": "CBM 539",
-        "name": "Hava Kirlenmesi"
+        "name": "Air Pollution"
        },
        {
         "code": "CBM 541E",
@@ -442,8 +394,8 @@
         "name": "Segre.Col.&Man.of Dom.Was&Eco."
        },
        {
-        "code": "CBM 619E",
-        "name": "Adsorp.&Ion Exch.in Env.Engin."
+        "code": "CBM 619",
+        "name": "Adsorp.&Exchan.in Env.Enginn"
        },
        {
         "code": "CBM 628",
@@ -502,8 +454,8 @@
         "name": "Arıtma Çamurlarının Susuzlaşt."
        },
        {
-        "code": "CBM 525E",
-        "name": "Urban Infrastructure and Environmental Planning"
+        "code": "CBM 525",
+        "name": "Kentsel Altyapı ve Çev. Plan."
        },
        {
         "code": "CBM 553",
@@ -570,8 +522,8 @@
         "name": "Waste Min.Recycl.&Clean Techn."
        },
        {
-        "code": "CBM 545E",
-        "name": "Special Topics in Environmental Engineering"
+        "code": "CBM 545",
+        "name": "Çevre Mühendis.Özel Kon."
        },
        {
         "code": "CBM 547E",
@@ -590,8 +542,8 @@
         "name": "Waste Min.Recycl.&Clean Techn."
        },
        {
-        "code": "CBM 630E",
-        "name": "Valor.of Was./Was.W.w.Bio.App."
+        "code": "CBM 630",
+        "name": "Atık/Atıksuların Biyorafineri Yaklaşımı ile Kıymetlendirilmesi"
        }
       ]
      }
@@ -606,8 +558,8 @@
       ],
       "options": [
        {
-        "code": "CBM 501E",
-        "name": "Physicoch. Proc. and Treatment"
+        "code": "CBM 501",
+        "name": "Fizikokimyasal Proses.&Arıtma"
        },
        {
         "code": "CBM 507",
@@ -642,8 +594,8 @@
         "name": "Yeraltı Suyu Kirlenmesi"
        },
        {
-        "code": "CBM 535E",
-        "name": "Special Topics in Environmental Sciences and Engineering Program"
+        "code": "CBM 535",
+        "name": "Çevre Bil.&Müh.Özel Konu."
        },
        {
         "code": "CBM 534",
@@ -674,8 +626,8 @@
         "name": "Çevre Müh. Membran Prosesler"
        },
        {
-        "code": "CBM 619E",
-        "name": "Adsorp.&Ion Exch.in Env.Engin."
+        "code": "CBM 619",
+        "name": "Adsorp.&Exchan.in Env.Enginn"
        },
        {
         "code": "CBM 628",
@@ -706,8 +658,8 @@
         "name": "Arıtma Çamurlarının Susuzlaşt."
        },
        {
-        "code": "CBM 525E",
-        "name": "Urban Infrastructure and Environmental Planning"
+        "code": "CBM 525",
+        "name": "Kentsel Altyapı ve Çev. Plan."
        },
        {
         "code": "CBM 553",
@@ -734,12 +686,12 @@
         "name": "Su Kimyası"
        },
        {
-        "code": "CBM 545E",
-        "name": "Special Topics in Environmental Engineering"
+        "code": "CBM 545",
+        "name": "Çevre Mühendis.Özel Kon."
        },
        {
-        "code": "CBM 630E",
-        "name": "Valor.of Was./Was.W.w.Bio.App."
+        "code": "CBM 630",
+        "name": "Atık/Atıksuların Biyorafineri Yaklaşımı ile Kıymetlendirilmesi"
        }
       ]
      }
@@ -754,8 +706,8 @@
       ],
       "options": [
        {
-        "code": "CBM 501E",
-        "name": "Physicoch. Proc. and Treatment"
+        "code": "CBM 501",
+        "name": "Fizikokimyasal Proses.&Arıtma"
        },
        {
         "code": "CBM 507",
@@ -790,8 +742,8 @@
         "name": "Yeraltı Suyu Kirlenmesi"
        },
        {
-        "code": "CBM 535E",
-        "name": "Special Topics in Environmental Sciences and Engineering Program"
+        "code": "CBM 535",
+        "name": "Çevre Bil.&Müh.Özel Konu."
        },
        {
         "code": "CBM 534",
@@ -822,8 +774,8 @@
         "name": "Çevre Müh. Membran Prosesler"
        },
        {
-        "code": "CBM 619E",
-        "name": "Adsorp.&Ion Exch.in Env.Engin."
+        "code": "CBM 619",
+        "name": "Adsorp.&Exchan.in Env.Enginn"
        },
        {
         "code": "CBM 628",
@@ -854,8 +806,8 @@
         "name": "Arıtma Çamurlarının Susuzlaşt."
        },
        {
-        "code": "CBM 525E",
-        "name": "Urban Infrastructure and Environmental Planning"
+        "code": "CBM 525",
+        "name": "Kentsel Altyapı ve Çev. Plan."
        },
        {
         "code": "CBM 553",
@@ -882,12 +834,12 @@
         "name": "Su Kimyası"
        },
        {
-        "code": "CBM 545E",
-        "name": "Special Topics in Environmental Engineering"
+        "code": "CBM 545",
+        "name": "Çevre Mühendis.Özel Kon."
        },
        {
-        "code": "CBM 630E",
-        "name": "Valor.of Was./Was.W.w.Bio.App."
+        "code": "CBM 630",
+        "name": "Atık/Atıksuların Biyorafineri Yaklaşımı ile Kıymetlendirilmesi"
        }
       ]
      }
@@ -902,8 +854,8 @@
       ],
       "options": [
        {
-        "code": "CBM 501E",
-        "name": "Physicoch. Proc. and Treatment"
+        "code": "CBM 501",
+        "name": "Fizikokimyasal Proses.&Arıtma"
        },
        {
         "code": "CBM 507",
@@ -938,8 +890,8 @@
         "name": "Yeraltı Suyu Kirlenmesi"
        },
        {
-        "code": "CBM 535E",
-        "name": "Special Topics in Environmental Sciences and Engineering Program"
+        "code": "CBM 535",
+        "name": "Çevre Bil.&Müh.Özel Konu."
        },
        {
         "code": "CBM 534",
@@ -970,8 +922,8 @@
         "name": "Çevre Müh. Membran Prosesler"
        },
        {
-        "code": "CBM 619E",
-        "name": "Adsorp.&Ion Exch.in Env.Engin."
+        "code": "CBM 619",
+        "name": "Adsorp.&Exchan.in Env.Enginn"
        },
        {
         "code": "CBM 628",
@@ -1002,8 +954,8 @@
         "name": "Arıtma Çamurlarının Susuzlaşt."
        },
        {
-        "code": "CBM 525E",
-        "name": "Urban Infrastructure and Environmental Planning"
+        "code": "CBM 525",
+        "name": "Kentsel Altyapı ve Çev. Plan."
        },
        {
         "code": "CBM 553",
@@ -1030,12 +982,12 @@
         "name": "Su Kimyası"
        },
        {
-        "code": "CBM 545E",
-        "name": "Special Topics in Environmental Engineering"
+        "code": "CBM 545",
+        "name": "Çevre Mühendis.Özel Kon."
        },
        {
-        "code": "CBM 630E",
-        "name": "Valor.of Was./Was.W.w.Bio.App."
+        "code": "CBM 630",
+        "name": "Atık/Atıksuların Biyorafineri Yaklaşımı ile Kıymetlendirilmesi"
        }
       ]
      }

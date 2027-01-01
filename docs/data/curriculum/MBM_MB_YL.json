@@ -51,8 +51,8 @@
       ],
       "options": [
        {
-        "code": "KMM 511E",
-        "name": "Engineering Mathematics"
+        "code": "KMM 511",
+        "name": "Mühendislik Matematiği"
        },
        {
         "code": "YAP 501E",
@@ -75,8 +75,8 @@
         "name": "Engineering Mathematics"
        },
        {
-        "code": "MOT 501E",
-        "name": "Engineering Mathematics"
+        "code": "MOT 501",
+        "name": "Mühendislik Matematiği"
        },
        {
         "code": "MIA 501E",
@@ -129,6 +129,14 @@
        {
         "code": "MAM 503E",
         "name": "Structure&Crystallography"
+       },
+       {
+        "code": "MBM 519",
+        "name": "Advanced Characterisation Techniques of Materials"
+       },
+       {
+        "code": "MBM 520",
+        "name": "Malzemelerin Kimyasal ve Elektrokimyasal Davranışları"
        }
       ]
      }
@@ -161,6 +169,14 @@
        {
         "code": "MAM 503E",
         "name": "Structure&Crystallography"
+       },
+       {
+        "code": "MBM 519",
+        "name": "Advanced Characterisation Techniques of Materials"
+       },
+       {
+        "code": "MBM 520",
+        "name": "Malzemelerin Kimyasal ve Elektrokimyasal Davranışları"
        }
       ]
      }
@@ -193,6 +209,14 @@
        {
         "code": "MAM 503E",
         "name": "Structure&Crystallography"
+       },
+       {
+        "code": "MBM 519",
+        "name": "Advanced Characterisation Techniques of Materials"
+       },
+       {
+        "code": "MBM 520",
+        "name": "Malzemelerin Kimyasal ve Elektrokimyasal Davranışları"
        }
       ]
      }

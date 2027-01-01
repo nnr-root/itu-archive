@@ -65,8 +65,8 @@
         "name": "Engineering Mathematics"
        },
        {
-        "code": "GEM 509E",
-        "name": "Mathematical Methods in Eng."
+        "code": "GEM 509",
+        "name": "Mühendislikte Matem.Yöntemler"
        },
        {
         "code": "YAP 501E",
@@ -89,8 +89,8 @@
         "name": "Engineering Mathematics"
        },
        {
-        "code": "MOT 501E",
-        "name": "Engineering Mathematics"
+        "code": "MOT 501",
+        "name": "Mühendislik Matematiği"
        },
        {
         "code": "MIA 501E",
@@ -125,6 +125,10 @@
       ],
       "options": [
        {
+        "code": "DTM 501E",
+        "name": "Advanced Marine Hydrodynamics"
+       },
+       {
         "code": "DTM 518E",
         "name": "Dynamics of Ocean Waves"
        },
@@ -143,6 +147,10 @@
        {
         "code": "DTM 534E",
         "name": "Advan.Anal.of Offshore Struc."
+       },
+       {
+        "code": "DTM 529E",
+        "name": "Offshore Wind Farm Design"
        }
       ]
      }
@@ -157,6 +165,10 @@
       ],
       "options": [
        {
+        "code": "DTM 501E",
+        "name": "Advanced Marine Hydrodynamics"
+       },
+       {
         "code": "DTM 518E",
         "name": "Dynamics of Ocean Waves"
        },
@@ -175,6 +187,10 @@
        {
         "code": "DTM 534E",
         "name": "Advan.Anal.of Offshore Struc."
+       },
+       {
+        "code": "DTM 529E",
+        "name": "Offshore Wind Farm Design"
        }
       ]
      }
@@ -189,6 +205,10 @@
       ],
       "options": [
        {
+        "code": "DTM 501E",
+        "name": "Advanced Marine Hydrodynamics"
+       },
+       {
         "code": "DTM 518E",
         "name": "Dynamics of Ocean Waves"
        },
@@ -207,6 +227,10 @@
        {
         "code": "DTM 534E",
         "name": "Advan.Anal.of Offshore Struc."
+       },
+       {
+        "code": "DTM 529E",
+        "name": "Offshore Wind Farm Design"
        }
       ]
      }

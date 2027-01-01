@@ -278,12 +278,12 @@
         "name": "Discrete Mathematics"
        },
        {
-        "code": "KIM 202E",
-        "name": "Physical Chemistry"
+        "code": "KIM 202",
+        "name": "Fiziksel Kimya"
        },
        {
-        "code": "FIZ 201E",
-        "name": "Modern Physics"
+        "code": "FIZ 201",
+        "name": "Modern Fizik"
        },
        {
         "code": "BIO 301E",
@@ -294,12 +294,12 @@
         "name": "Fundamentals of Biotechnology"
        },
        {
-        "code": "MAL 201E",
-        "name": "Materials Science"
+        "code": "MAL 201",
+        "name": "Malzeme Bilimi"
        },
        {
-        "code": "EHB 235E",
-        "name": "Theory of Complex Functions"
+        "code": "EHB 235",
+        "name": "Kompleks Fonk Teorisi"
        },
        {
         "code": "EHB 227E",
@@ -321,8 +321,8 @@
       ],
       "options": [
        {
-        "code": "ELK 234E",
-        "name": "Thermodynamics &Hydrodynamics"
+        "code": "ELK 234",
+        "name": "Termodinamik ve Hidrodinamik"
        },
        {
         "code": "ELK 336E",
@@ -337,20 +337,20 @@
         "name": "Operations Research"
        },
        {
-        "code": "STA 201E",
-        "name": "Statics"
+        "code": "STA 201",
+        "name": "Statik"
        },
        {
-        "code": "TER 201E",
-        "name": "Thermodynamics"
+        "code": "TER 201",
+        "name": "Termodinamik"
        },
        {
-        "code": "DNK 201E",
-        "name": "Dynamics"
+        "code": "DNK 201",
+        "name": "Dinamik"
        },
        {
-        "code": "EHB 208E",
-        "name": "Data Structures & Programming"
+        "code": "EHB 208",
+        "name": "Veri Yapıları ve Programlama"
        }
       ]
      }
@@ -432,8 +432,8 @@
       ],
       "options": [
        {
-        "code": "ELK 234E",
-        "name": "Thermodynamics &Hydrodynamics"
+        "code": "ELK 234",
+        "name": "Termodinamik ve Hidrodinamik"
        },
        {
         "code": "ELK 336E",
@@ -448,20 +448,20 @@
         "name": "Operations Research"
        },
        {
-        "code": "TER 201E",
-        "name": "Thermodynamics"
+        "code": "TER 201",
+        "name": "Termodinamik"
        },
        {
-        "code": "KON 218E",
-        "name": "Measurement and Sensors"
+        "code": "KON 218",
+        "name": "Ölçme Tekniği ve Algılayıcılar"
        },
        {
-        "code": "DNK 201E",
-        "name": "Dynamics"
+        "code": "DNK 201",
+        "name": "Dinamik"
        },
        {
-        "code": "EHB 208E",
-        "name": "Data Structures & Programming"
+        "code": "EHB 208",
+        "name": "Veri Yapıları ve Programlama"
        }
       ]
      }
@@ -529,16 +529,16 @@
       ],
       "options": [
        {
-        "code": "EHB 315E",
-        "name": "Digital Signal Processing"
+        "code": "EHB 315",
+        "name": "Sayısal İşaret İşleme"
        },
        {
-        "code": "EHB 335E",
-        "name": "Analog Electronic Circuits"
+        "code": "EHB 335",
+        "name": "Analog Elektronik Devreleri"
        },
        {
-        "code": "EHB 337E",
-        "name": "Theory of Electromagnetics II"
+        "code": "EHB 337",
+        "name": "Elektromanyetik Teori-II"
        }
       ]
      }
@@ -553,16 +553,16 @@
       ],
       "options": [
        {
-        "code": "EHB 315E",
-        "name": "Digital Signal Processing"
+        "code": "EHB 315",
+        "name": "Sayısal İşaret İşleme"
        },
        {
-        "code": "EHB 335E",
-        "name": "Analog Electronic Circuits"
+        "code": "EHB 335",
+        "name": "Analog Elektronik Devreleri"
        },
        {
-        "code": "EHB 337E",
-        "name": "Theory of Electromagnetics II"
+        "code": "EHB 337",
+        "name": "Elektromanyetik Teori-II"
        }
       ]
      }
@@ -594,16 +594,16 @@
       ],
       "options": [
        {
-        "code": "EHB 322E",
-        "name": "Digital Electronic Circuits"
+        "code": "EHB 322",
+        "name": "Sayısal Elektronik Devreleri"
        },
        {
-        "code": "EHB 362E",
-        "name": "Microwave Engineering"
+        "code": "EHB 362",
+        "name": "Mikrodalga Mühendisliği"
        },
        {
-        "code": "EHB 308E",
-        "name": "Communication II"
+        "code": "EHB 308",
+        "name": "Haberleşme-II"
        }
       ]
      }
@@ -618,16 +618,16 @@
       ],
       "options": [
        {
-        "code": "EHB 322E",
-        "name": "Digital Electronic Circuits"
+        "code": "EHB 322",
+        "name": "Sayısal Elektronik Devreleri"
        },
        {
-        "code": "EHB 362E",
-        "name": "Microwave Engineering"
+        "code": "EHB 362",
+        "name": "Mikrodalga Mühendisliği"
        },
        {
-        "code": "EHB 308E",
-        "name": "Communication II"
+        "code": "EHB 308",
+        "name": "Haberleşme-II"
        }
       ]
      }
@@ -654,48 +654,48 @@
         "name": "Biomedical Devices"
        },
        {
-        "code": "EHB 440E",
-        "name": "Comp.Aided Devices in Medicine"
+        "code": "EHB 440",
+        "name": "Tıp Alanında Kullanılan Bilgisayar Destekli Düzenler"
        },
        {
-        "code": "EHB 405E",
-        "name": "Analog Integrated Circuits"
+        "code": "EHB 405",
+        "name": "Analog Tümdevreler"
        },
        {
         "code": "EHB 326E",
         "name": "Intr.to Embedded Systems"
        },
        {
-        "code": "EHB 425E",
-        "name": "VLSI Circuit Design II"
+        "code": "EHB 425",
+        "name": "Çok Geniş Ölç.Tümdevre T.II"
        },
        {
         "code": "EHB 465E",
         "name": "Fiberoptic Com. Systems"
        },
        {
-        "code": "EHB 419E",
-        "name": "Digital System Design"
+        "code": "EHB 419",
+        "name": "Sayısal Sistem Tasarımı"
        },
        {
         "code": "EHB 429E",
         "name": "Communication Electronic Circuits"
        },
        {
-        "code": "EHB 456E",
-        "name": "Antennas"
+        "code": "EHB 456",
+        "name": "Antenler"
        },
        {
         "code": "EHB 328E",
         "name": "Machine Learning for Sig.Proc."
        },
        {
-        "code": "EHB 455E",
-        "name": "Microcontroller Based Sys.Des."
+        "code": "EHB 455",
+        "name": "Mikrodenetleyici Tem.Sist.Tas."
        },
        {
-        "code": "MYZ 307E",
-        "name": "Machine Learning for Electrical and Electronics Engineering"
+        "code": "MYZ 307",
+        "name": "Elektrik-Elektronik Mühendisleri için Makine Öğrenmesi"
        }
       ]
      }
@@ -722,20 +722,20 @@
         "name": "Biomedical Devices"
        },
        {
-        "code": "EHB 440E",
-        "name": "Comp.Aided Devices in Medicine"
+        "code": "EHB 440",
+        "name": "Tıp Alanında Kullanılan Bilgisayar Destekli Düzenler"
        },
        {
-        "code": "EHB 405E",
-        "name": "Analog Integrated Circuits"
+        "code": "EHB 405",
+        "name": "Analog Tümdevreler"
        },
        {
         "code": "EHB 326E",
         "name": "Intr.to Embedded Systems"
        },
        {
-        "code": "EHB 425E",
-        "name": "VLSI Circuit Design II"
+        "code": "EHB 425",
+        "name": "Çok Geniş Ölç.Tümdevre T.II"
        },
        {
         "code": "EHB 465E",
@@ -750,16 +750,16 @@
         "name": "Communication Electronic Circuits"
        },
        {
-        "code": "EHB 456E",
-        "name": "Antennas"
+        "code": "EHB 456",
+        "name": "Antenler"
        },
        {
-        "code": "EHB 455E",
-        "name": "Microcontroller Based Sys.Des."
+        "code": "EHB 455",
+        "name": "Mikrodenetleyici Tem.Sist.Tas."
        },
        {
-        "code": "MYZ 307E",
-        "name": "Machine Learning for Electrical and Electronics Engineering"
+        "code": "MYZ 307",
+        "name": "Elektrik-Elektronik Mühendisleri için Makine Öğrenmesi"
        }
       ]
      }
@@ -774,108 +774,108 @@
       ],
       "options": [
        {
-        "code": "SNT 105E",
-        "name": "Film Art"
+        "code": "SNT 105",
+        "name": "Sinema Sanatı"
        },
        {
-        "code": "SNT 101E",
-        "name": "Looking at the Art of Sculpture"
+        "code": "SNT 101",
+        "name": "Heykel Sanatına Bakış"
        },
        {
-        "code": "SNT 106E",
-        "name": "Traditional Turkish Art&Crafts"
+        "code": "SNT 106",
+        "name": "Geleneks. Türk El Sanatları"
        },
        {
-        "code": "SNT 103E",
-        "name": "Drawing"
+        "code": "SNT 103",
+        "name": "Desen"
        },
        {
-        "code": "SNT 108E",
-        "name": "Ceramic"
+        "code": "SNT 108",
+        "name": "Seramik"
        },
        {
         "code": "SNT 109",
         "name": "Kazı Resim (Gravür)"
        },
        {
-        "code": "SNT 114E",
-        "name": "Contemporary Art"
+        "code": "SNT 114",
+        "name": "Günümüz Sanatı"
        },
        {
-        "code": "SNT 119E",
-        "name": "History of Popular Music"
+        "code": "SNT 119",
+        "name": "Popüler Müzik Tarihi"
        },
        {
-        "code": "SNT 226E",
-        "name": "Philosophy of Art"
+        "code": "SNT 226",
+        "name": "Sanat Felsefesi"
        },
        {
-        "code": "SNT 115E",
-        "name": "Modernity and Visual Culture"
+        "code": "SNT 115",
+        "name": "Modernite ve Görsel Kültür"
        },
        {
         "code": "SNT 122",
         "name": "Seramik Sanatı"
        },
        {
-        "code": "SNT 214E",
-        "name": "Performance, Music and Dance"
+        "code": "SNT 214",
+        "name": "Performans, Müzik ve Dans"
        },
        {
         "code": "SNT 227E",
         "name": "Sound and Society"
        },
        {
-        "code": "SNT 112E",
-        "name": "Theater"
+        "code": "SNT 112",
+        "name": "Tiyatro"
        },
        {
-        "code": "SNT 116E",
-        "name": "The Art of Communication"
+        "code": "SNT 116",
+        "name": "İletişim Sanatı"
        },
        {
         "code": "SNT 111",
         "name": "Moda Tasarımı ve Sanat"
        },
        {
-        "code": "SNT 212E",
-        "name": "Art,Culture and Society"
+        "code": "SNT 212",
+        "name": "Sanat,Kültür ve Toplum"
        },
        {
         "code": "SNT 213",
         "name": "Türkiye Müzik Kültürleri"
        },
        {
-        "code": "SNT 104E",
-        "name": "Mythology and Art"
+        "code": "SNT 104",
+        "name": "Mitoloji ve Sanat"
        },
        {
-        "code": "SNT 107E",
-        "name": "Ancient Civilizat.in Anatolia"
+        "code": "SNT 107",
+        "name": "İlkçağ Anadolu Uygarlıkları"
        },
        {
         "code": "SNT 118",
         "name": "Müzik Arkeolojisi"
        },
        {
-        "code": "SNT 123E",
-        "name": "Film Production"
+        "code": "SNT 123",
+        "name": "Film Yapımı"
        },
        {
-        "code": "SNT 113E",
-        "name": "Art and Interpretation"
+        "code": "SNT 113",
+        "name": "Sanat ve Yorum"
        },
        {
-        "code": "SNT 102E",
-        "name": "Photography"
+        "code": "SNT 102",
+        "name": "Fotoğraf"
        },
        {
         "code": "SNT 117E",
         "name": "Jazz Appreciation"
        },
        {
-        "code": "SNT 211E",
-        "name": "Istanbul:Hist.,Art and Society"
+        "code": "SNT 211",
+        "name": "İstanbul:Tarih,Sanat ve Toplum"
        },
        {
         "code": "SNT 215E",
@@ -939,64 +939,64 @@
         "name": "RF Electronics Applications"
        },
        {
-        "code": "EHB 424E",
-        "name": "Ultrasound and Applications in Medicine"
+        "code": "EHB 424",
+        "name": "Ses Ötesi ve Tıp Alanındaki Uygulamaları"
        },
        {
-        "code": "EHB 436E",
-        "name": "Digital System Design Applic."
+        "code": "EHB 436",
+        "name": "Sayısal Sistem Tasarımı Uyg."
        },
        {
-        "code": "EHB 322E",
-        "name": "Digital Electronic Circuits"
+        "code": "EHB 322",
+        "name": "Sayısal Elektronik Devreleri"
        },
        {
         "code": "EHB 426E",
         "name": "Microelectr.Analog Syst.Design"
        },
        {
-        "code": "EHB 315E",
-        "name": "Digital Signal Processing"
+        "code": "EHB 315",
+        "name": "Sayısal İşaret İşleme"
        },
        {
-        "code": "EHB 332E",
-        "name": "Network Synthesis"
+        "code": "EHB 332",
+        "name": "Devre Sentezi"
        },
        {
-        "code": "EHB 481E",
-        "name": "Des.&Applic.of Basic Comm.Sys."
+        "code": "EHB 481",
+        "name": "Temel Hab.Sis. Tas&Uy"
        },
        {
-        "code": "EHB 428E",
-        "name": "Industrial Electronics"
+        "code": "EHB 428",
+        "name": "Endüstriyel Elektronik"
        },
        {
-        "code": "EHB 437E",
-        "name": "Biomedical Devices"
+        "code": "EHB 437",
+        "name": "Biyomedikal Düzenler"
        },
        {
-        "code": "EHB 453E",
-        "name": "Intr.to Mobile Communications"
+        "code": "EHB 453",
+        "name": "Mobil İletişime Giriş"
        },
        {
-        "code": "EHB 405E",
-        "name": "Analog Integrated Circuits"
+        "code": "EHB 405",
+        "name": "Analog Tümdevreler"
        },
        {
-        "code": "EHB 415E",
-        "name": "Data Communications"
+        "code": "EHB 415",
+        "name": "Veri Haberleşmesi"
        },
        {
         "code": "EHB 417E",
         "name": "RF Microelectronics"
        },
        {
-        "code": "EHB 431E",
+        "code": "EHB 431",
         "name": "Design & Appl.Digital Com.Sys."
        },
        {
-        "code": "EHB 433E",
-        "name": "Digital Filters and Systems"
+        "code": "EHB 433",
+        "name": "Sayısal Filtreler&Sistemler"
        },
        {
         "code": "EHB 334E",
@@ -1007,96 +1007,96 @@
         "name": "Intr.to Embedded Systems"
        },
        {
-        "code": "EHB 421E",
-        "name": "Introduction to Medical Electronics"
+        "code": "EHB 421",
+        "name": "Tıp Elektroniğine Giriş"
        },
        {
-        "code": "EHB 464E",
-        "name": "Satellite Communications"
+        "code": "EHB 464",
+        "name": "Uydu Haberleşmesi"
        },
        {
-        "code": "EHB 422E",
-        "name": "The Origin and Sensing Methods of Biological Signals"
+        "code": "EHB 422",
+        "name": "Biyolojik İşar.Ol.&Alg.Yöntem."
        },
        {
-        "code": "EHB 425E",
-        "name": "VLSI Circuit Design II"
+        "code": "EHB 425",
+        "name": "Çok Geniş Ölç.Tümdevre T.II"
        },
        {
-        "code": "EHB 427E",
-        "name": "Microelectronics Technology"
+        "code": "EHB 427",
+        "name": "Mikroelektronik Teknolojisi"
        },
        {
-        "code": "EHB 335E",
-        "name": "Analog Electronic Circuits"
+        "code": "EHB 335",
+        "name": "Analog Elektronik Devreleri"
        },
        {
-        "code": "EHB 362E",
-        "name": "Microwave Engineering"
+        "code": "EHB 362",
+        "name": "Mikrodalga Mühendisliği"
        },
        {
-        "code": "EHB 420E",
-        "name": "Artificial Neural Networks"
+        "code": "EHB 420",
+        "name": "Yapay Sinir Ağları"
        },
        {
         "code": "EHB 465E",
         "name": "Fiberoptic Com. Systems"
        },
        {
-        "code": "EHB 473E",
-        "name": "Microwave and RF Communication"
+        "code": "EHB 473",
+        "name": "Mikrodalga&RF Haberleşmesi"
        },
        {
         "code": "EHB 408E",
         "name": "Wireless Com.Networks"
        },
        {
-        "code": "EHB 419E",
-        "name": "Digital System Design"
+        "code": "EHB 419",
+        "name": "Sayısal Sistem Tasarımı"
        },
        {
         "code": "EHB 429E",
         "name": "Communication Electronic Circuits"
        },
        {
-        "code": "EHB 467E",
-        "name": "Radar Systems"
+        "code": "EHB 467",
+        "name": "Radar Sistemleri"
        },
        {
-        "code": "EHB 458E",
-        "name": "Microwave Measurement Methods and Applications"
+        "code": "EHB 458",
+        "name": "Mikrodalga Ölçme Yöntem ve Uyg"
        },
        {
-        "code": "EHB 468E",
-        "name": "Principles of Electromagnetic Compatibility Measurements"
+        "code": "EHB 468",
+        "name": "Elektroman.Uyum.Ölç. Temelleri"
        },
        {
-        "code": "EHB 466E",
-        "name": "Remote Sensing"
+        "code": "EHB 466",
+        "name": "Uzaktan Algılama"
        },
        {
         "code": "EHB 475E",
         "name": "Digital Speech Processing"
        },
        {
-        "code": "EHB 456E",
-        "name": "Antennas"
+        "code": "EHB 456",
+        "name": "Antenler"
        },
        {
         "code": "EHB 474E",
         "name": "Introduction to Optimization"
        },
        {
-        "code": "EHB 413E",
-        "name": "VLSI Circuit Design I"
+        "code": "EHB 413",
+        "name": "Çok Geniş Ölçekli Tümdevre Tasarımı I"
        },
        {
-        "code": "EHB 442E",
-        "name": "Semiconductor Devices"
+        "code": "EHB 442",
+        "name": "Yarıiletken Elemanlar"
        },
        {
-        "code": "EHB 445E",
-        "name": "Medical Instrumentation,Design and Applications"
+        "code": "EHB 445",
+        "name": "Tıbbi Enstr. Tasarım ve Uyg."
        },
        {
         "code": "EHB 451E",
@@ -1107,44 +1107,44 @@
         "name": "Image Processing Fundamentals"
        },
        {
-        "code": "EHB 477E",
-        "name": "Fundm.of Electrmgn.Compt."
+        "code": "EHB 477",
+        "name": "Elektromanyetik Uyumluluk Teme"
        },
        {
-        "code": "EHB 308E",
-        "name": "Communication II"
+        "code": "EHB 308",
+        "name": "Haberleşme-II"
        },
        {
-        "code": "EHB 337E",
-        "name": "Theory of Electromagnetics II"
+        "code": "EHB 337",
+        "name": "Elektromanyetik Teori-II"
        },
        {
         "code": "EHB 455E",
         "name": "Microcontroller Based Sys.Des."
        },
        {
-        "code": "EHB 461E",
-        "name": "Communication Tech. and Syst."
+        "code": "EHB 461",
+        "name": "Haberleşme Tek. ve Sist."
        },
        {
-        "code": "EHB 354E",
-        "name": "Object Oriented Programming"
+        "code": "EHB 354",
+        "name": "Nesneye Dayalı Programlama"
        },
        {
-        "code": "MTH 401E",
-        "name": "RISC-V Architecture &Processor"
+        "code": "MTH 401",
+        "name": "RlsC-V Mimarisi ve işlemciTasanmı"
        },
        {
         "code": "MTH 403E",
         "name": "Fnc.Safety&PwrtrainAppAutoInd"
        },
        {
-        "code": "MYZ 307E",
-        "name": "Machine Learning for Electrical and Electronics Engineering"
+        "code": "MYZ 307",
+        "name": "Elektrik-Elektronik Mühendisleri için Makine Öğrenmesi"
        },
        {
-        "code": "MTH 406E",
-        "name": "Model-Based Desing and Artifical Intelligence"
+        "code": "MTH 406",
+        "name": "Model Tabanlı Tasarım ve Yapay Zeka"
        }
       ]
      }
@@ -1163,64 +1163,64 @@
         "name": "RF Electronics Applications"
        },
        {
-        "code": "EHB 424E",
-        "name": "Ultrasound and Applications in Medicine"
+        "code": "EHB 424",
+        "name": "Ses Ötesi ve Tıp Alanındaki Uygulamaları"
        },
        {
-        "code": "EHB 436E",
-        "name": "Digital System Design Applic."
+        "code": "EHB 436",
+        "name": "Sayısal Sistem Tasarımı Uyg."
        },
        {
-        "code": "EHB 322E",
-        "name": "Digital Electronic Circuits"
+        "code": "EHB 322",
+        "name": "Sayısal Elektronik Devreleri"
        },
        {
         "code": "EHB 426E",
         "name": "Microelectr.Analog Syst.Design"
        },
        {
-        "code": "EHB 315E",
-        "name": "Digital Signal Processing"
+        "code": "EHB 315",
+        "name": "Sayısal İşaret İşleme"
        },
        {
-        "code": "EHB 332E",
-        "name": "Network Synthesis"
+        "code": "EHB 332",
+        "name": "Devre Sentezi"
        },
        {
-        "code": "EHB 481E",
-        "name": "Des.&Applic.of Basic Comm.Sys."
+        "code": "EHB 481",
+        "name": "Temel Hab.Sis. Tas&Uy"
        },
        {
-        "code": "EHB 428E",
-        "name": "Industrial Electronics"
+        "code": "EHB 428",
+        "name": "Endüstriyel Elektronik"
        },
        {
-        "code": "EHB 437E",
-        "name": "Biomedical Devices"
+        "code": "EHB 437",
+        "name": "Biyomedikal Düzenler"
        },
        {
-        "code": "EHB 453E",
-        "name": "Intr.to Mobile Communications"
+        "code": "EHB 453",
+        "name": "Mobil İletişime Giriş"
        },
        {
-        "code": "EHB 405E",
-        "name": "Analog Integrated Circuits"
+        "code": "EHB 405",
+        "name": "Analog Tümdevreler"
        },
        {
-        "code": "EHB 415E",
-        "name": "Data Communications"
+        "code": "EHB 415",
+        "name": "Veri Haberleşmesi"
        },
        {
         "code": "EHB 417E",
         "name": "RF Microelectronics"
        },
        {
-        "code": "EHB 431E",
+        "code": "EHB 431",
         "name": "Design & Appl.Digital Com.Sys."
        },
        {
-        "code": "EHB 433E",
-        "name": "Digital Filters and Systems"
+        "code": "EHB 433",
+        "name": "Sayısal Filtreler&Sistemler"
        },
        {
         "code": "EHB 334E",
@@ -1231,96 +1231,96 @@
         "name": "Intr.to Embedded Systems"
        },
        {
-        "code": "EHB 421E",
-        "name": "Introduction to Medical Electronics"
+        "code": "EHB 421",
+        "name": "Tıp Elektroniğine Giriş"
        },
        {
-        "code": "EHB 464E",
-        "name": "Satellite Communications"
+        "code": "EHB 464",
+        "name": "Uydu Haberleşmesi"
        },
        {
-        "code": "EHB 422E",
-        "name": "The Origin and Sensing Methods of Biological Signals"
+        "code": "EHB 422",
+        "name": "Biyolojik İşar.Ol.&Alg.Yöntem."
        },
        {
-        "code": "EHB 425E",
-        "name": "VLSI Circuit Design II"
+        "code": "EHB 425",
+        "name": "Çok Geniş Ölç.Tümdevre T.II"
        },
        {
-        "code": "EHB 427E",
-        "name": "Microelectronics Technology"
+        "code": "EHB 427",
+        "name": "Mikroelektronik Teknolojisi"
        },
        {
-        "code": "EHB 335E",
-        "name": "Analog Electronic Circuits"
+        "code": "EHB 335",
+        "name": "Analog Elektronik Devreleri"
        },
        {
-        "code": "EHB 362E",
-        "name": "Microwave Engineering"
+        "code": "EHB 362",
+        "name": "Mikrodalga Mühendisliği"
        },
        {
-        "code": "EHB 420E",
-        "name": "Artificial Neural Networks"
+        "code": "EHB 420",
+        "name": "Yapay Sinir Ağları"
        },
        {
         "code": "EHB 465E",
         "name": "Fiberoptic Com. Systems"
        },
        {
-        "code": "EHB 473E",
-        "name": "Microwave and RF Communication"
+        "code": "EHB 473",
+        "name": "Mikrodalga&RF Haberleşmesi"
        },
        {
         "code": "EHB 408E",
         "name": "Wireless Com.Networks"
        },
        {
-        "code": "EHB 419E",
-        "name": "Digital System Design"
+        "code": "EHB 419",
+        "name": "Sayısal Sistem Tasarımı"
        },
        {
         "code": "EHB 429E",
         "name": "Communication Electronic Circuits"
        },
        {
-        "code": "EHB 467E",
-        "name": "Radar Systems"
+        "code": "EHB 467",
+        "name": "Radar Sistemleri"
        },
        {
-        "code": "EHB 458E",
-        "name": "Microwave Measurement Methods and Applications"
+        "code": "EHB 458",
+        "name": "Mikrodalga Ölçme Yöntem ve Uyg"
        },
        {
-        "code": "EHB 468E",
-        "name": "Principles of Electromagnetic Compatibility Measurements"
+        "code": "EHB 468",
+        "name": "Elektroman.Uyum.Ölç. Temelleri"
        },
        {
-        "code": "EHB 466E",
-        "name": "Remote Sensing"
+        "code": "EHB 466",
+        "name": "Uzaktan Algılama"
        },
        {
         "code": "EHB 475E",
         "name": "Digital Speech Processing"
        },
        {
-        "code": "EHB 456E",
-        "name": "Antennas"
+        "code": "EHB 456",
+        "name": "Antenler"
        },
        {
         "code": "EHB 474E",
         "name": "Introduction to Optimization"
        },
        {
-        "code": "EHB 413E",
-        "name": "VLSI Circuit Design I"
+        "code": "EHB 413",
+        "name": "Çok Geniş Ölçekli Tümdevre Tasarımı I"
        },
        {
-        "code": "EHB 442E",
-        "name": "Semiconductor Devices"
+        "code": "EHB 442",
+        "name": "Yarıiletken Elemanlar"
        },
        {
-        "code": "EHB 445E",
-        "name": "Medical Instrumentation,Design and Applications"
+        "code": "EHB 445",
+        "name": "Tıbbi Enstr. Tasarım ve Uyg."
        },
        {
         "code": "EHB 451E",
@@ -1331,44 +1331,44 @@
         "name": "Image Processing Fundamentals"
        },
        {
-        "code": "EHB 477E",
-        "name": "Fundm.of Electrmgn.Compt."
+        "code": "EHB 477",
+        "name": "Elektromanyetik Uyumluluk Teme"
        },
        {
-        "code": "EHB 308E",
-        "name": "Communication II"
+        "code": "EHB 308",
+        "name": "Haberleşme-II"
        },
        {
-        "code": "EHB 337E",
-        "name": "Theory of Electromagnetics II"
+        "code": "EHB 337",
+        "name": "Elektromanyetik Teori-II"
        },
        {
-        "code": "EHB 455E",
-        "name": "Microcontroller Based Sys.Des."
+        "code": "EHB 455",
+        "name": "Mikrodenetleyici Tem.Sist.Tas."
        },
        {
-        "code": "EHB 461E",
-        "name": "Communication Tech. and Syst."
+        "code": "EHB 461",
+        "name": "Haberleşme Tek. ve Sist."
        },
        {
-        "code": "EHB 354E",
-        "name": "Object Oriented Programming"
+        "code": "EHB 354",
+        "name": "Nesneye Dayalı Programlama"
        },
        {
-        "code": "MTH 401E",
-        "name": "RISC-V Architecture &Processor"
+        "code": "MTH 401",
+        "name": "RlsC-V Mimarisi ve işlemciTasanmı"
        },
        {
         "code": "MTH 403E",
         "name": "Fnc.Safety&PwrtrainAppAutoInd"
        },
        {
-        "code": "MYZ 307E",
-        "name": "Machine Learning for Electrical and Electronics Engineering"
+        "code": "MYZ 307",
+        "name": "Elektrik-Elektronik Mühendisleri için Makine Öğrenmesi"
        },
        {
-        "code": "MTH 406E",
-        "name": "Model-Based Desing and Artifical Intelligence"
+        "code": "MTH 406",
+        "name": "Model Tabanlı Tasarım ve Yapay Zeka"
        }
       ]
      }
@@ -1383,16 +1383,16 @@
       ],
       "options": [
        {
-        "code": "ELK 313E",
-        "name": "Power Transmission Lines"
+        "code": "ELK 313",
+        "name": "Enerji İletim Hatları"
        },
        {
-        "code": "ELK 331E",
-        "name": "Power Electronic Circuits"
+        "code": "ELK 331",
+        "name": "Güç Elektroniği Devreleri"
        },
        {
-        "code": "ELK 343E",
-        "name": "Electromech. Energy Conversion"
+        "code": "ELK 343",
+        "name": "Elektromekanik Enerji Dönüşümü"
        },
        {
         "code": "KON 324E",
@@ -1415,56 +1415,56 @@
         "name": "RF Electronics Applications"
        },
        {
-        "code": "EHB 424E",
-        "name": "Ultrasound and Applications in Medicine"
+        "code": "EHB 424",
+        "name": "Ses Ötesi ve Tıp Alanındaki Uygulamaları"
        },
        {
-        "code": "EHB 436E",
-        "name": "Digital System Design Applic."
+        "code": "EHB 436",
+        "name": "Sayısal Sistem Tasarımı Uyg."
        },
        {
         "code": "EHB 426E",
         "name": "Microelectr.Analog Syst.Design"
        },
        {
-        "code": "EHB 332E",
-        "name": "Network Synthesis"
+        "code": "EHB 332",
+        "name": "Devre Sentezi"
        },
        {
-        "code": "EHB 481E",
-        "name": "Des.&Applic.of Basic Comm.Sys."
+        "code": "EHB 481",
+        "name": "Temel Hab.Sis. Tas&Uy"
        },
        {
-        "code": "EHB 428E",
-        "name": "Industrial Electronics"
+        "code": "EHB 428",
+        "name": "Endüstriyel Elektronik"
        },
        {
-        "code": "EHB 437E",
-        "name": "Biomedical Devices"
+        "code": "EHB 437",
+        "name": "Biyomedikal Düzenler"
        },
        {
-        "code": "EHB 453E",
-        "name": "Intr.to Mobile Communications"
+        "code": "EHB 453",
+        "name": "Mobil İletişime Giriş"
        },
        {
-        "code": "EHB 405E",
-        "name": "Analog Integrated Circuits"
+        "code": "EHB 405",
+        "name": "Analog Tümdevreler"
        },
        {
-        "code": "EHB 415E",
-        "name": "Data Communications"
+        "code": "EHB 415",
+        "name": "Veri Haberleşmesi"
        },
        {
         "code": "EHB 417E",
         "name": "RF Microelectronics"
        },
        {
-        "code": "EHB 431E",
+        "code": "EHB 431",
         "name": "Design & Appl.Digital Com.Sys."
        },
        {
-        "code": "EHB 433E",
-        "name": "Digital Filters and Systems"
+        "code": "EHB 433",
+        "name": "Sayısal Filtreler&Sistemler"
        },
        {
         "code": "EHB 334E",
@@ -1475,88 +1475,88 @@
         "name": "Intr.to Embedded Systems"
        },
        {
-        "code": "EHB 421E",
-        "name": "Introduction to Medical Electronics"
+        "code": "EHB 421",
+        "name": "Tıp Elektroniğine Giriş"
        },
        {
-        "code": "EHB 464E",
-        "name": "Satellite Communications"
+        "code": "EHB 464",
+        "name": "Uydu Haberleşmesi"
        },
        {
-        "code": "EHB 422E",
-        "name": "The Origin and Sensing Methods of Biological Signals"
+        "code": "EHB 422",
+        "name": "Biyolojik İşar.Ol.&Alg.Yöntem."
        },
        {
-        "code": "EHB 425E",
-        "name": "VLSI Circuit Design II"
+        "code": "EHB 425",
+        "name": "Çok Geniş Ölç.Tümdevre T.II"
        },
        {
-        "code": "EHB 427E",
-        "name": "Microelectronics Technology"
+        "code": "EHB 427",
+        "name": "Mikroelektronik Teknolojisi"
        },
        {
-        "code": "EHB 420E",
-        "name": "Artificial Neural Networks"
+        "code": "EHB 420",
+        "name": "Yapay Sinir Ağları"
        },
        {
         "code": "EHB 465E",
         "name": "Fiberoptic Com. Systems"
        },
        {
-        "code": "EHB 473E",
-        "name": "Microwave and RF Communication"
+        "code": "EHB 473",
+        "name": "Mikrodalga&RF Haberleşmesi"
        },
        {
         "code": "EHB 408E",
         "name": "Wireless Com.Networks"
        },
        {
-        "code": "EHB 419E",
-        "name": "Digital System Design"
+        "code": "EHB 419",
+        "name": "Sayısal Sistem Tasarımı"
        },
        {
         "code": "EHB 429E",
         "name": "Communication Electronic Circuits"
        },
        {
-        "code": "EHB 467E",
-        "name": "Radar Systems"
+        "code": "EHB 467",
+        "name": "Radar Sistemleri"
        },
        {
-        "code": "EHB 458E",
-        "name": "Microwave Measurement Methods and Applications"
+        "code": "EHB 458",
+        "name": "Mikrodalga Ölçme Yöntem ve Uyg"
        },
        {
-        "code": "EHB 468E",
-        "name": "Principles of Electromagnetic Compatibility Measurements"
+        "code": "EHB 468",
+        "name": "Elektroman.Uyum.Ölç. Temelleri"
        },
        {
-        "code": "EHB 466E",
-        "name": "Remote Sensing"
+        "code": "EHB 466",
+        "name": "Uzaktan Algılama"
        },
        {
         "code": "EHB 475E",
         "name": "Digital Speech Processing"
        },
        {
-        "code": "EHB 456E",
-        "name": "Antennas"
+        "code": "EHB 456",
+        "name": "Antenler"
        },
        {
         "code": "EHB 474E",
         "name": "Introduction to Optimization"
        },
        {
-        "code": "EHB 413E",
-        "name": "VLSI Circuit Design I"
+        "code": "EHB 413",
+        "name": "Çok Geniş Ölçekli Tümdevre Tasarımı I"
        },
        {
-        "code": "EHB 442E",
-        "name": "Semiconductor Devices"
+        "code": "EHB 442",
+        "name": "Yarıiletken Elemanlar"
        },
        {
-        "code": "EHB 445E",
-        "name": "Medical Instrumentation,Design and Applications"
+        "code": "EHB 445",
+        "name": "Tıbbi Enstr. Tasarım ve Uyg."
        },
        {
         "code": "EHB 451E",
@@ -1567,8 +1567,8 @@
         "name": "Image Processing Fundamentals"
        },
        {
-        "code": "EHB 477E",
-        "name": "Fundm.of Electrmgn.Compt."
+        "code": "EHB 477",
+        "name": "Elektromanyetik Uyumluluk Teme"
        },
        {
         "code": "KON 414E",
@@ -1579,16 +1579,16 @@
         "name": "Microcontroller Based Sys.Des."
        },
        {
-        "code": "EHB 461E",
-        "name": "Communication Tech. and Syst."
+        "code": "EHB 461",
+        "name": "Haberleşme Tek. ve Sist."
        },
        {
-        "code": "EHB 354E",
-        "name": "Object Oriented Programming"
+        "code": "EHB 354",
+        "name": "Nesneye Dayalı Programlama"
        },
        {
-        "code": "MYZ 307E",
-        "name": "Machine Learning for Electrical and Electronics Engineering"
+        "code": "MYZ 307",
+        "name": "Elektrik-Elektronik Mühendisleri için Makine Öğrenmesi"
        }
       ]
      }
@@ -1652,8 +1652,8 @@
         "name": "Poetry"
        },
        {
-        "code": "HUK 214E",
-        "name": "Protection of Technological Innovations"
+        "code": "HUK 214",
+        "name": "Teknolojik Yeniliklerin Korun."
        },
        {
         "code": "HUK 216",
@@ -1672,28 +1672,28 @@
         "name": "Psychology"
        },
        {
-        "code": "HUK 213E",
-        "name": "Occupational Safety and Health Law"
+        "code": "HUK 213",
+        "name": "İş Sağlığı ve Güvenliği Hukuku"
        },
        {
         "code": "ITB 011",
         "name": "Bilgi Kuramları"
        },
        {
-        "code": "ITB 012E",
-        "name": "The Administrative Structure of Turkish Republic"
+        "code": "ITB 012",
+        "name": "TC'nin Yönetim Yapısı"
        },
        {
         "code": "ITB 037E",
         "name": "Knowledge, Language & Logic"
        },
        {
-        "code": "ITB 087E",
-        "name": "Media and Society"
+        "code": "ITB 087",
+        "name": "Medya ve Toplum"
        },
        {
-        "code": "ITB 094E",
-        "name": "International.Rel.and Globali."
+        "code": "ITB 094",
+        "name": "Uluslararası İlişkilerve Küreselleşme"
        },
        {
         "code": "ING 103A",
@@ -1724,24 +1724,24 @@
         "name": "AR-GE Hukuku"
        },
        {
-        "code": "HUK 218E",
-        "name": "Commercial Law"
+        "code": "HUK 218",
+        "name": "Ticaret Hukuku"
        },
        {
-        "code": "ITB 020E",
-        "name": "Formations of Modernity"
+        "code": "ITB 020",
+        "name": "Modernitenin Oluşumu"
        },
        {
         "code": "ITB 026",
         "name": "Türkiye'de MdnTarihi & Sys Akm"
        },
        {
-        "code": "ITB 086E",
-        "name": "The Infrastructure of the Ottoman Empire"
+        "code": "ITB 086",
+        "name": "Osm İmparatorluğu'nda Altyapı"
        },
        {
-        "code": "ITB 151E",
-        "name": "Human Resources and Management"
+        "code": "ITB 151",
+        "name": "İnsan Kaynakları Yönetimi"
        },
        {
         "code": "ITB 157",
@@ -1760,36 +1760,36 @@
         "name": "Art,Culture and Society"
        },
        {
-        "code": "ITB 228E",
-        "name": "Gender Studies"
+        "code": "ITB 228",
+        "name": "Toplumsal Cinsiyet Çalışmaları"
        },
        {
         "code": "ITB 085",
         "name": "Sinema Tarihi ve Estetiği"
        },
        {
-        "code": "ITB 206E",
-        "name": "Issues in World Politics"
+        "code": "ITB 206",
+        "name": "Dünya Politikasında Meseleler"
        },
        {
-        "code": "ITB 207E",
-        "name": "Ottoman History"
+        "code": "ITB 207",
+        "name": "Osmanlı Tarihi"
        },
        {
-        "code": "ITB 209E",
-        "name": "Türkiye in World Affairs"
+        "code": "ITB 209",
+        "name": "Türkiye ve Dünya"
        },
        {
-        "code": "ITB 217E",
-        "name": "Engineering Ethics"
+        "code": "ITB 217",
+        "name": "Mühendislik Etiği"
        },
        {
         "code": "ITB 233E",
         "name": "Anthropology"
        },
        {
-        "code": "ITB 142E",
-        "name": "Applied Ethics"
+        "code": "ITB 142",
+        "name": "Uygulamalı Etik"
        },
        {
         "code": "ITB 168E",
@@ -1804,24 +1804,24 @@
         "name": "Democracy&Modern Media:Int.Per"
        },
        {
-        "code": "ITB 203E",
-        "name": "Sociology"
+        "code": "ITB 203",
+        "name": "Sosyoloji"
        },
        {
-        "code": "ITB 210E",
+        "code": "ITB 210",
         "name": "City,Environment & Society"
        },
        {
-        "code": "ITB 231E",
-        "name": "Volunteering Studies"
+        "code": "ITB 231",
+        "name": "Gönüllülük Çalışmaları"
        },
        {
-        "code": "ITB 213E",
-        "name": "Toplics in Literature and Society"
+        "code": "ITB 213",
+        "name": "Edebiyat ve Toplum"
        },
        {
-        "code": "ITB 219E",
-        "name": "Ethics"
+        "code": "ITB 219",
+        "name": "Etik"
        },
        {
         "code": "ING 103I",
@@ -1832,36 +1832,36 @@
         "name": "The Historian in the Cinema"
        },
        {
-        "code": "ITB 179E",
-        "name": "Literatures of Intimate Separacies:Vizyones,Seyfettin,Armen"
+        "code": "ITB 179",
+        "name": "İçiçe Ayr.Ede.:Vizyone,Seyf.,A"
        },
        {
-        "code": "ITB 202E",
-        "name": "World History"
+        "code": "ITB 202",
+        "name": "Dünya Tarihi"
        },
        {
         "code": "ITB 211E",
         "name": "Istanbul:Hist.,Art and Society"
        },
        {
-        "code": "ITB 214E",
-        "name": "The Modern Middle East"
+        "code": "ITB 214",
+        "name": "Modern Ortadoğu"
        },
        {
-        "code": "ITB 215E",
-        "name": "Topics in Hist.and Society"
+        "code": "ITB 215",
+        "name": "Tarih ve Toplum"
        },
        {
         "code": "ITB 075",
         "name": "Seçmeli Fransızca"
        },
        {
-        "code": "ITB 218E",
-        "name": "History of Science&Technology"
+        "code": "ITB 218",
+        "name": "Bilim ve Teknoloji Tarihi"
        },
        {
-        "code": "ITB 222E",
-        "name": "City and Society"
+        "code": "ITB 222",
+        "name": "Kent ve Toplum"
        },
        {
         "code": "ITB 224E",
@@ -1880,8 +1880,8 @@
         "name": "Science,Technology and Society"
        },
        {
-        "code": "ITB 201E",
-        "name": "Introduction to Humanities & Social Sciences"
+        "code": "ITB 201",
+        "name": "İnsan ve Topl. Bilim. Giriş"
        },
        {
         "code": "ITB 205E",
@@ -1896,8 +1896,8 @@
         "name": "Modern Türkiye'nin Temelleri"
        },
        {
-        "code": "ITB 143E",
-        "name": "Durrel and Said : Orientalism Practiced and Theorized"
+        "code": "ITB 143",
+        "name": "Durrel ve Said:Oryanta.Uyg ve"
        },
        {
         "code": "ITB 167E",
@@ -1912,32 +1912,32 @@
         "name": "19.yy İstanbul'unda Tic. ve Mi"
        },
        {
-        "code": "ITB 204E",
-        "name": "Political Science"
+        "code": "ITB 204",
+        "name": "Siyaset Bilimi"
        },
        {
-        "code": "ITB 208E",
-        "name": "Formations of Modern Türkiye"
+        "code": "ITB 208",
+        "name": "Modern Türkiye'nin Oluşumu"
        },
        {
-        "code": "ITB 216E",
-        "name": "Economy and Society"
+        "code": "ITB 216",
+        "name": "Ekonomi ve Toplum"
        },
        {
-        "code": "ITB 220E",
-        "name": "Psychology"
+        "code": "ITB 220",
+        "name": "Psikoloji"
        },
        {
-        "code": "ITB 221E",
-        "name": "Anatolian Archaeology"
+        "code": "ITB 221",
+        "name": "Anadolu Arkeolojisi"
        },
        {
-        "code": "JPN Japonca",
-        "name": "I"
+        "code": "JPN 101",
+        "name": "Japonca I"
        },
        {
-        "code": "JPN Japonca",
-        "name": "III"
+        "code": "JPN 201",
+        "name": "Japonca III"
        },
        {
         "code": "BEB 121",
@@ -1948,132 +1948,132 @@
         "name": "Spor ve Temel Bilimler"
        },
        {
-        "code": "JPN Japonca",
-        "name": "IV"
+        "code": "JPN 202",
+        "name": "Japonca IV"
        },
        {
-        "code": "JPN Japonca",
-        "name": "II"
+        "code": "JPN 102",
+        "name": "Japonca II"
        },
        {
-        "code": "ALM Almanca",
-        "name": "IV"
+        "code": "ALM 202",
+        "name": "Almanca IV"
        },
        {
-        "code": "FRA Fransızca",
-        "name": "VI"
+        "code": "FRA 302",
+        "name": "Fransızca VI"
        },
        {
-        "code": "ALM Almanca",
-        "name": "I"
+        "code": "ALM 101",
+        "name": "Almanca I"
        },
        {
-        "code": "ALM Almanca",
-        "name": "II"
+        "code": "ALM 102",
+        "name": "Almanca II"
        },
        {
-        "code": "ALM Almanca",
-        "name": "VI"
+        "code": "ALM 302",
+        "name": "Almanca VI"
        },
        {
-        "code": "ISP İspanyolca",
-        "name": "II"
+        "code": "ISP 102",
+        "name": "İspanyolca II"
        },
        {
-        "code": "FRA Fransızca",
-        "name": "I"
+        "code": "FRA 101",
+        "name": "Fransızca I"
        },
        {
-        "code": "FRA Fransızca",
-        "name": "V"
+        "code": "FRA 301",
+        "name": "Fransızca V"
        },
        {
-        "code": "ALM Almanca",
-        "name": "III"
+        "code": "ALM 201",
+        "name": "Almanca III"
        },
        {
-        "code": "FRA Fransızca",
-        "name": "II"
+        "code": "FRA 102",
+        "name": "Fransızca II"
        },
        {
-        "code": "FRA Fransızca",
-        "name": "III"
+        "code": "FRA 201",
+        "name": "Fransızca III"
        },
        {
-        "code": "ALM Almanca",
-        "name": "V"
+        "code": "ALM 301",
+        "name": "Almanca V"
        },
        {
-        "code": "ISP İspanyolca",
-        "name": "III"
+        "code": "ISP 201",
+        "name": "İspanyolca III"
        },
        {
-        "code": "ISP İspanyolca",
-        "name": "IV"
+        "code": "ISP 202",
+        "name": "İspanyolca IV"
        },
        {
-        "code": "FRA Fransızca",
-        "name": "IV"
+        "code": "FRA 202",
+        "name": "Fransızca IV"
        },
        {
-        "code": "ISP İspanyolca",
-        "name": "VI"
+        "code": "ISP 302",
+        "name": "İspanyolca VI"
        },
        {
-        "code": "ISP İspanyolca",
-        "name": "V"
+        "code": "ISP 301",
+        "name": "İspanyolca V"
        },
        {
-        "code": "RUS Rusça",
-        "name": "III"
+        "code": "RUS 201",
+        "name": "Rusça III"
        },
        {
-        "code": "RUS Rusça",
-        "name": "I"
+        "code": "RUS 101",
+        "name": "Rusça I"
        },
        {
-        "code": "ITA İtalyanca",
-        "name": "III"
+        "code": "ITA 201",
+        "name": "İtalyanca III"
        },
        {
-        "code": "ITA İtalyanca",
-        "name": "V"
+        "code": "ITA 301",
+        "name": "İtalyanca V"
        },
        {
-        "code": "CIN Çince",
-        "name": "II"
+        "code": "CIN 102",
+        "name": "Çince II"
        },
        {
-        "code": "RUS Rusça",
-        "name": "II"
+        "code": "RUS 102",
+        "name": "Rusça II"
        },
        {
-        "code": "CIN Çince",
-        "name": "I"
+        "code": "CIN 101",
+        "name": "Çince I"
        },
        {
-        "code": "ITA İtalyanca",
-        "name": "II"
+        "code": "ITA 102",
+        "name": "İtalyanca II"
        },
        {
-        "code": "ITA İtalyanca",
-        "name": "I"
+        "code": "ITA 101",
+        "name": "İtalyanca I"
        },
        {
-        "code": "ITA İtalyanca",
-        "name": "IV"
+        "code": "ITA 202",
+        "name": "İtalyanca IV"
        },
        {
-        "code": "ALM Almanca",
-        "name": "VII"
+        "code": "ALM 401",
+        "name": "Almanca VII"
        },
        {
-        "code": "ISP İspanyolca",
-        "name": "I"
+        "code": "ISP 101",
+        "name": "İspanyolca I"
        },
        {
-        "code": "CIN Çince",
-        "name": "III"
+        "code": "CIN 201",
+        "name": "Çince III"
        },
        {
         "code": "ARB 101",
@@ -2088,12 +2088,12 @@
         "name": "Intercultural Citizenship Education"
        },
        {
-        "code": "ITB 235E",
-        "name": "Türkiye and EuropeanUnion"
+        "code": "ITB 235",
+        "name": "Türkiye ve Avrupa Birliği"
        },
        {
-        "code": "RUS Rusça",
-        "name": "IV"
+        "code": "RUS 202",
+        "name": "Rusça IV"
        },
        {
         "code": "ING 103DD",
@@ -2104,12 +2104,12 @@
         "name": "Türk Müziği Tarihi"
        },
        {
-        "code": "KOR Korece",
-        "name": "I"
+        "code": "KOR 101",
+        "name": "Korece I"
        },
        {
-        "code": "KOR Korece",
-        "name": "II"
+        "code": "KOR 102",
+        "name": "Korece II"
        }
       ]
      }
@@ -2128,64 +2128,64 @@
         "name": "RF Electronics Applications"
        },
        {
-        "code": "EHB 424E",
-        "name": "Ultrasound and Applications in Medicine"
+        "code": "EHB 424",
+        "name": "Ses Ötesi ve Tıp Alanındaki Uygulamaları"
        },
        {
-        "code": "EHB 436E",
-        "name": "Digital System Design Applic."
+        "code": "EHB 436",
+        "name": "Sayısal Sistem Tasarımı Uyg."
        },
        {
-        "code": "EHB 322E",
-        "name": "Digital Electronic Circuits"
+        "code": "EHB 322",
+        "name": "Sayısal Elektronik Devreleri"
        },
        {
         "code": "EHB 426E",
         "name": "Microelectr.Analog Syst.Design"
        },
        {
-        "code": "EHB 315E",
-        "name": "Digital Signal Processing"
+        "code": "EHB 315",
+        "name": "Sayısal İşaret İşleme"
        },
        {
-        "code": "EHB 332E",
-        "name": "Network Synthesis"
+        "code": "EHB 332",
+        "name": "Devre Sentezi"
        },
        {
-        "code": "EHB 481E",
-        "name": "Des.&Applic.of Basic Comm.Sys."
+        "code": "EHB 481",
+        "name": "Temel Hab.Sis. Tas&Uy"
        },
        {
-        "code": "EHB 428E",
-        "name": "Industrial Electronics"
+        "code": "EHB 428",
+        "name": "Endüstriyel Elektronik"
        },
        {
-        "code": "EHB 437E",
-        "name": "Biomedical Devices"
+        "code": "EHB 437",
+        "name": "Biyomedikal Düzenler"
        },
        {
-        "code": "EHB 453E",
-        "name": "Intr.to Mobile Communications"
+        "code": "EHB 453",
+        "name": "Mobil İletişime Giriş"
        },
        {
-        "code": "EHB 405E",
-        "name": "Analog Integrated Circuits"
+        "code": "EHB 405",
+        "name": "Analog Tümdevreler"
        },
        {
-        "code": "EHB 415E",
-        "name": "Data Communications"
+        "code": "EHB 415",
+        "name": "Veri Haberleşmesi"
        },
        {
         "code": "EHB 417E",
         "name": "RF Microelectronics"
        },
        {
-        "code": "EHB 431E",
+        "code": "EHB 431",
         "name": "Design & Appl.Digital Com.Sys."
        },
        {
-        "code": "EHB 433E",
-        "name": "Digital Filters and Systems"
+        "code": "EHB 433",
+        "name": "Sayısal Filtreler&Sistemler"
        },
        {
         "code": "EHB 334E",
@@ -2196,36 +2196,36 @@
         "name": "Intr.to Embedded Systems"
        },
        {
-        "code": "EHB 421E",
-        "name": "Introduction to Medical Electronics"
+        "code": "EHB 421",
+        "name": "Tıp Elektroniğine Giriş"
        },
        {
-        "code": "EHB 464E",
-        "name": "Satellite Communications"
+        "code": "EHB 464",
+        "name": "Uydu Haberleşmesi"
        },
        {
-        "code": "EHB 422E",
-        "name": "The Origin and Sensing Methods of Biological Signals"
+        "code": "EHB 422",
+        "name": "Biyolojik İşar.Ol.&Alg.Yöntem."
        },
        {
-        "code": "EHB 425E",
-        "name": "VLSI Circuit Design II"
+        "code": "EHB 425",
+        "name": "Çok Geniş Ölç.Tümdevre T.II"
        },
        {
-        "code": "EHB 427E",
-        "name": "Microelectronics Technology"
+        "code": "EHB 427",
+        "name": "Mikroelektronik Teknolojisi"
        },
        {
-        "code": "EHB 335E",
-        "name": "Analog Electronic Circuits"
+        "code": "EHB 335",
+        "name": "Analog Elektronik Devreleri"
        },
        {
-        "code": "EHB 362E",
-        "name": "Microwave Engineering"
+        "code": "EHB 362",
+        "name": "Mikrodalga Mühendisliği"
        },
        {
-        "code": "EHB 420E",
-        "name": "Artificial Neural Networks"
+        "code": "EHB 420",
+        "name": "Yapay Sinir Ağları"
        },
        {
         "code": "EHB 465E",
@@ -2240,52 +2240,52 @@
         "name": "Wireless Com.Networks"
        },
        {
-        "code": "EHB 419E",
-        "name": "Digital System Design"
+        "code": "EHB 419",
+        "name": "Sayısal Sistem Tasarımı"
        },
        {
         "code": "EHB 429E",
         "name": "Communication Electronic Circuits"
        },
        {
-        "code": "EHB 467E",
-        "name": "Radar Systems"
+        "code": "EHB 467",
+        "name": "Radar Sistemleri"
        },
        {
-        "code": "EHB 458E",
-        "name": "Microwave Measurement Methods and Applications"
+        "code": "EHB 458",
+        "name": "Mikrodalga Ölçme Yöntem ve Uyg"
        },
        {
-        "code": "EHB 468E",
-        "name": "Principles of Electromagnetic Compatibility Measurements"
+        "code": "EHB 468",
+        "name": "Elektroman.Uyum.Ölç. Temelleri"
        },
        {
-        "code": "EHB 466E",
-        "name": "Remote Sensing"
+        "code": "EHB 466",
+        "name": "Uzaktan Algılama"
        },
        {
         "code": "EHB 475E",
         "name": "Digital Speech Processing"
        },
        {
-        "code": "EHB 456E",
-        "name": "Antennas"
+        "code": "EHB 456",
+        "name": "Antenler"
        },
        {
         "code": "EHB 474E",
         "name": "Introduction to Optimization"
        },
        {
-        "code": "EHB 413E",
-        "name": "VLSI Circuit Design I"
+        "code": "EHB 413",
+        "name": "Çok Geniş Ölçekli Tümdevre Tasarımı I"
        },
        {
-        "code": "EHB 442E",
-        "name": "Semiconductor Devices"
+        "code": "EHB 442",
+        "name": "Yarıiletken Elemanlar"
        },
        {
-        "code": "EHB 445E",
-        "name": "Medical Instrumentation,Design and Applications"
+        "code": "EHB 445",
+        "name": "Tıbbi Enstr. Tasarım ve Uyg."
        },
        {
         "code": "EHB 451E",
@@ -2296,44 +2296,44 @@
         "name": "Image Processing Fundamentals"
        },
        {
-        "code": "EHB 477E",
-        "name": "Fundm.of Electrmgn.Compt."
+        "code": "EHB 477",
+        "name": "Elektromanyetik Uyumluluk Teme"
        },
        {
-        "code": "EHB 308E",
-        "name": "Communication II"
+        "code": "EHB 308",
+        "name": "Haberleşme-II"
        },
        {
-        "code": "EHB 337E",
-        "name": "Theory of Electromagnetics II"
+        "code": "EHB 337",
+        "name": "Elektromanyetik Teori-II"
        },
        {
-        "code": "EHB 455E",
-        "name": "Microcontroller Based Sys.Des."
+        "code": "EHB 455",
+        "name": "Mikrodenetleyici Tem.Sist.Tas."
        },
        {
-        "code": "EHB 461E",
-        "name": "Communication Tech. and Syst."
+        "code": "EHB 461",
+        "name": "Haberleşme Tek. ve Sist."
        },
        {
-        "code": "EHB 354E",
-        "name": "Object Oriented Programming"
+        "code": "EHB 354",
+        "name": "Nesneye Dayalı Programlama"
        },
        {
-        "code": "MTH 401E",
-        "name": "RISC-V Architecture &Processor"
+        "code": "MTH 401",
+        "name": "RlsC-V Mimarisi ve işlemciTasanmı"
        },
        {
         "code": "MTH 403E",
         "name": "Fnc.Safety&PwrtrainAppAutoInd"
        },
        {
-        "code": "MYZ 307E",
-        "name": "Machine Learning for Electrical and Electronics Engineering"
+        "code": "MYZ 307",
+        "name": "Elektrik-Elektronik Mühendisleri için Makine Öğrenmesi"
        },
        {
-        "code": "MTH 406E",
-        "name": "Model-Based Desing and Artifical Intelligence"
+        "code": "MTH 406",
+        "name": "Model Tabanlı Tasarım ve Yapay Zeka"
        }
       ]
      }
@@ -2348,20 +2348,20 @@
       ],
       "options": [
        {
-        "code": "ELK 356E",
-        "name": "Electrical Machines"
+        "code": "ELK 356",
+        "name": "Elektrik Makinaları"
        },
        {
         "code": "ELK 428E",
         "name": "Electric and Hybrid Vehicles"
        },
        {
-        "code": "ELK 488E",
-        "name": "Electric Drive Systems"
+        "code": "ELK 488",
+        "name": "Elektrikli Sürücü Sistemleri"
        },
        {
-        "code": "ELK 453E",
-        "name": "Ind. Appl. of Power Electron."
+        "code": "ELK 453",
+        "name": "Güç Elektroniği Endüstriyel Uygulamaları I"
        },
        {
         "code": "KON 324E",
@@ -2376,64 +2376,64 @@
         "name": "Intelligent Control Systems"
        },
        {
-        "code": "KON 424E",
-        "name": "Mod.&Cntrl of Biological Sys."
+        "code": "KON 424",
+        "name": "Biyolojik Sist.Model.ve Kontro"
        },
        {
         "code": "EHB 418E",
         "name": "RF Electronics Applications"
        },
        {
-        "code": "EHB 424E",
-        "name": "Ultrasound and Applications in Medicine"
+        "code": "EHB 424",
+        "name": "Ses Ötesi ve Tıp Alanındaki Uygulamaları"
        },
        {
-        "code": "EHB 436E",
-        "name": "Digital System Design Applic."
+        "code": "EHB 436",
+        "name": "Sayısal Sistem Tasarımı Uyg."
        },
        {
         "code": "EHB 426E",
         "name": "Microelectr.Analog Syst.Design"
        },
        {
-        "code": "EHB 332E",
-        "name": "Network Synthesis"
+        "code": "EHB 332",
+        "name": "Devre Sentezi"
        },
        {
-        "code": "EHB 481E",
-        "name": "Des.&Applic.of Basic Comm.Sys."
+        "code": "EHB 481",
+        "name": "Temel Hab.Sis. Tas&Uy"
        },
        {
-        "code": "EHB 428E",
-        "name": "Industrial Electronics"
+        "code": "EHB 428",
+        "name": "Endüstriyel Elektronik"
        },
        {
-        "code": "EHB 437E",
-        "name": "Biomedical Devices"
+        "code": "EHB 437",
+        "name": "Biyomedikal Düzenler"
        },
        {
-        "code": "EHB 453E",
-        "name": "Intr.to Mobile Communications"
+        "code": "EHB 453",
+        "name": "Mobil İletişime Giriş"
        },
        {
-        "code": "EHB 405E",
-        "name": "Analog Integrated Circuits"
+        "code": "EHB 405",
+        "name": "Analog Tümdevreler"
        },
        {
-        "code": "EHB 415E",
-        "name": "Data Communications"
+        "code": "EHB 415",
+        "name": "Veri Haberleşmesi"
        },
        {
         "code": "EHB 417E",
         "name": "RF Microelectronics"
        },
        {
-        "code": "EHB 431E",
+        "code": "EHB 431",
         "name": "Design & Appl.Digital Com.Sys."
        },
        {
-        "code": "EHB 433E",
-        "name": "Digital Filters and Systems"
+        "code": "EHB 433",
+        "name": "Sayısal Filtreler&Sistemler"
        },
        {
         "code": "EHB 334E",
@@ -2444,28 +2444,28 @@
         "name": "Intr.to Embedded Systems"
        },
        {
-        "code": "EHB 421E",
-        "name": "Introduction to Medical Electronics"
+        "code": "EHB 421",
+        "name": "Tıp Elektroniğine Giriş"
        },
        {
-        "code": "EHB 464E",
-        "name": "Satellite Communications"
+        "code": "EHB 464",
+        "name": "Uydu Haberleşmesi"
        },
        {
-        "code": "EHB 422E",
-        "name": "The Origin and Sensing Methods of Biological Signals"
+        "code": "EHB 422",
+        "name": "Biyolojik İşar.Ol.&Alg.Yöntem."
        },
        {
-        "code": "EHB 425E",
-        "name": "VLSI Circuit Design II"
+        "code": "EHB 425",
+        "name": "Çok Geniş Ölç.Tümdevre T.II"
        },
        {
-        "code": "EHB 427E",
-        "name": "Microelectronics Technology"
+        "code": "EHB 427",
+        "name": "Mikroelektronik Teknolojisi"
        },
        {
-        "code": "EHB 420E",
-        "name": "Artificial Neural Networks"
+        "code": "EHB 420",
+        "name": "Yapay Sinir Ağları"
        },
        {
         "code": "EHB 465E",
@@ -2480,52 +2480,52 @@
         "name": "Wireless Com.Networks"
        },
        {
-        "code": "EHB 419E",
-        "name": "Digital System Design"
+        "code": "EHB 419",
+        "name": "Sayısal Sistem Tasarımı"
        },
        {
         "code": "EHB 429E",
         "name": "Communication Electronic Circuits"
        },
        {
-        "code": "EHB 467E",
-        "name": "Radar Systems"
+        "code": "EHB 467",
+        "name": "Radar Sistemleri"
        },
        {
-        "code": "EHB 458E",
-        "name": "Microwave Measurement Methods and Applications"
+        "code": "EHB 458",
+        "name": "Mikrodalga Ölçme Yöntem ve Uyg"
        },
        {
-        "code": "EHB 468E",
-        "name": "Principles of Electromagnetic Compatibility Measurements"
+        "code": "EHB 468",
+        "name": "Elektroman.Uyum.Ölç. Temelleri"
        },
        {
-        "code": "EHB 466E",
-        "name": "Remote Sensing"
+        "code": "EHB 466",
+        "name": "Uzaktan Algılama"
        },
        {
         "code": "EHB 475E",
         "name": "Digital Speech Processing"
        },
        {
-        "code": "EHB 456E",
-        "name": "Antennas"
+        "code": "EHB 456",
+        "name": "Antenler"
        },
        {
         "code": "EHB 474E",
         "name": "Introduction to Optimization"
        },
        {
-        "code": "EHB 413E",
-        "name": "VLSI Circuit Design I"
+        "code": "EHB 413",
+        "name": "Çok Geniş Ölçekli Tümdevre Tasarımı I"
        },
        {
-        "code": "EHB 442E",
-        "name": "Semiconductor Devices"
+        "code": "EHB 442",
+        "name": "Yarıiletken Elemanlar"
        },
        {
-        "code": "EHB 445E",
-        "name": "Medical Instrumentation,Design and Applications"
+        "code": "EHB 445",
+        "name": "Tıbbi Enstr. Tasarım ve Uyg."
        },
        {
         "code": "EHB 451E",
@@ -2536,8 +2536,8 @@
         "name": "Image Processing Fundamentals"
        },
        {
-        "code": "EHB 477E",
-        "name": "Fundm.of Electrmgn.Compt."
+        "code": "EHB 477",
+        "name": "Elektromanyetik Uyumluluk Teme"
        },
        {
         "code": "ELK 308E",
@@ -2548,20 +2548,20 @@
         "name": "Autonomous Vehicles"
        },
        {
-        "code": "EHB 455E",
-        "name": "Microcontroller Based Sys.Des."
+        "code": "EHB 455",
+        "name": "Mikrodenetleyici Tem.Sist.Tas."
        },
        {
-        "code": "EHB 461E",
-        "name": "Communication Tech. and Syst."
+        "code": "EHB 461",
+        "name": "Haberleşme Tek. ve Sist."
        },
        {
-        "code": "EHB 354E",
-        "name": "Object Oriented Programming"
+        "code": "EHB 354",
+        "name": "Nesneye Dayalı Programlama"
        },
        {
-        "code": "MYZ 307E",
-        "name": "Machine Learning for Electrical and Electronics Engineering"
+        "code": "MYZ 307",
+        "name": "Elektrik-Elektronik Mühendisleri için Makine Öğrenmesi"
        }
       ]
      }

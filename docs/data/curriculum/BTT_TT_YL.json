@@ -4,8 +4,8 @@
  "faculty": "Lisansüstü Eğitim Enstitüsü",
  "level": "YL",
  "planLabel": "Bilim, Teknoloji ve Toplum Yüksek Lisans Programı",
- "totalCredits": "24,00",
- "totalEcts": "127,50",
+ "totalCredits": "21,00",
+ "totalEcts": "120,00",
  "totalEctsComputed": true,
  "semesters": [
   {
@@ -68,8 +68,8 @@
       ],
       "options": [
        {
-        "code": "BTT 507E",
-        "name": "Resear.Metho.in Social Scien."
+        "code": "BTT 507",
+        "name": "Sosyal Bilimlerde Araştır.Yön."
        },
        {
         "code": "BTT 501E",
@@ -90,34 +90,6 @@
      "elective": {
       "title": "Zorunlu Seçmeli Ders III",
       "groupId": "778",
-      "credits": "3",
-      "ects": [
-       7.5
-      ],
-      "options": [
-       {
-        "code": "BTT 507E",
-        "name": "Resear.Metho.in Social Scien."
-       },
-       {
-        "code": "BTT 501E",
-        "name": "Scien., Techn.&Society Studies"
-       },
-       {
-        "code": "BTT 503E",
-        "name": "History of Science and Techn."
-       },
-       {
-        "code": "BTT 505E",
-        "name": "Global Politics of New Techn."
-       }
-      ]
-     }
-    },
-    {
-     "elective": {
-      "title": "Zorunlu Seçmeli Ders IV",
-      "groupId": "779",
       "credits": "3",
       "ects": [
        7.5
@@ -368,8 +340,8 @@
       ],
       "options": [
        {
-        "code": "BTT 507E",
-        "name": "Resear.Metho.in Social Scien."
+        "code": "BTT 507",
+        "name": "Sosyal Bilimlerde Araştır.Yön."
        },
        {
         "code": "BTT 506E",

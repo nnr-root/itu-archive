@@ -40,43 +40,43 @@
       ],
       "options": [
        {
-        "code": "ELE 519E",
-        "name": "Mathematical Methods in Electrical Engineering"
+        "code": "ELE 519",
+        "name": "Elekt.Müh.Matematiksel Yönt."
        },
        {
-        "code": "KOM 505E",
-        "name": "Probability Theory&Stochast.Pr"
+        "code": "KOM 505",
+        "name": "Olasılık Kuramı&Rastlan.Süreçl"
        },
        {
-        "code": "UUM 535E",
+        "code": "UUM 535",
+        "name": "Mühendislik Matematiği"
+       },
+       {
+        "code": "MTA 501",
+        "name": "Mühendislik Matematiği"
+       },
+       {
+        "code": "MOT 501",
+        "name": "Mühendislik Matematiği"
+       },
+       {
+        "code": "MIA 501",
         "name": "Engineering Mathematics"
        },
        {
-        "code": "MTA 501E",
+        "code": "MKC 501",
         "name": "Engineering Mathematics"
        },
        {
-        "code": "MOT 501E",
+        "code": "MMI 501",
+        "name": "Mühendislik Matematiği"
+       },
+       {
+        "code": "MDK 501",
         "name": "Engineering Mathematics"
        },
        {
-        "code": "MIA 501E",
-        "name": "Engineering Mathematics"
-       },
-       {
-        "code": "MKC 501E",
-        "name": "Engineering Mathematics"
-       },
-       {
-        "code": "MMI 501E",
-        "name": "Engineering Mathematics"
-       },
-       {
-        "code": "MDK 501E",
-        "name": "Engineering Mathematics"
-       },
-       {
-        "code": "MKS 501E",
+        "code": "MKS 501",
         "name": "Engineering Mathematics"
        }
       ]

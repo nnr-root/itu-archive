@@ -5,7 +5,7 @@
  "level": "YL",
  "planLabel": "Biyomedikal Mühendisliği Yüksek Lisans Programı 2025-2026 Güz Dönemi Sonrası",
  "totalCredits": "21,00",
- "totalEcts": "127,50",
+ "totalEcts": "120,00",
  "totalEctsComputed": true,
  "semesters": [
   {
@@ -40,16 +40,16 @@
       ],
       "options": [
        {
-        "code": "ELE 519E",
-        "name": "Mathematical Methods in Electrical Engineering"
+        "code": "ELE 519",
+        "name": "Elekt.Müh.Matematiksel Yönt."
        },
        {
         "code": "TEL 529",
         "name": "İleri Mühendislik Matematiği"
        },
        {
-        "code": "KOM 505E",
-        "name": "Probability Theory&Stochast.Pr"
+        "code": "KOM 505",
+        "name": "Olasılık Kuramı&Rastlan.Süreçl"
        }
       ]
      }
@@ -80,8 +80,8 @@
         "name": "Biomedical Imaging Systems"
        },
        {
-        "code": "KOM 505E",
-        "name": "Probability Theory&Stochast.Pr"
+        "code": "KOM 505",
+        "name": "Olasılık Kuramı&Rastlan.Süreçl"
        },
        {
         "code": "BYM 506E",
@@ -94,38 +94,6 @@
      "elective": {
       "title": "Zorunlu Seçmeli Ders II",
       "groupId": "12601",
-      "credits": "3",
-      "ects": [
-       7.5
-      ],
-      "options": [
-       {
-        "code": "BYM 510E",
-        "name": "Biological Signals Processing"
-       },
-       {
-        "code": "BYM 502",
-        "name": "Fizyoloji"
-       },
-       {
-        "code": "BYM 501E",
-        "name": "Biomedical Instrumentation"
-       },
-       {
-        "code": "BYM 504E",
-        "name": "Biomedical Imaging Systems"
-       },
-       {
-        "code": "BYM 506E",
-        "name": "Electromag. Waves in Medicine"
-       }
-      ]
-     }
-    },
-    {
-     "elective": {
-      "title": "Zorunlu Seçmeli Ders III",
-      "groupId": "12602",
       "credits": "3",
       "ects": [
        7.5
@@ -184,7 +152,7 @@
         "name": "Makina Öğrenm.&Genetik Algort."
        },
        {
-        "code": "BYM 513E",
+        "code": "BYM 513",
         "name": "Advanced Topics In Biomed.Eng."
        },
        {
@@ -192,12 +160,12 @@
         "name": "Fizyoloji"
        },
        {
-        "code": "BYM 508E",
-        "name": "Biomechanics and Tissue Biomechanics"
+        "code": "BYM 508",
+        "name": "Biyomekanik&Doku Biyomekaniği"
        },
        {
-        "code": "BYM 509E",
-        "name": "Medical Imaging and Analysis Techniques"
+        "code": "BYM 509",
+        "name": "Medikal Görün.&Analiz Teknikle"
        },
        {
         "code": "BYM 512E",
@@ -268,7 +236,7 @@
         "name": "Makina Öğrenm.&Genetik Algort."
        },
        {
-        "code": "BYM 513E",
+        "code": "BYM 513",
         "name": "Advanced Topics In Biomed.Eng."
        },
        {
@@ -276,12 +244,12 @@
         "name": "Fizyoloji"
        },
        {
-        "code": "BYM 508E",
-        "name": "Biomechanics and Tissue Biomechanics"
+        "code": "BYM 508",
+        "name": "Biyomekanik&Doku Biyomekaniği"
        },
        {
-        "code": "BYM 509E",
-        "name": "Medical Imaging and Analysis Techniques"
+        "code": "BYM 509",
+        "name": "Medikal Görün.&Analiz Teknikle"
        },
        {
         "code": "BYM 512E",
@@ -352,7 +320,7 @@
         "name": "Makina Öğrenm.&Genetik Algort."
        },
        {
-        "code": "BYM 513E",
+        "code": "BYM 513",
         "name": "Advanced Topics In Biomed.Eng."
        },
        {
@@ -360,12 +328,12 @@
         "name": "Fizyoloji"
        },
        {
-        "code": "BYM 508E",
-        "name": "Biomechanics and Tissue Biomechanics"
+        "code": "BYM 508",
+        "name": "Biyomekanik&Doku Biyomekaniği"
        },
        {
-        "code": "BYM 509E",
-        "name": "Medical Imaging and Analysis Techniques"
+        "code": "BYM 509",
+        "name": "Medikal Görün.&Analiz Teknikle"
        },
        {
         "code": "BYM 512E",
@@ -436,7 +404,7 @@
         "name": "Makina Öğrenm.&Genetik Algort."
        },
        {
-        "code": "BYM 513E",
+        "code": "BYM 513",
         "name": "Advanced Topics In Biomed.Eng."
        },
        {
@@ -444,12 +412,12 @@
         "name": "Fizyoloji"
        },
        {
-        "code": "BYM 508E",
-        "name": "Biomechanics and Tissue Biomechanics"
+        "code": "BYM 508",
+        "name": "Biyomekanik&Doku Biyomekaniği"
        },
        {
-        "code": "BYM 509E",
-        "name": "Medical Imaging and Analysis Techniques"
+        "code": "BYM 509",
+        "name": "Medikal Görün.&Analiz Teknikle"
        },
        {
         "code": "BYM 512E",

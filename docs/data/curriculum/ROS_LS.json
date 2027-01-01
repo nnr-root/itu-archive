@@ -274,16 +274,16 @@
       ],
       "options": [
        {
-        "code": "BLG 112E",
-        "name": "Discrete Mathematics"
+        "code": "BLG 112",
+        "name": "Ayrık Matematik"
        },
        {
-        "code": "KIM 202E",
-        "name": "Physical Chemistry"
+        "code": "KIM 202",
+        "name": "Fiziksel Kimya"
        },
        {
-        "code": "FIZ 201E",
-        "name": "Modern Physics"
+        "code": "FIZ 201",
+        "name": "Modern Fizik"
        },
        {
         "code": "BIO 301E",
@@ -294,16 +294,16 @@
         "name": "Fundamentals of Biotechnology"
        },
        {
-        "code": "MAL 201E",
-        "name": "Materials Science"
+        "code": "MAL 201",
+        "name": "Malzeme Bilimi"
        },
        {
-        "code": "EHB 235E",
-        "name": "Theory of Complex Functions"
+        "code": "EHB 235",
+        "name": "Kompleks Fonk Teorisi"
        },
        {
-        "code": "EHB 227E",
-        "name": "Introduction to Optics"
+        "code": "EHB 227",
+        "name": "Optiğe giriş"
        }
       ]
      }
@@ -321,32 +321,32 @@
       ],
       "options": [
        {
-        "code": "ELK 234E",
-        "name": "Thermodynamics &Hydrodynamics"
+        "code": "ELK 234",
+        "name": "Termodinamik ve Hidrodinamik"
        },
        {
         "code": "ELK 336E",
         "name": "Quantum Computation"
        },
        {
-        "code": "END 112E",
-        "name": "Intr. to Manufacturing Systems"
+        "code": "END 112",
+        "name": "İmalat Sistemlerine Giriş"
        },
        {
-        "code": "STA 201E",
-        "name": "Statics"
+        "code": "STA 201",
+        "name": "Statik"
        },
        {
-        "code": "TER 201E",
-        "name": "Thermodynamics"
+        "code": "TER 201",
+        "name": "Termodinamik"
        },
        {
-        "code": "DNK 201E",
-        "name": "Dynamics"
+        "code": "DNK 201",
+        "name": "Dinamik"
        },
        {
-        "code": "EHB 208E",
-        "name": "Data Structures & Programming"
+        "code": "EHB 208",
+        "name": "Veri Yapıları ve Programlama"
        }
       ]
      }
@@ -426,12 +426,12 @@
       ],
       "options": [
        {
-        "code": "EEF 212E",
-        "name": "Electromagnetic Theory I"
+        "code": "EEF 212",
+        "name": "Elektromagnetik Teori I"
        },
        {
-        "code": "EEF 311E",
-        "name": "Numerical Analysis with Python"
+        "code": "EEF 311",
+        "name": "Python ile Sayısal Analiz"
        }
       ]
      }
@@ -501,24 +501,24 @@
       ],
       "options": [
        {
-        "code": "KON 309E",
-        "name": "Microcontroller Systems"
+        "code": "KON 309",
+        "name": "Mikrokontrolör Sistemleri"
        },
        {
-        "code": "EHB 315E",
-        "name": "Digital Signal Processing"
+        "code": "EHB 315",
+        "name": "Sayısal İşaret İşleme"
        },
        {
-        "code": "EHB 420E",
-        "name": "Artificial Neural Networks"
+        "code": "EHB 420",
+        "name": "Yapay Sinir Ağları"
        },
        {
         "code": "BLG 467E",
         "name": "Computer Vision"
        },
        {
-        "code": "KON 303E",
-        "name": "Measurement and Instrumentation"
+        "code": "KON 303",
+        "name": "Ölçme ve Enstrümantasyon"
        }
       ]
      }
@@ -535,28 +535,28 @@
       ],
       "options": [
        {
-        "code": "ELK 331E",
-        "name": "Power Electronic Circuits"
+        "code": "ELK 331",
+        "name": "Güç Elektroniği Devreleri"
        },
        {
-        "code": "MAK 315E",
-        "name": "Mechanical Vibrations"
+        "code": "MAK 315",
+        "name": "Mekanik Titreşimler"
        },
        {
-        "code": "END 331E",
-        "name": "Operations Research I"
+        "code": "END 331",
+        "name": "Yöneylem Araştırması I"
        },
        {
-        "code": "KON 417E",
-        "name": "Servo Motors"
+        "code": "KON 417",
+        "name": "Servo Motorlar"
        },
        {
-        "code": "EHB 354E",
-        "name": "Object Oriented Programming"
+        "code": "EHB 354",
+        "name": "Nesneye Dayalı Programlama"
        },
        {
-        "code": "KON 341E",
-        "name": "Algorithmic Machines and Microcontrollers"
+        "code": "KON 341",
+        "name": "Algoritmik Makinalar ve Mikrokontrolörler"
        }
       ]
      }
@@ -575,16 +575,16 @@
         "name": "Film Art"
        },
        {
-        "code": "SNT 101E",
-        "name": "Looking at the Art of Sculpture"
+        "code": "SNT 101",
+        "name": "Heykel Sanatına Bakış"
        },
        {
         "code": "SNT 106E",
         "name": "Traditional Turkish Art&Crafts"
        },
        {
-        "code": "SNT 103E",
-        "name": "Drawing"
+        "code": "SNT 103",
+        "name": "Desen"
        },
        {
         "code": "SNT 108E",
@@ -595,56 +595,56 @@
         "name": "Kazı Resim (Gravür)"
        },
        {
-        "code": "SNT 114E",
-        "name": "Contemporary Art"
+        "code": "SNT 114",
+        "name": "Günümüz Sanatı"
        },
        {
-        "code": "SNT 119E",
-        "name": "History of Popular Music"
+        "code": "SNT 119",
+        "name": "Popüler Müzik Tarihi"
        },
        {
-        "code": "SNT 226E",
-        "name": "Philosophy of Art"
+        "code": "SNT 226",
+        "name": "Sanat Felsefesi"
        },
        {
-        "code": "SNT 115E",
-        "name": "Modernity and Visual Culture"
+        "code": "SNT 115",
+        "name": "Modernite ve Görsel Kültür"
        },
        {
         "code": "SNT 122",
         "name": "Seramik Sanatı"
        },
        {
-        "code": "SNT 214E",
-        "name": "Performance, Music and Dance"
+        "code": "SNT 214",
+        "name": "Performans, Müzik ve Dans"
        },
        {
-        "code": "SNT 227E",
-        "name": "Sound and Society"
+        "code": "SNT 227",
+        "name": "Ses ve Toplum"
        },
        {
-        "code": "SNT 112E",
-        "name": "Theater"
+        "code": "SNT 112",
+        "name": "Tiyatro"
        },
        {
-        "code": "SNT 116E",
-        "name": "The Art of Communication"
+        "code": "SNT 116",
+        "name": "İletişim Sanatı"
        },
        {
         "code": "SNT 111",
         "name": "Moda Tasarımı ve Sanat"
        },
        {
-        "code": "SNT 212E",
-        "name": "Art,Culture and Society"
+        "code": "SNT 212",
+        "name": "Sanat,Kültür ve Toplum"
        },
        {
         "code": "SNT 213",
         "name": "Türkiye Müzik Kültürleri"
        },
        {
-        "code": "SNT 104E",
-        "name": "Mythology and Art"
+        "code": "SNT 104",
+        "name": "Mitoloji ve Sanat"
        },
        {
         "code": "SNT 107E",
@@ -655,24 +655,24 @@
         "name": "Müzik Arkeolojisi"
        },
        {
-        "code": "SNT 123E",
-        "name": "Film Production"
+        "code": "SNT 123",
+        "name": "Film Yapımı"
        },
        {
-        "code": "SNT 113E",
-        "name": "Art and Interpretation"
+        "code": "SNT 113",
+        "name": "Sanat ve Yorum"
        },
        {
-        "code": "SNT 102E",
-        "name": "Photography"
+        "code": "SNT 102",
+        "name": "Fotoğraf"
        },
        {
         "code": "SNT 117E",
         "name": "Jazz Appreciation"
        },
        {
-        "code": "SNT 211E",
-        "name": "Istanbul:Hist.,Art and Society"
+        "code": "SNT 211",
+        "name": "İstanbul:Tarih,Sanat ve Toplum"
        },
        {
         "code": "SNT 215E",
@@ -732,48 +732,48 @@
       ],
       "options": [
        {
-        "code": "ELK 453E",
-        "name": "Ind. Appl. of Power Electron."
+        "code": "ELK 453",
+        "name": "Güç Elektroniği Endüstriyel Uygulamaları I"
        },
        {
-        "code": "KON 306E",
-        "name": "Computer Controlled Systems"
+        "code": "KON 306",
+        "name": "Bilgisayar Kontrollü Sistemler"
        },
        {
-        "code": "KON 324E",
-        "name": "Sensors&Transducers in Contr."
+        "code": "KON 324",
+        "name": "Kontrolde Algılama ve Dönüş. S"
        },
        {
-        "code": "KON 428E",
-        "name": "Intr. to Optimal Control"
+        "code": "KON 428",
+        "name": "Optimal Kontrole Giriş"
        },
        {
-        "code": "KON 426E",
-        "name": "Intelligent Control Systems"
+        "code": "KON 426",
+        "name": "Akıllı Kontrol Sistemleri"
        },
        {
-        "code": "KON 314E",
-        "name": "Control System Design"
+        "code": "KON 314",
+        "name": "Kontrol Sistem Tasarımı"
        },
        {
         "code": "KON 405E",
         "name": "State Space Meth.in Contr.Syst"
        },
        {
-        "code": "KON 417E",
-        "name": "Servo Motors"
+        "code": "KON 417",
+        "name": "Servo Motorlar"
        },
        {
-        "code": "KON 424E",
-        "name": "Mod.&Cntrl of Biological Sys."
+        "code": "KON 424",
+        "name": "Biyolojik Sist.Model.ve Kontro"
        },
        {
         "code": "EHB 334E",
         "name": "Random Signals and Noise"
        },
        {
-        "code": "EHB 419E",
-        "name": "Digital System Design"
+        "code": "EHB 419",
+        "name": "Sayısal Sistem Tasarımı"
        },
        {
         "code": "EHB 474E",
@@ -784,16 +784,16 @@
         "name": "Sys.Eng.&Saf.-Critic. Sys.Des."
        },
        {
-        "code": "KON 325E",
-        "name": "Industrial Automation Systems"
+        "code": "KON 325",
+        "name": "Endüstriyel Otomasyon Sist."
        },
        {
-        "code": "KON 301E",
-        "name": "System Modelling&Simulation"
+        "code": "KON 301",
+        "name": "Sistem Modelleme ve Simülasyon"
        },
        {
-        "code": "MTH 406E",
-        "name": "Model-Based Desing and Artifical Intelligence"
+        "code": "MTH 406",
+        "name": "Model Tabanlı Tasarım ve Yapay Zeka"
        }
       ]
      }
@@ -808,68 +808,68 @@
       ],
       "options": [
        {
-        "code": "ELK 453E",
-        "name": "Ind. Appl. of Power Electron."
+        "code": "ELK 453",
+        "name": "Güç Elektroniği Endüstriyel Uygulamaları I"
        },
        {
-        "code": "KON 306E",
-        "name": "Computer Controlled Systems"
+        "code": "KON 306",
+        "name": "Bilgisayar Kontrollü Sistemler"
        },
        {
-        "code": "KON 324E",
-        "name": "Sensors&Transducers in Contr."
+        "code": "KON 324",
+        "name": "Kontrolde Algılama ve Dönüş. S"
        },
        {
-        "code": "KON 428E",
-        "name": "Intr. to Optimal Control"
+        "code": "KON 428",
+        "name": "Optimal Kontrole Giriş"
        },
        {
-        "code": "KON 426E",
-        "name": "Intelligent Control Systems"
+        "code": "KON 426",
+        "name": "Akıllı Kontrol Sistemleri"
        },
        {
-        "code": "KON 314E",
-        "name": "Control System Design"
+        "code": "KON 314",
+        "name": "Kontrol Sistem Tasarımı"
        },
        {
         "code": "KON 405E",
         "name": "State Space Meth.in Contr.Syst"
        },
        {
-        "code": "KON 417E",
-        "name": "Servo Motors"
+        "code": "KON 417",
+        "name": "Servo Motorlar"
        },
        {
-        "code": "KON 424E",
-        "name": "Mod.&Cntrl of Biological Sys."
+        "code": "KON 424",
+        "name": "Biyolojik Sist.Model.ve Kontro"
        },
        {
         "code": "EHB 334E",
         "name": "Random Signals and Noise"
        },
        {
-        "code": "EHB 419E",
-        "name": "Digital System Design"
+        "code": "EHB 419",
+        "name": "Sayısal Sistem Tasarımı"
        },
        {
         "code": "EHB 474E",
         "name": "Introduction to Optimization"
        },
        {
-        "code": "KON 323E",
+        "code": "KON 323",
         "name": "Sys.Eng.&Saf.-Critic. Sys.Des."
        },
        {
-        "code": "KON 325E",
-        "name": "Industrial Automation Systems"
+        "code": "KON 325",
+        "name": "Endüstriyel Otomasyon Sist."
        },
        {
-        "code": "KON 301E",
-        "name": "System Modelling&Simulation"
+        "code": "KON 301",
+        "name": "Sistem Modelleme ve Simülasyon"
        },
        {
-        "code": "MTH 406E",
-        "name": "Model-Based Desing and Artifical Intelligence"
+        "code": "MTH 406",
+        "name": "Model Tabanlı Tasarım ve Yapay Zeka"
        }
       ]
      }
@@ -884,16 +884,16 @@
       ],
       "options": [
        {
-        "code": "KON 436E",
-        "name": "Int.to Nonlinear Control Syst."
+        "code": "KON 436",
+        "name": "Doğrusal Olmayan Kontrol Sistemlerine Giriş"
        },
        {
         "code": "KON 323E",
         "name": "Sys.Eng.&Saf.-Critic. Sys.Des."
        },
        {
-        "code": "KON 429E",
-        "name": "Autonomous Vehicles"
+        "code": "KON 429",
+        "name": "Otonom Araçlar"
        }
       ]
      }
@@ -908,16 +908,16 @@
       ],
       "options": [
        {
-        "code": "KON 436E",
-        "name": "Int.to Nonlinear Control Syst."
+        "code": "KON 436",
+        "name": "Doğrusal Olmayan Kontrol Sistemlerine Giriş"
        },
        {
         "code": "KON 323E",
         "name": "Sys.Eng.&Saf.-Critic. Sys.Des."
        },
        {
-        "code": "KON 429E",
-        "name": "Autonomous Vehicles"
+        "code": "KON 429",
+        "name": "Otonom Araçlar"
        }
       ]
      }
@@ -978,16 +978,16 @@
         "name": "Image Processing Fundamentals"
        },
        {
-        "code": "ROS 441E",
-        "name": "Field and Service Robotics"
+        "code": "ROS 441",
+        "name": "Saha ve Hizmet Robotları"
        },
        {
-        "code": "ROS 443E",
-        "name": "Introduction to Deep Reinforcement Learning"
+        "code": "ROS 443",
+        "name": "Derin Pekiştirmeli Öğrenmeye Giriş"
        },
        {
-        "code": "KON 447E",
-        "name": "Data Driven Control"
+        "code": "KON 447",
+        "name": "Veri Beslemeli Kontrol"
        }
       ]
      }
@@ -1007,88 +1007,88 @@
       ],
       "options": [
        {
-        "code": "ELK 334E",
-        "name": "Dsgn of Power Electr Circuits"
+        "code": "ELK 334",
+        "name": "Güç Elektroniği Devre Tasarımı"
        },
        {
         "code": "MAK 4011E",
         "name": "Dyn.&Contr.ofMic./Nano Scl.Sys"
        },
        {
-        "code": "END 411E",
-        "name": "Integrated Manufacturing Syst"
+        "code": "END 411",
+        "name": "Bütünleşik Üretim Sistemleri"
        },
        {
-        "code": "END 421E",
-        "name": "Production Planning&Control"
+        "code": "END 421",
+        "name": "Üretim Planlama ve Kontrol"
        },
        {
-        "code": "END 445E",
-        "name": "Lean Production Systems"
+        "code": "END 445",
+        "name": "Tam Zamanında Üretim Sistemleri"
        },
        {
-        "code": "END 453E",
-        "name": "Indus.4.0 & Digital Transform."
+        "code": "END 453",
+        "name": "Endüstri 4.0 ve Dijital Dönüşüm"
        },
        {
         "code": "UZB 421E",
         "name": "Attitude Determination & Ctrl."
        },
        {
-        "code": "UCK 448E",
-        "name": "Avionic Systems"
+        "code": "UCK 448",
+        "name": "Aviyonik Sistemler"
        },
        {
         "code": "KON 435E",
         "name": "Industrial Data Communications"
        },
        {
-        "code": "KON 422E",
-        "name": "Electrical Transport Systems"
+        "code": "KON 422",
+        "name": "Elektrikli Ulaşım Sistemleri"
        },
        {
-        "code": "KON 437E",
-        "name": "Motion Control Systems"
+        "code": "KON 437",
+        "name": "Hareket Kontrol Sistemleri"
        },
        {
-        "code": "EHB 326E",
-        "name": "Intr.to Embedded Systems"
+        "code": "EHB 326",
+        "name": "Gömülü Sistemlere Giriş"
        },
        {
-        "code": "MTH 401E",
-        "name": "RISC-V Architecture &Processor"
+        "code": "MTH 401",
+        "name": "RlsC-V Mimarisi ve işlemciTasanmı"
        },
        {
-        "code": "MTH 402E",
-        "name": "Flight Mechanics and Applications"
+        "code": "MTH 402",
+        "name": "Uçuş Mekaniği & Uygulamaları"
        },
        {
-        "code": "MTH 403E",
-        "name": "Fnc.Safety&PwrtrainAppAutoInd"
+        "code": "MTH 403",
+        "name": "Otomotive Endüstrisinde Fonksiyonel Emniyet ve Güç Aktarma Organları Uygulamaları"
        },
        {
-        "code": "MTH 405E",
-        "name": "Flight Control Systems"
+        "code": "MTH 405",
+        "name": "Uçuş Kontrol Sistemleri"
        },
        {
-        "code": "MTH 406E",
-        "name": "Model-Based Desing and Artifical Intelligence"
+        "code": "MTH 406",
+        "name": "Model Tabanlı Tasarım ve Yapay Zeka"
        },
        {
-        "code": "MTH 407E",
-        "name": "Fundamentals of Automatic Target Tracking"
+        "code": "MTH 407",
+        "name": "Otomatik Hedef İzleme Temelleri"
        },
        {
-        "code": "KON 443E",
-        "name": "Vector-Based Modeling of Robotic Systems"
+        "code": "KON 443",
+        "name": "Robotik Sistemlerde Vektör Tabanlı Modelleme"
        },
        {
-        "code": "KON 441E",
-        "name": "Control Techniques for Nonlinear Systems"
+        "code": "KON 441",
+        "name": "Doğrusal Olmayan Sistemler için Kontrol Teknikleri"
        },
        {
-        "code": "KON 445E",
-        "name": "Integrated Software Solutions for Control and Visualization"
+        "code": "KON 445",
+        "name": "Kontrol ve Görselleştirme için Entegre Yazılım Çözümleri"
        }
       ]
      }
@@ -1108,84 +1108,84 @@
       ],
       "options": [
        {
-        "code": "ELK 334E",
-        "name": "Dsgn of Power Electr Circuits"
+        "code": "ELK 334",
+        "name": "Güç Elektroniği Devre Tasarımı"
        },
        {
         "code": "MAK 4011E",
         "name": "Dyn.&Contr.ofMic./Nano Scl.Sys"
        },
        {
-        "code": "END 411E",
-        "name": "Integrated Manufacturing Syst"
+        "code": "END 411",
+        "name": "Bütünleşik Üretim Sistemleri"
        },
        {
-        "code": "END 421E",
-        "name": "Production Planning&Control"
+        "code": "END 421",
+        "name": "Üretim Planlama ve Kontrol"
        },
        {
-        "code": "END 445E",
-        "name": "Lean Production Systems"
+        "code": "END 445",
+        "name": "Tam Zamanında Üretim Sistemleri"
        },
        {
-        "code": "END 453E",
-        "name": "Indus.4.0 & Digital Transform."
+        "code": "END 453",
+        "name": "Endüstri 4.0 ve Dijital Dönüşüm"
        },
        {
         "code": "UZB 421E",
         "name": "Attitude Determination & Ctrl."
        },
        {
-        "code": "UCK 448E",
-        "name": "Avionic Systems"
+        "code": "UCK 448",
+        "name": "Aviyonik Sistemler"
        },
        {
         "code": "KON 435E",
         "name": "Industrial Data Communications"
        },
        {
-        "code": "KON 422E",
-        "name": "Electrical Transport Systems"
+        "code": "KON 422",
+        "name": "Elektrikli Ulaşım Sistemleri"
        },
        {
-        "code": "KON 437E",
-        "name": "Motion Control Systems"
+        "code": "KON 437",
+        "name": "Hareket Kontrol Sistemleri"
        },
        {
-        "code": "EHB 326E",
-        "name": "Intr.to Embedded Systems"
+        "code": "EHB 326",
+        "name": "Gömülü Sistemlere Giriş"
        },
        {
-        "code": "MTH 401E",
-        "name": "RISC-V Architecture &Processor"
+        "code": "MTH 401",
+        "name": "RlsC-V Mimarisi ve işlemciTasanmı"
        },
        {
-        "code": "MTH 402E",
-        "name": "Flight Mechanics and Applications"
+        "code": "MTH 402",
+        "name": "Uçuş Mekaniği & Uygulamaları"
        },
        {
-        "code": "MTH 403E",
-        "name": "Fnc.Safety&PwrtrainAppAutoInd"
+        "code": "MTH 403",
+        "name": "Otomotive Endüstrisinde Fonksiyonel Emniyet ve Güç Aktarma Organları Uygulamaları"
        },
        {
-        "code": "MTH 405E",
-        "name": "Flight Control Systems"
+        "code": "MTH 405",
+        "name": "Uçuş Kontrol Sistemleri"
        },
        {
-        "code": "MTH 406E",
-        "name": "Model-Based Desing and Artifical Intelligence"
+        "code": "MTH 406",
+        "name": "Model Tabanlı Tasarım ve Yapay Zeka"
        },
        {
-        "code": "KON 443E",
-        "name": "Vector-Based Modeling of Robotic Systems"
+        "code": "KON 443",
+        "name": "Robotik Sistemlerde Vektör Tabanlı Modelleme"
        },
        {
-        "code": "KON 441E",
-        "name": "Control Techniques for Nonlinear Systems"
+        "code": "KON 441",
+        "name": "Doğrusal Olmayan Sistemler için Kontrol Teknikleri"
        },
        {
-        "code": "KON 445E",
-        "name": "Integrated Software Solutions for Control and Visualization"
+        "code": "KON 445",
+        "name": "Kontrol ve Görselleştirme için Entegre Yazılım Çözümleri"
        }
       ]
      }
@@ -1200,8 +1200,8 @@
       ],
       "options": [
        {
-        "code": "ISL 478E",
-        "name": "Entrepreneurship"
+        "code": "ISL 478",
+        "name": "Girişimcilik"
        },
        {
         "code": "ING 103CO",
@@ -1216,168 +1216,168 @@
         "name": "Science Communication"
        },
        {
-        "code": "HUK 214E",
-        "name": "Protection of Technological Innovations"
+        "code": "HUK 214",
+        "name": "Teknolojik Yeniliklerin Korun."
        },
        {
         "code": "HUK 216",
         "name": "Telekomünikasyon Hukuku"
        },
        {
-        "code": "HUK 213E",
-        "name": "Occupational Safety and Health Law"
+        "code": "HUK 213",
+        "name": "İş Sağlığı ve Güvenliği Hukuku"
        },
        {
-        "code": "ITB 037E",
-        "name": "Knowledge, Language & Logic"
+        "code": "ITB 037",
+        "name": "Bilgi, Dil ve Mantık"
        },
        {
-        "code": "ITB 087E",
-        "name": "Media and Society"
+        "code": "ITB 087",
+        "name": "Medya ve Toplum"
        },
        {
-        "code": "ITB 094E",
-        "name": "International.Rel.and Globali."
+        "code": "ITB 094",
+        "name": "Uluslararası İlişkilerve Küreselleşme"
        },
        {
-        "code": "ITB 095E",
-        "name": "Technology, Policy and Law"
+        "code": "ITB 095",
+        "name": "Teknoloji, Politika ve Hukuk"
        },
        {
         "code": "HUK 217",
         "name": "AR-GE Hukuku"
        },
        {
-        "code": "HUK 218E",
-        "name": "Commercial Law"
+        "code": "HUK 218",
+        "name": "Ticaret Hukuku"
        },
        {
-        "code": "ITB 020E",
-        "name": "Formations of Modernity"
+        "code": "ITB 020",
+        "name": "Modernitenin Oluşumu"
        },
        {
-        "code": "ITB 151E",
-        "name": "Human Resources and Management"
+        "code": "ITB 151",
+        "name": "İnsan Kaynakları Yönetimi"
        },
        {
         "code": "ITB 212E",
         "name": "Art,Culture and Society"
        },
        {
-        "code": "ITB 228E",
-        "name": "Gender Studies"
+        "code": "ITB 228",
+        "name": "Toplumsal Cinsiyet Çalışmaları"
        },
        {
         "code": "ITB 232E",
         "name": "Technology and Society"
        },
        {
-        "code": "ITB 206E",
-        "name": "Issues in World Politics"
+        "code": "ITB 206",
+        "name": "Dünya Politikasında Meseleler"
        },
        {
-        "code": "ITB 207E",
-        "name": "Ottoman History"
+        "code": "ITB 207",
+        "name": "Osmanlı Tarihi"
        },
        {
-        "code": "ITB 209E",
-        "name": "Türkiye in World Affairs"
+        "code": "ITB 209",
+        "name": "Türkiye ve Dünya"
        },
        {
-        "code": "ITB 217E",
-        "name": "Engineering Ethics"
+        "code": "ITB 217",
+        "name": "Mühendislik Etiği"
        },
        {
-        "code": "ITB 233E",
-        "name": "Anthropology"
+        "code": "ITB 233",
+        "name": "Antropoloji"
        },
        {
         "code": "ITB 168E",
         "name": "Philosophy of Technology"
        },
        {
-        "code": "ITB 203E",
-        "name": "Sociology"
+        "code": "ITB 203",
+        "name": "Sosyoloji"
        },
        {
         "code": "ITB 210E",
         "name": "City,Environment & Society"
        },
        {
-        "code": "ITB 230E",
-        "name": "Disaster Awareness"
+        "code": "ITB 230",
+        "name": "Afet Bilinci"
        },
        {
-        "code": "ITB 231E",
-        "name": "Volunteering Studies"
+        "code": "ITB 231",
+        "name": "Gönüllülük Çalışmaları"
        },
        {
-        "code": "ITB 234E",
-        "name": "The Rise of Civilizations"
+        "code": "ITB 234",
+        "name": "Medeniyetlerin Doğuşu"
        },
        {
         "code": "ITB 324E",
         "name": "Current Environmental Problems"
        },
        {
-        "code": "ITB 213E",
-        "name": "Toplics in Literature and Society"
+        "code": "ITB 213",
+        "name": "Edebiyat ve Toplum"
        },
        {
-        "code": "ITB 219E",
-        "name": "Ethics"
+        "code": "ITB 219",
+        "name": "Etik"
        },
        {
         "code": "ING 103I",
         "name": "Short Stories"
        },
        {
-        "code": "ITB 179E",
-        "name": "Literatures of Intimate Separacies:Vizyones,Seyfettin,Armen"
+        "code": "ITB 179",
+        "name": "İçiçe Ayr.Ede.:Vizyone,Seyf.,A"
        },
        {
-        "code": "ITB 202E",
-        "name": "World History"
+        "code": "ITB 202",
+        "name": "Dünya Tarihi"
        },
        {
-        "code": "ITB 211E",
+        "code": "ITB 211",
         "name": "Istanbul:Hist.,Art and Society"
        },
        {
-        "code": "ITB 214E",
-        "name": "The Modern Middle East"
+        "code": "ITB 214",
+        "name": "Modern Ortadoğu"
        },
        {
-        "code": "ITB 215E",
-        "name": "Topics in Hist.and Society"
+        "code": "ITB 215",
+        "name": "Tarih ve Toplum"
        },
        {
         "code": "ITB 226E",
         "name": "Philosophy of Art"
        },
        {
-        "code": "ITB 218E",
-        "name": "History of Science&Technology"
+        "code": "ITB 218",
+        "name": "Bilim ve Teknoloji Tarihi"
        },
        {
-        "code": "ITB 222E",
-        "name": "City and Society"
+        "code": "ITB 222",
+        "name": "Kent ve Toplum"
        },
        {
-        "code": "ITB 224E",
-        "name": "Environment and Society"
+        "code": "ITB 224",
+        "name": "Çevre ve Toplum"
        },
        {
-        "code": "ITB 171E",
-        "name": "Science,Technology and Society"
+        "code": "ITB 171",
+        "name": "Bilim, Teknoloji ve Toplum"
        },
        {
-        "code": "ITB 201E",
-        "name": "Introduction to Humanities & Social Sciences"
+        "code": "ITB 201",
+        "name": "İnsan ve Topl. Bilim. Giriş"
        },
        {
-        "code": "ITB 205E",
-        "name": "Philosophy"
+        "code": "ITB 205",
+        "name": "Felsefe"
        },
        {
         "code": "HUK 211",
@@ -1392,148 +1392,148 @@
         "name": "Sözleşmeler Hukuku"
        },
        {
-        "code": "ITB 143E",
-        "name": "Durrel and Said : Orientalism Practiced and Theorized"
+        "code": "ITB 143",
+        "name": "Durrel ve Said:Oryanta.Uyg ve"
        },
        {
-        "code": "ITB 204E",
-        "name": "Political Science"
+        "code": "ITB 204",
+        "name": "Siyaset Bilimi"
        },
        {
-        "code": "ITB 208E",
-        "name": "Formations of Modern Türkiye"
+        "code": "ITB 208",
+        "name": "Modern Türkiye'nin Oluşumu"
        },
        {
-        "code": "ITB 216E",
-        "name": "Economy and Society"
+        "code": "ITB 216",
+        "name": "Ekonomi ve Toplum"
        },
        {
-        "code": "ITB 220E",
-        "name": "Psychology"
+        "code": "ITB 220",
+        "name": "Psikoloji"
        },
        {
-        "code": "ITB 221E",
-        "name": "Anatolian Archaeology"
+        "code": "ITB 221",
+        "name": "Anadolu Arkeolojisi"
        },
        {
-        "code": "ITB 227E",
-        "name": "Political Theory"
+        "code": "ITB 227",
+        "name": "Siyaset Teorisi"
        },
        {
-        "code": "SNT 105E",
-        "name": "Film Art"
+        "code": "SNT 105",
+        "name": "Sinema Sanatı"
        },
        {
-        "code": "SNT 101E",
-        "name": "Looking at the Art of Sculpture"
+        "code": "SNT 101",
+        "name": "Heykel Sanatına Bakış"
        },
        {
-        "code": "SNT 106E",
-        "name": "Traditional Turkish Art&Crafts"
+        "code": "SNT 106",
+        "name": "Geleneks. Türk El Sanatları"
        },
        {
-        "code": "SNT 103E",
-        "name": "Drawing"
+        "code": "SNT 103",
+        "name": "Desen"
        },
        {
-        "code": "SNT 108E",
-        "name": "Ceramic"
+        "code": "SNT 108",
+        "name": "Seramik"
        },
        {
         "code": "SNT 109",
         "name": "Kazı Resim (Gravür)"
        },
        {
-        "code": "SNT 114E",
-        "name": "Contemporary Art"
+        "code": "SNT 114",
+        "name": "Günümüz Sanatı"
        },
        {
-        "code": "SNT 119E",
-        "name": "History of Popular Music"
+        "code": "SNT 119",
+        "name": "Popüler Müzik Tarihi"
        },
        {
-        "code": "SNT 226E",
-        "name": "Philosophy of Art"
+        "code": "SNT 226",
+        "name": "Sanat Felsefesi"
        },
        {
-        "code": "SNT 115E",
-        "name": "Modernity and Visual Culture"
+        "code": "SNT 115",
+        "name": "Modernite ve Görsel Kültür"
        },
        {
         "code": "SNT 122",
         "name": "Seramik Sanatı"
        },
        {
-        "code": "SNT 214E",
-        "name": "Performance, Music and Dance"
+        "code": "SNT 214",
+        "name": "Performans, Müzik ve Dans"
        },
        {
-        "code": "SNT 227E",
-        "name": "Sound and Society"
+        "code": "SNT 227",
+        "name": "Ses ve Toplum"
        },
        {
-        "code": "SNT 112E",
-        "name": "Theater"
+        "code": "SNT 112",
+        "name": "Tiyatro"
        },
        {
-        "code": "SNT 116E",
-        "name": "The Art of Communication"
+        "code": "SNT 116",
+        "name": "İletişim Sanatı"
        },
        {
         "code": "SNT 111",
         "name": "Moda Tasarımı ve Sanat"
        },
        {
-        "code": "SNT 212E",
-        "name": "Art,Culture and Society"
+        "code": "SNT 212",
+        "name": "Sanat,Kültür ve Toplum"
        },
        {
         "code": "SNT 213",
         "name": "Türkiye Müzik Kültürleri"
        },
        {
-        "code": "SNT 104E",
-        "name": "Mythology and Art"
+        "code": "SNT 104",
+        "name": "Mitoloji ve Sanat"
        },
        {
-        "code": "SNT 107E",
-        "name": "Ancient Civilizat.in Anatolia"
+        "code": "SNT 107",
+        "name": "İlkçağ Anadolu Uygarlıkları"
        },
        {
         "code": "SNT 118",
         "name": "Müzik Arkeolojisi"
        },
        {
-        "code": "SNT 123E",
-        "name": "Film Production"
+        "code": "SNT 123",
+        "name": "Film Yapımı"
        },
        {
-        "code": "SNT 113E",
-        "name": "Art and Interpretation"
+        "code": "SNT 113",
+        "name": "Sanat ve Yorum"
        },
        {
-        "code": "SNT 102E",
-        "name": "Photography"
+        "code": "SNT 102",
+        "name": "Fotoğraf"
        },
        {
-        "code": "SNT 117E",
+        "code": "SNT 117",
         "name": "Jazz Appreciation"
        },
        {
-        "code": "SNT 211E",
-        "name": "Istanbul:Hist.,Art and Society"
+        "code": "SNT 211",
+        "name": "İstanbul:Tarih,Sanat ve Toplum"
        },
        {
         "code": "SNT 215E",
         "name": "Balkan Musics"
        },
        {
-        "code": "JPN Japonca",
-        "name": "I"
+        "code": "JPN 101",
+        "name": "Japonca I"
        },
        {
-        "code": "JPN Japonca",
-        "name": "III"
+        "code": "JPN 201",
+        "name": "Japonca III"
        },
        {
         "code": "BEB 121",
@@ -1544,120 +1544,120 @@
         "name": "Spor ve Temel Bilimler"
        },
        {
-        "code": "JPN Japonca",
-        "name": "IV"
+        "code": "JPN 202",
+        "name": "Japonca IV"
        },
        {
-        "code": "JPN Japonca",
-        "name": "II"
+        "code": "JPN 102",
+        "name": "Japonca II"
        },
        {
-        "code": "ALM Almanca",
-        "name": "IV"
+        "code": "ALM 202",
+        "name": "Almanca IV"
        },
        {
-        "code": "FRA Fransızca",
-        "name": "VI"
+        "code": "FRA 302",
+        "name": "Fransızca VI"
        },
        {
-        "code": "ALM Almanca",
-        "name": "I"
+        "code": "ALM 101",
+        "name": "Almanca I"
        },
        {
-        "code": "ALM Almanca",
-        "name": "II"
+        "code": "ALM 102",
+        "name": "Almanca II"
        },
        {
-        "code": "ALM Almanca",
-        "name": "VI"
+        "code": "ALM 302",
+        "name": "Almanca VI"
        },
        {
-        "code": "ISP İspanyolca",
-        "name": "II"
+        "code": "ISP 102",
+        "name": "İspanyolca II"
        },
        {
-        "code": "FRA Fransızca",
-        "name": "I"
+        "code": "FRA 101",
+        "name": "Fransızca I"
        },
        {
-        "code": "FRA Fransızca",
-        "name": "V"
+        "code": "FRA 301",
+        "name": "Fransızca V"
        },
        {
-        "code": "ALM Almanca",
-        "name": "III"
+        "code": "ALM 201",
+        "name": "Almanca III"
        },
        {
-        "code": "FRA Fransızca",
-        "name": "II"
+        "code": "FRA 102",
+        "name": "Fransızca II"
        },
        {
-        "code": "FRA Fransızca",
-        "name": "III"
+        "code": "FRA 201",
+        "name": "Fransızca III"
        },
        {
-        "code": "ALM Almanca",
-        "name": "V"
+        "code": "ALM 301",
+        "name": "Almanca V"
        },
        {
-        "code": "ISP İspanyolca",
-        "name": "III"
+        "code": "ISP 201",
+        "name": "İspanyolca III"
        },
        {
-        "code": "ISP İspanyolca",
-        "name": "IV"
+        "code": "ISP 202",
+        "name": "İspanyolca IV"
        },
        {
-        "code": "FRA Fransızca",
-        "name": "IV"
+        "code": "FRA 202",
+        "name": "Fransızca IV"
        },
        {
-        "code": "ISP İspanyolca",
-        "name": "VI"
+        "code": "ISP 302",
+        "name": "İspanyolca VI"
        },
        {
-        "code": "ISP İspanyolca",
-        "name": "V"
+        "code": "ISP 301",
+        "name": "İspanyolca V"
        },
        {
-        "code": "RUS Rusça",
-        "name": "III"
+        "code": "RUS 201",
+        "name": "Rusça III"
        },
        {
-        "code": "RUS Rusça",
-        "name": "I"
+        "code": "RUS 101",
+        "name": "Rusça I"
        },
        {
-        "code": "ITA İtalyanca",
-        "name": "III"
+        "code": "ITA 201",
+        "name": "İtalyanca III"
        },
        {
-        "code": "ITA İtalyanca",
-        "name": "V"
+        "code": "ITA 301",
+        "name": "İtalyanca V"
        },
        {
-        "code": "CIN Çince",
-        "name": "II"
+        "code": "CIN 102",
+        "name": "Çince II"
        },
        {
-        "code": "RUS Rusça",
-        "name": "II"
+        "code": "RUS 102",
+        "name": "Rusça II"
        },
        {
-        "code": "CIN Çince",
-        "name": "I"
+        "code": "CIN 101",
+        "name": "Çince I"
        },
        {
-        "code": "ITA İtalyanca",
-        "name": "II"
+        "code": "ITA 102",
+        "name": "İtalyanca II"
        },
        {
-        "code": "ITA İtalyanca",
-        "name": "I"
+        "code": "ITA 101",
+        "name": "İtalyanca I"
        },
        {
-        "code": "ITA İtalyanca",
-        "name": "IV"
+        "code": "ITA 202",
+        "name": "İtalyanca IV"
        },
        {
         "code": "SNT 121E",
@@ -1668,16 +1668,16 @@
         "name": "Müzik ve Politika"
        },
        {
-        "code": "ALM Almanca",
-        "name": "VII"
+        "code": "ALM 401",
+        "name": "Almanca VII"
        },
        {
-        "code": "ISP İspanyolca",
-        "name": "I"
+        "code": "ISP 101",
+        "name": "İspanyolca I"
        },
        {
-        "code": "CIN Çince",
-        "name": "III"
+        "code": "CIN 201",
+        "name": "Çince III"
        },
        {
         "code": "ARB 101",
@@ -1692,28 +1692,28 @@
         "name": "Intercultural Citizenship Education"
        },
        {
-        "code": "ITB 235E",
-        "name": "Türkiye and EuropeanUnion"
+        "code": "ITB 235",
+        "name": "Türkiye ve Avrupa Birliği"
        },
        {
         "code": "SNT 229",
         "name": "Türkiye'de Popüler Müzik Tarihinden İzlekler"
        },
        {
-        "code": "RUS Rusça",
-        "name": "IV"
+        "code": "RUS 202",
+        "name": "Rusça IV"
        },
        {
         "code": "ING 103DD",
         "name": "Decoding Discourse: Language, Power, and Ideology"
        },
        {
-        "code": "KOR Korece",
-        "name": "I"
+        "code": "KOR 101",
+        "name": "Korece I"
        },
        {
-        "code": "KOR Korece",
-        "name": "II"
+        "code": "KOR 102",
+        "name": "Korece II"
        }
       ]
      }
@@ -1758,68 +1758,68 @@
       ],
       "options": [
        {
-        "code": "ELK 428E",
-        "name": "Electric and Hybrid Vehicles"
+        "code": "ELK 428",
+        "name": "Elektrikli ve Karma Taşıtlar"
        },
        {
-        "code": "ELK 472E",
-        "name": "Renewable Energy Systems"
+        "code": "ELK 472",
+        "name": "Yenilenebilir Enerji Sist."
        },
        {
-        "code": "EHB 428E",
-        "name": "Industrial Electronics"
+        "code": "EHB 428",
+        "name": "Endüstriyel Elektronik"
        },
        {
-        "code": "EHB 437E",
-        "name": "Biomedical Devices"
+        "code": "EHB 437",
+        "name": "Biyomedikal Düzenler"
        },
        {
-        "code": "EHB 419E",
-        "name": "Digital System Design"
+        "code": "EHB 419",
+        "name": "Sayısal Sistem Tasarımı"
        },
        {
         "code": "EHB 474E",
         "name": "Introduction to Optimization"
        },
        {
-        "code": "MTH 401E",
-        "name": "RISC-V Architecture &Processor"
+        "code": "MTH 401",
+        "name": "RlsC-V Mimarisi ve işlemciTasanmı"
        },
        {
-        "code": "MTH 402E",
-        "name": "Flight Mechanics and Applications"
+        "code": "MTH 402",
+        "name": "Uçuş Mekaniği & Uygulamaları"
        },
        {
-        "code": "MTH 403E",
-        "name": "Fnc.Safety&PwrtrainAppAutoInd"
+        "code": "MTH 403",
+        "name": "Otomotive Endüstrisinde Fonksiyonel Emniyet ve Güç Aktarma Organları Uygulamaları"
        },
        {
-        "code": "MTH 405E",
-        "name": "Flight Control Systems"
+        "code": "MTH 405",
+        "name": "Uçuş Kontrol Sistemleri"
        },
        {
-        "code": "MTH 406E",
-        "name": "Model-Based Desing and Artifical Intelligence"
+        "code": "MTH 406",
+        "name": "Model Tabanlı Tasarım ve Yapay Zeka"
        },
        {
-        "code": "ROS 440E",
-        "name": "Swarm Robotics"
+        "code": "ROS 440",
+        "name": "Sürü Robotları"
        },
        {
-        "code": "ROS 442E",
-        "name": "Social Robotics"
+        "code": "ROS 442",
+        "name": "Sosyal Robotlar"
        },
        {
-        "code": "ROS 444E",
-        "name": "Soft Robotics"
+        "code": "ROS 444",
+        "name": "Yumuşak Robotlar"
        },
        {
-        "code": "KON 449E",
-        "name": "Advanced Automation Systems"
+        "code": "KON 449",
+        "name": "İleri Otomasyon Sistemleri"
        },
        {
-        "code": "KON 442E",
-        "name": "Introduction to Learning based Control Systems"
+        "code": "KON 442",
+        "name": "Öğrenme Tabanlı Kontrol Sistemlerine Giriş"
        }
       ]
      }
@@ -1835,68 +1835,68 @@
       ],
       "options": [
        {
-        "code": "ELK 428E",
-        "name": "Electric and Hybrid Vehicles"
+        "code": "ELK 428",
+        "name": "Elektrikli ve Karma Taşıtlar"
        },
        {
-        "code": "ELK 472E",
-        "name": "Renewable Energy Systems"
+        "code": "ELK 472",
+        "name": "Yenilenebilir Enerji Sist."
        },
        {
-        "code": "EHB 428E",
-        "name": "Industrial Electronics"
+        "code": "EHB 428",
+        "name": "Endüstriyel Elektronik"
        },
        {
-        "code": "EHB 437E",
-        "name": "Biomedical Devices"
+        "code": "EHB 437",
+        "name": "Biyomedikal Düzenler"
        },
        {
-        "code": "EHB 419E",
-        "name": "Digital System Design"
+        "code": "EHB 419",
+        "name": "Sayısal Sistem Tasarımı"
        },
        {
         "code": "EHB 474E",
         "name": "Introduction to Optimization"
        },
        {
-        "code": "MTH 401E",
-        "name": "RISC-V Architecture &Processor"
+        "code": "MTH 401",
+        "name": "RlsC-V Mimarisi ve işlemciTasanmı"
        },
        {
-        "code": "MTH 402E",
-        "name": "Flight Mechanics and Applications"
+        "code": "MTH 402",
+        "name": "Uçuş Mekaniği & Uygulamaları"
        },
        {
-        "code": "MTH 403E",
-        "name": "Fnc.Safety&PwrtrainAppAutoInd"
+        "code": "MTH 403",
+        "name": "Otomotive Endüstrisinde Fonksiyonel Emniyet ve Güç Aktarma Organları Uygulamaları"
        },
        {
-        "code": "MTH 405E",
-        "name": "Flight Control Systems"
+        "code": "MTH 405",
+        "name": "Uçuş Kontrol Sistemleri"
        },
        {
-        "code": "MTH 406E",
-        "name": "Model-Based Desing and Artifical Intelligence"
+        "code": "MTH 406",
+        "name": "Model Tabanlı Tasarım ve Yapay Zeka"
        },
        {
-        "code": "ROS 440E",
-        "name": "Swarm Robotics"
+        "code": "ROS 440",
+        "name": "Sürü Robotları"
        },
        {
-        "code": "ROS 442E",
-        "name": "Social Robotics"
+        "code": "ROS 442",
+        "name": "Sosyal Robotlar"
        },
        {
-        "code": "ROS 444E",
-        "name": "Soft Robotics"
+        "code": "ROS 444",
+        "name": "Yumuşak Robotlar"
        },
        {
-        "code": "KON 449E",
-        "name": "Advanced Automation Systems"
+        "code": "KON 449",
+        "name": "İleri Otomasyon Sistemleri"
        },
        {
-        "code": "KON 442E",
-        "name": "Introduction to Learning based Control Systems"
+        "code": "KON 442",
+        "name": "Öğrenme Tabanlı Kontrol Sistemlerine Giriş"
        }
       ]
      }
@@ -1911,16 +1911,16 @@
       ],
       "options": [
        {
-        "code": "BLG 448E",
-        "name": "Project Management in Eng."
+        "code": "BLG 448",
+        "name": "Mühendislik Proje Yönetimi"
        },
        {
-        "code": "HUK 201E",
-        "name": "Labor Law"
+        "code": "HUK 201",
+        "name": "İş Hukuku"
        },
        {
-        "code": "EKO 201E",
-        "name": "Economics"
+        "code": "EKO 201",
+        "name": "Ekonomi"
        }
       ]
      }

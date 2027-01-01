@@ -4,8 +4,8 @@
  "faculty": "Lisansüstü Eğitim Enstitüsü",
  "level": "YL",
  "planLabel": "Kimya Yüksek Lisans Programı",
- "totalCredits": "24,00",
- "totalEcts": "105,00",
+ "totalCredits": "21,00",
+ "totalEcts": "97,50",
  "totalEctsComputed": true,
  "semesters": [
   {
@@ -52,8 +52,8 @@
         "name": "Electroanalytical Methods"
        },
        {
-        "code": "KIM 521E",
-        "name": "Chromatography"
+        "code": "KIM 521",
+        "name": "Kromatografi"
        },
        {
         "code": "KIM 531",
@@ -84,8 +84,8 @@
         "name": "The Princ.Gr.Theo&Chem.App.II"
        },
        {
-        "code": "KIM 562E",
-        "name": "Molecular Physical Chemistry"
+        "code": "KIM 562",
+        "name": "Moleküler Fizikokimya"
        }
       ]
      }
@@ -112,8 +112,8 @@
         "name": "Electroanalytical Methods"
        },
        {
-        "code": "KIM 521E",
-        "name": "Chromatography"
+        "code": "KIM 521",
+        "name": "Kromatografi"
        },
        {
         "code": "KIM 531",
@@ -144,8 +144,8 @@
         "name": "The Princ.Gr.Theo&Chem.App.II"
        },
        {
-        "code": "KIM 562E",
-        "name": "Molecular Physical Chemistry"
+        "code": "KIM 562",
+        "name": "Moleküler Fizikokimya"
        }
       ]
      }
@@ -172,8 +172,8 @@
         "name": "Electroanalytical Methods"
        },
        {
-        "code": "KIM 521E",
-        "name": "Chromatography"
+        "code": "KIM 521",
+        "name": "Kromatografi"
        },
        {
         "code": "KIM 531",
@@ -208,72 +208,8 @@
         "name": "Quantum Chemistry"
        },
        {
-        "code": "KIM 562E",
-        "name": "Molecular Physical Chemistry"
-       }
-      ]
-     }
-    },
-    {
-     "elective": {
-      "title": "Zorunlu Seçmeli Ders IV",
-      "groupId": "9642",
-      "credits": "3",
-      "ects": [
-       7.5
-      ],
-      "options": [
-       {
-        "code": "KIM 513E",
-        "name": "Ionic Equlibria"
-       },
-       {
-        "code": "KIM 532",
-        "name": "Organik Reaksiyon Mekaniz. 2"
-       },
-       {
-        "code": "KIM 504E",
-        "name": "Electroanalytical Methods"
-       },
-       {
-        "code": "KIM 521E",
-        "name": "Chromatography"
-       },
-       {
-        "code": "KIM 531",
-        "name": "Atomik Spektroskopi"
-       },
-       {
-        "code": "KIM 519",
-        "name": "Makrosiklik Bileşikler Kimyası"
-       },
-       {
-        "code": "KIM 533",
-        "name": "Spektroskopi I"
-       },
-       {
-        "code": "KIM 526",
-        "name": "Kimyasal Kinetik"
-       },
-       {
-        "code": "KIM 539",
-        "name": "Organik Reak.Mekanizma. I"
-       },
-       {
-        "code": "KIM 552E",
-        "name": "Group Theory&Its Chemical Appl"
-       },
-       {
-        "code": "KIM 556E",
-        "name": "The Princ.Gr.Theo&Chem.App.II"
-       },
-       {
-        "code": "KIM 515E",
-        "name": "Quantum Chemistry"
-       },
-       {
-        "code": "KIM 562E",
-        "name": "Molecular Physical Chemistry"
+        "code": "KIM 562",
+        "name": "Moleküler Fizikokimya"
        }
       ]
      }
